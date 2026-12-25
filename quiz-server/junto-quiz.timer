@@ -1,0 +1,10 @@
+[Unit]
+Description=Junto quizləri: saatda bir yoxla
+
+[Timer]
+OnCalendar=hourly
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

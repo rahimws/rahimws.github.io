@@ -1,0 +1,17 @@
+[Unit]
+Description=Junto: yeni quizləri Kəşf et-ə əlavə et
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=junto
+StateDirectory=junto-quiz
+Environment=HOME=/var/lib/junto-quiz GIT_TERMINAL_PROMPT=0
+EnvironmentFile=/etc/junto-quiz.env
+ExecStart=/bin/bash /opt/junto-quiz/sync.sh
+TimeoutStartSec=10min
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
