@@ -899,5 +899,459 @@
     "Её нет"
    ]
   ]
+ },
+ {
+  "title": "Licht und Optik",
+  "language": "de",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "Wie groß ist die Lichtgeschwindigkeit im Vakuum ungefähr?",
+    "300 000 km/s",
+    "300 km/s",
+    "3 000 km/h",
+    "340 m/s"
+   ],
+   [
+    "Was besagt das Reflexionsgesetz?",
+    "Einfallswinkel und Reflexionswinkel sind gleich groß",
+    "Der Einfallswinkel ist doppelt so groß wie der Reflexionswinkel",
+    "Der Reflexionswinkel beträgt immer 90°",
+    "Beide Winkel ergeben zusammen immer 45°"
+   ],
+   [
+    "Ein Lichtstrahl trifft unter 30° zur Spiegeloberfläche auf. Wie groß ist der Reflexionswinkel (zum Lot gemessen)?",
+    "60°",
+    "30°",
+    "90°",
+    "120°"
+   ],
+   [
+    "Wie wird ein Lichtstrahl beim Übergang von Luft in Wasser gebrochen?",
+    "Zum Lot hin",
+    "Vom Lot weg",
+    "Gar nicht",
+    "Er wird vollständig reflektiert"
+   ],
+   [
+    "Was passiert mit weißem Licht in einem Glasprisma?",
+    "Es wird in die Spektralfarben zerlegt",
+    "Es wird schwarz",
+    "Es wird nur heller",
+    "Es wird zu Infrarotstrahlung"
+   ],
+   [
+    "Welche Linse verwendet man zur Korrektur von Weitsichtigkeit?",
+    "Sammellinse",
+    "Zerstreuungslinse",
+    "Planparallele Glasplatte",
+    "Prisma"
+   ],
+   [
+    "Warum entstehen Schatten?",
+    "Weil sich Licht geradlinig ausbreitet",
+    "Weil Licht eine große Masse hat",
+    "Weil Licht eine Schallwelle ist",
+    "Weil Licht sich um Gegenstände krümmt"
+   ],
+   [
+    "Welche Farbe sieht man bei einem roten Gegenstand, der nur mit grünem Licht beleuchtet wird?",
+    "Schwarz",
+    "Rot",
+    "Grün",
+    "Gelb"
+   ],
+   [
+    "Welche Eigenschaften hat das Bild in einem ebenen Spiegel?",
+    "Virtuell und gleich groß",
+    "Reell und umgekehrt",
+    "Vergrößert und reell",
+    "Verkleinert und umgekehrt"
+   ],
+   [
+    "Wie lange braucht das Sonnenlicht ungefähr bis zur Erde?",
+    "8 Minuten",
+    "8 Sekunden",
+    "8 Stunden",
+    "8 Tage"
+   ]
+  ]
+ },
+ {
+  "title": "Wortarten und Satzglieder",
+  "language": "de",
+  "level": "asan",
+  "total_min": 4,
+  "questions": [
+   [
+    "Welche Wortart ist „groß“ im Satz „Das Haus ist groß.“?",
+    "Adjektiv",
+    "Nomen",
+    "Verb",
+    "Präposition"
+   ],
+   [
+    "Welches Wort ist ein Nomen?",
+    "Freundschaft",
+    "laufen",
+    "schön",
+    "unter"
+   ],
+   [
+    "Was ist das Subjekt in „Am Morgen trinkt meine Schwester Tee.“?",
+    "meine Schwester",
+    "Am Morgen",
+    "trinkt",
+    "Tee"
+   ],
+   [
+    "Was ist das Prädikat in „Die Kinder spielen im Garten.“?",
+    "spielen",
+    "Die Kinder",
+    "im Garten",
+    "Garten"
+   ],
+   [
+    "Was ist das Akkusativobjekt in „Der Lehrer erklärt den Schülern die Aufgabe.“?",
+    "die Aufgabe",
+    "Der Lehrer",
+    "erklärt",
+    "den Schülern"
+   ],
+   [
+    "Was ist das Dativobjekt im selben Satz „Der Lehrer erklärt den Schülern die Aufgabe.“?",
+    "den Schülern",
+    "Der Lehrer",
+    "die Aufgabe",
+    "erklärt"
+   ],
+   [
+    "Zu welcher Wortart gehört „mit“?",
+    "Präposition",
+    "Konjunktion",
+    "Artikel",
+    "Pronomen"
+   ],
+   [
+    "Welches Wort ist ein Pronomen?",
+    "sie",
+    "Tisch",
+    "grün",
+    "weil"
+   ],
+   [
+    "Mit welcher Frage ermittelt man das Subjekt?",
+    "Wer oder was?",
+    "Wen oder was?",
+    "Wem?",
+    "Wessen?"
+   ],
+   [
+    "Zu welcher Wortart gehören „und“, „aber“ und „weil“?",
+    "Konjunktionen",
+    "Adverbien",
+    "Präpositionen",
+    "Artikel"
+   ]
+  ]
+ },
+ {
+  "title": "Wahrscheinlichkeitsrechnung",
+  "language": "de",
+  "level": "çətin",
+  "total_min": 7,
+  "questions": [
+   [
+    "Ein Würfel wird geworfen. Wie groß ist die Wahrscheinlichkeit für eine Augenzahl größer als 4?",
+    "1/3",
+    "1/2",
+    "1/6",
+    "2/3"
+   ],
+   [
+    "Zwei Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit für zweimal Kopf?",
+    "1/4",
+    "1/2",
+    "1/3",
+    "3/4"
+   ],
+   [
+    "Zwei Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?",
+    "1/6",
+    "1/12",
+    "7/36",
+    "1/36"
+   ],
+   [
+    "In einer Urne liegen 3 rote und 5 blaue Kugeln. Man zieht zwei ohne Zurücklegen. Wie groß ist P(beide rot)?",
+    "3/28",
+    "9/64",
+    "3/8",
+    "1/4"
+   ],
+   [
+    "Eine Münze wird dreimal geworfen. Wie groß ist P(mindestens einmal Zahl)?",
+    "7/8",
+    "1/8",
+    "3/8",
+    "1/2"
+   ],
+   [
+    "Zwei Würfel werden geworfen. Wie groß ist P(mindestens eine Sechs)?",
+    "11/36",
+    "1/3",
+    "1/6",
+    "5/36"
+   ],
+   [
+    "Wie viele Möglichkeiten gibt es, bei 5 Läufern die Plätze 1 bis 3 zu vergeben?",
+    "60",
+    "10",
+    "15",
+    "125"
+   ],
+   [
+    "Auf wie viele Arten kann man aus 6 Personen 2 auswählen (Reihenfolge egal)?",
+    "15",
+    "12",
+    "30",
+    "36"
+   ],
+   [
+    "Bei einem Glücksrad gewinnt man mit 0,2. Es wird zweimal gedreht. Wie groß ist P(genau ein Gewinn)?",
+    "0,32",
+    "0,04",
+    "0,16",
+    "0,4"
+   ],
+   [
+    "Was ist der Erwartungswert der Augenzahl beim Wurf eines fairen Würfels?",
+    "3,5",
+    "3",
+    "4",
+    "6"
+   ]
+  ]
+ },
+ {
+  "title": "Osmanlı Devleti'nin Kuruluş Dönemi",
+  "language": "tr",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "Osmanlı Beyliği'nin kurucusu kimdir?",
+    "Osman Bey",
+    "Orhan Bey",
+    "Ertuğrul Gazi",
+    "I. Murad"
+   ],
+   [
+    "Yaya ve müsellem adıyla ilk düzenli ordu hangi hükümdar döneminde kuruldu?",
+    "Orhan Bey",
+    "Osman Bey",
+    "I. Murad",
+    "Yıldırım Bayezid"
+   ],
+   [
+    "Osmanlılar ile Bizans arasındaki ilk savaş hangisidir?",
+    "Koyunhisar (Bafeus) Savaşı",
+    "Malazgirt Savaşı",
+    "Kosova Savaşı",
+    "Niğbolu Savaşı"
+   ],
+   [
+    "Bursa hangi yıl fethedildi?",
+    "1326",
+    "1299",
+    "1354",
+    "1453"
+   ],
+   [
+    "Osmanlıların Rumeli'de ele geçirdiği ilk toprak parçası neresidir?",
+    "Çimpe Kalesi",
+    "Edirne",
+    "Selanik",
+    "Sofya"
+   ],
+   [
+    "Devşirme sistemi ve Yeniçeri Ocağı hangi padişah döneminde kuruldu?",
+    "I. Murad",
+    "Orhan Bey",
+    "II. Murad",
+    "Fatih Sultan Mehmet"
+   ],
+   [
+    "1389'daki I. Kosova Savaşı sonrasında şehit edilen padişah kimdir?",
+    "I. Murad",
+    "Osman Bey",
+    "Yıldırım Bayezid",
+    "Çelebi Mehmet"
+   ],
+   [
+    "1402 Ankara Savaşı'nda Yıldırım Bayezid kime yenildi?",
+    "Timur",
+    "Haçlı ordusuna",
+    "Karamanoğullarına",
+    "Bizans'a"
+   ],
+   [
+    "Ankara Savaşı'ndan sonra şehzadelerin taht mücadelesine verilen ad nedir?",
+    "Fetret Devri",
+    "Lale Devri",
+    "Tanzimat Dönemi",
+    "Duraklama Dönemi"
+   ],
+   [
+    "Fetret Devri'ni sona erdirerek birliği yeniden sağlayan padişah kimdir?",
+    "Çelebi Mehmet",
+    "Musa Çelebi",
+    "II. Murad",
+    "Süleyman Çelebi"
+   ]
+  ]
+ },
+ {
+  "title": "Türkiye'de İklim Tipleri",
+  "language": "tr",
+  "level": "orta",
+  "total_min": 4,
+  "questions": [
+   [
+    "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim hangisidir?",
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim",
+    "Tundra iklimi"
+   ],
+   [
+    "Her mevsim yağışlı iklim Türkiye'nin hangi kesiminde görülür?",
+    "Karadeniz kıyıları",
+    "İç Anadolu",
+    "Güneydoğu Anadolu",
+    "Ege'nin iç kesimleri"
+   ],
+   [
+    "Akdeniz ikliminin doğal bitki örtüsü hangisidir?",
+    "Maki",
+    "Bozkır",
+    "Tundra",
+    "Tayga"
+   ],
+   [
+    "Karasal iklimin doğal bitki örtüsü hangisidir?",
+    "Bozkır",
+    "Maki",
+    "Tropikal yağmur ormanı",
+    "Tundra"
+   ],
+   [
+    "Türkiye'de en az yağış alan yerlerden biri hangisidir?",
+    "Tuz Gölü çevresi",
+    "Rize",
+    "Antalya",
+    "Muğla"
+   ],
+   [
+    "Türkiye'de yıllık yağışı en fazla olan il hangisidir?",
+    "Rize",
+    "Konya",
+    "Iğdır",
+    "Aksaray"
+   ],
+   [
+    "Doğu Anadolu'da kışların çok soğuk geçmesinin temel nedeni nedir?",
+    "Yükseltinin fazla olması",
+    "Denize yakın olması",
+    "Ekvatora yakın olması",
+    "Geniş ormanlarla kaplı olması"
+   ],
+   [
+    "Akdeniz ikliminde yağışlar en çok hangi mevsimde düşer?",
+    "Kış",
+    "Yaz",
+    "Sonbahar başı",
+    "İlkbahar sonu"
+   ],
+   [
+    "Kuzey Yarım Küre'de güneye bakan yamaçlar neden daha sıcaktır?",
+    "Güneş ışınlarını daha dik açıyla alır",
+    "Hiç rüzgar almaz",
+    "Denize daha yakındır",
+    "Bitki örtüsü daha seyrektir"
+   ]
+  ]
+ },
+ {
+  "title": "Oran ve Orantı",
+  "language": "tr",
+  "level": "asan",
+  "total_min": 3,
+  "questions": [
+   [
+    "12'nin 18'e oranının en sade hali nedir?",
+    "2/3",
+    "3/2",
+    "4/9",
+    "1/6"
+   ],
+   [
+    "3 kalem 12 TL ise 7 kalem kaç TL'dir?",
+    "28 TL",
+    "21 TL",
+    "36 TL",
+    "84 TL"
+   ],
+   [
+    "4 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
+    "3",
+    "12",
+    "6",
+    "2"
+   ],
+   [
+    "a/b = 3/5 ve a = 12 ise b kaçtır?",
+    "20",
+    "15",
+    "25",
+    "7,2"
+   ],
+   [
+    "Ölçeği 1:100 000 olan haritada 3 cm, gerçekte kaç km'dir?",
+    "3 km",
+    "300 m",
+    "30 km",
+    "300 km"
+   ],
+   [
+    "Saatte 60 km hızla giden bir araç 2,5 saatte kaç km yol alır?",
+    "150 km",
+    "62,5 km",
+    "120 km",
+    "180 km"
+   ],
+   [
+    "Bir sınıfta kızların sayısının erkeklerin sayısına oranı 3/4'tür. Sınıfta 28 öğrenci varsa kaç kız vardır?",
+    "12",
+    "16",
+    "21",
+    "7"
+   ],
+   [
+    "x/6 = 10/15 ise x kaçtır?",
+    "4",
+    "9",
+    "25",
+    "2,5"
+   ],
+   [
+    "Aşağıdakilerden hangisi doğru orantıya örnektir?",
+    "Alınan ekmek sayısı ile ödenen para",
+    "Aracın hızı ile yolu alma süresi",
+    "İşçi sayısı ile işi bitirme süresi",
+    "Musluk sayısı ile havuzun dolma süresi"
+   ]
+  ]
  }
 ]

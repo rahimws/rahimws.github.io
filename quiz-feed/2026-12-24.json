@@ -843,5 +843,417 @@
     "8"
    ]
   ]
+ },
+ {
+  "title": "Der Satz des Pythagoras",
+  "language": "de",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "Wie lautet der Satz des Pythagoras (c ist die Hypotenuse)?",
+    "a² + b² = c²",
+    "a + b = c",
+    "a² − b² = c",
+    "2a + 2b = c²"
+   ],
+   [
+    "Die Katheten eines rechtwinkligen Dreiecks sind 3 cm und 4 cm lang. Wie lang ist die Hypotenuse?",
+    "5 cm",
+    "7 cm",
+    "6 cm",
+    "12 cm"
+   ],
+   [
+    "Die Katheten sind 6 cm und 8 cm lang. Wie lang ist die Hypotenuse?",
+    "10 cm",
+    "14 cm",
+    "12 cm",
+    "48 cm"
+   ],
+   [
+    "Die Hypotenuse ist 13 cm, eine Kathete 5 cm lang. Wie lang ist die andere Kathete?",
+    "12 cm",
+    "8 cm",
+    "18 cm",
+    "√194 cm"
+   ],
+   [
+    "Für welche Dreiecke gilt der Satz des Pythagoras?",
+    "Rechtwinklige Dreiecke",
+    "Gleichseitige Dreiecke",
+    "Stumpfwinklige Dreiecke",
+    "Jedes Dreieck"
+   ],
+   [
+    "Wie lang ist die Diagonale eines Quadrats mit der Seitenlänge 1 m?",
+    "√2 m (≈ 1,41 m)",
+    "1 m",
+    "2 m",
+    "√3 m"
+   ],
+   [
+    "Ist ein Dreieck mit den Seiten 7 cm, 24 cm und 25 cm rechtwinklig?",
+    "Ja, denn 7² + 24² = 25²",
+    "Nein, denn 7 + 24 ≠ 25",
+    "Nein, 25 cm ist zu lang",
+    "Das kann man nicht berechnen"
+   ],
+   [
+    "Eine 5 m lange Leiter lehnt an einer Wand. Ihr Fuß steht 3 m von der Wand entfernt. In welcher Höhe berührt sie die Wand?",
+    "4 m",
+    "2 m",
+    "5,8 m",
+    "8 m"
+   ],
+   [
+    "Wie lang ist die Diagonale eines Rechtecks mit 9 cm und 12 cm Seitenlänge?",
+    "15 cm",
+    "21 cm",
+    "13 cm",
+    "108 cm"
+   ]
+  ]
+ },
+ {
+  "title": "Deutschland von 1945 bis 1990",
+  "language": "de",
+  "level": "orta",
+  "total_min": 3,
+  "questions": [
+   [
+    "Wann endete der Zweite Weltkrieg in Europa?",
+    "8. Mai 1945",
+    "1. September 1939",
+    "9. November 1989",
+    "3. Oktober 1990"
+   ],
+   [
+    "In welchem Jahr wurden die Bundesrepublik Deutschland und die DDR gegründet?",
+    "1949",
+    "1945",
+    "1953",
+    "1961"
+   ],
+   [
+    "In welchem Jahr wurde die Berliner Mauer gebaut?",
+    "1961",
+    "1949",
+    "1953",
+    "1968"
+   ],
+   [
+    "Wer war der erste Bundeskanzler der Bundesrepublik?",
+    "Konrad Adenauer",
+    "Willy Brandt",
+    "Helmut Kohl",
+    "Ludwig Erhard"
+   ],
+   [
+    "Wann fiel die Berliner Mauer?",
+    "9. November 1989",
+    "3. Oktober 1990",
+    "17. Juni 1953",
+    "13. August 1961"
+   ],
+   [
+    "An welchem Tag wird der Tag der Deutschen Einheit gefeiert?",
+    "3. Oktober",
+    "9. November",
+    "1. Mai",
+    "17. Juni"
+   ],
+   [
+    "Wie hieß das Hilfsprogramm der USA zum Wiederaufbau Westeuropas?",
+    "Marshallplan",
+    "Morgenthau-Plan",
+    "Schuman-Plan",
+    "Dawes-Plan"
+   ],
+   [
+    "Wie versorgten die Westmächte West-Berlin während der Blockade 1948/49?",
+    "Durch die Luftbrücke",
+    "Durch den Mauerbau",
+    "Durch die Währungsreform",
+    "Durch die Ostpolitik"
+   ],
+   [
+    "Wer war Bundeskanzler zur Zeit der Wiedervereinigung?",
+    "Helmut Kohl",
+    "Helmut Schmidt",
+    "Gerhard Schröder",
+    "Willy Brandt"
+   ]
+  ]
+ },
+ {
+  "title": "Fotosynthese und Nahrungsketten",
+  "language": "de",
+  "level": "asan",
+  "total_min": 3,
+  "questions": [
+   [
+    "Wo in der Pflanzenzelle findet die Fotosynthese statt?",
+    "In den Chloroplasten",
+    "In den Mitochondrien",
+    "Im Zellkern",
+    "In der Vakuole"
+   ],
+   [
+    "Welches Gas nehmen Pflanzen für die Fotosynthese auf?",
+    "Kohlenstoffdioxid",
+    "Sauerstoff",
+    "Stickstoff",
+    "Helium"
+   ],
+   [
+    "Welches Gas entsteht bei der Fotosynthese neben Traubenzucker?",
+    "Sauerstoff",
+    "Kohlenstoffdioxid",
+    "Wasserstoff",
+    "Stickstoff"
+   ],
+   [
+    "Welche Rolle haben Pflanzen in einer Nahrungskette?",
+    "Produzenten",
+    "Konsumenten",
+    "Destruenten",
+    "Räuber"
+   ],
+   [
+    "Welche Lebewesen sind typische Destruenten (Zersetzer)?",
+    "Pilze und Bakterien",
+    "Füchse",
+    "Eichen",
+    "Rehe"
+   ],
+   [
+    "Welche Nahrungskette ist richtig?",
+    "Gras → Hase → Fuchs",
+    "Fuchs → Hase → Gras",
+    "Hase → Gras → Fuchs",
+    "Gras → Fuchs → Hase"
+   ],
+   [
+    "Wie heißt der grüne Farbstoff der Pflanzen?",
+    "Chlorophyll",
+    "Hämoglobin",
+    "Melanin",
+    "Keratin"
+   ],
+   [
+    "Wie nennt man Pflanzenfresser auch?",
+    "Herbivoren",
+    "Karnivoren",
+    "Omnivoren",
+    "Parasiten"
+   ]
+  ]
+ },
+ {
+  "title": "Güneş Sistemi ve Tutulmalar",
+  "language": "tr",
+  "level": "asan",
+  "total_min": 3,
+  "questions": [
+   [
+    "Güneş'e en yakın gezegen hangisidir?",
+    "Merkür",
+    "Venüs",
+    "Mars",
+    "Dünya"
+   ],
+   [
+    "Güneş Sistemi'nin en büyük gezegeni hangisidir?",
+    "Jüpiter",
+    "Satürn",
+    "Neptün",
+    "Uranüs"
+   ],
+   [
+    "\"Kızıl gezegen\" olarak bilinen gezegen hangisidir?",
+    "Mars",
+    "Venüs",
+    "Jüpiter",
+    "Merkür"
+   ],
+   [
+    "Güneş Sistemi'nde kaç gezegen vardır?",
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   [
+    "Ay tutulması sırasında gök cisimleri hangi sırada dizilir?",
+    "Güneş – Dünya – Ay",
+    "Güneş – Ay – Dünya",
+    "Ay – Güneş – Dünya",
+    "Dünya – Güneş – Ay"
+   ],
+   [
+    "Belirgin halkalarıyla tanınan gezegen hangisidir?",
+    "Satürn",
+    "Mars",
+    "Merkür",
+    "Venüs"
+   ],
+   [
+    "Ay'ın kendi etrafında dönme süresi Dünya etrafında dolanma süresine eşittir. Bunun sonucu nedir?",
+    "Dünya'dan Ay'ın hep aynı yüzü görülür",
+    "Her gece dolunay olur",
+    "Her ay Ay tutulması olur",
+    "Ay kendi ışığını üretir"
+   ],
+   [
+    "Güneş nasıl bir gök cismidir?",
+    "Yıldız",
+    "Gezegen",
+    "Uydu",
+    "Kuyruklu yıldız"
+   ]
+  ]
+ },
+ {
+  "title": "Üslü İfadeler",
+  "language": "tr",
+  "level": "orta",
+  "total_min": 4,
+  "questions": [
+   [
+    "2⁵ ifadesinin değeri kaçtır?",
+    "32",
+    "10",
+    "25",
+    "64"
+   ],
+   [
+    "3⁰ ifadesinin değeri kaçtır?",
+    "1",
+    "0",
+    "3",
+    "Tanımsız"
+   ],
+   [
+    "2⁻³ ifadesinin değeri kaçtır?",
+    "1/8",
+    "−8",
+    "−6",
+    "1/6"
+   ],
+   [
+    "5² · 5³ işleminin sonucu hangisidir?",
+    "5⁵",
+    "5⁶",
+    "25⁵",
+    "10⁵"
+   ],
+   [
+    "(2³)² ifadesi hangisine eşittir?",
+    "2⁶",
+    "2⁵",
+    "2⁹",
+    "2⁸"
+   ],
+   [
+    "7⁸ ÷ 7⁶ işleminin sonucu kaçtır?",
+    "49",
+    "7",
+    "14",
+    "1"
+   ],
+   [
+    "(−2)⁴ ifadesinin değeri kaçtır?",
+    "16",
+    "−16",
+    "−8",
+    "8"
+   ],
+   [
+    "4,5 × 10³ sayısı hangisine eşittir?",
+    "4500",
+    "450",
+    "45000",
+    "0,0045"
+   ],
+   [
+    "0,00032 sayısının bilimsel gösterimi hangisidir?",
+    "3,2 × 10⁻⁴",
+    "3,2 × 10⁻³",
+    "3,2 × 10⁴",
+    "3,2 × 10⁻⁵"
+   ]
+  ]
+ },
+ {
+  "title": "Millî Mücadele",
+  "language": "tr",
+  "level": "orta",
+  "total_min": 4,
+  "questions": [
+   [
+    "Mustafa Kemal hangi tarihte Samsun'a çıktı?",
+    "19 Mayıs 1919",
+    "23 Nisan 1920",
+    "30 Ağustos 1922",
+    "29 Ekim 1923"
+   ],
+   [
+    "TBMM hangi tarihte açıldı?",
+    "23 Nisan 1920",
+    "19 Mayıs 1919",
+    "4 Eylül 1919",
+    "24 Temmuz 1923"
+   ],
+   [
+    "Cumhuriyet hangi tarihte ilan edildi?",
+    "29 Ekim 1923",
+    "1 Kasım 1922",
+    "3 Mart 1924",
+    "24 Temmuz 1923"
+   ],
+   [
+    "Türkiye'nin bağımsızlığını uluslararası alanda tanıtan barış antlaşması hangisidir?",
+    "Lozan Barış Antlaşması",
+    "Sevr Antlaşması",
+    "Mondros Ateşkes Antlaşması",
+    "Mudanya Ateşkes Antlaşması"
+   ],
+   [
+    "Sakarya Meydan Muharebesi'nden sonra TBMM Mustafa Kemal'e ne verdi?",
+    "Gazi unvanı ve mareşallik rütbesi",
+    "Başkomutanlık yetkisi",
+    "Atatürk soyadı",
+    "Cumhurbaşkanlığı"
+   ],
+   [
+    "Büyük Taarruz hangi tarihte başladı?",
+    "26 Ağustos 1922",
+    "30 Ağustos 1921",
+    "9 Eylül 1923",
+    "10 Ocak 1921"
+   ],
+   [
+    "Ulusal nitelikteki ilk kongre hangisidir?",
+    "Sivas Kongresi",
+    "Erzurum Kongresi",
+    "Balıkesir Kongresi",
+    "Alaşehir Kongresi"
+   ],
+   [
+    "Misak-ı Millî hangi meclis tarafından kabul edildi?",
+    "Son Osmanlı Mebusan Meclisi",
+    "TBMM",
+    "Heyet-i Temsiliye",
+    "Kurucu Meclis"
+   ],
+   [
+    "Saltanat hangi tarihte kaldırıldı?",
+    "1 Kasım 1922",
+    "3 Mart 1924",
+    "29 Ekim 1923",
+    "23 Nisan 1920"
+   ]
+  ]
  }
 ]
