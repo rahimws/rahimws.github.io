@@ -1,7 +1,7 @@
 """quiz-feed/*.json fayllarının oxunması və yoxlanması (Django lazım deyil).
 
     python3 quiz-server/quizfeed.py          # bütün feed-i yoxla
-    python3 quiz-server/quizfeed.py --full   # üstəlik hər gündə 6 dil x 3 səviyyə = 18 quiz tələb et
+    python3 quiz-server/quizfeed.py --full   # üstəlik hər gündə 6 dil x 3 quiz = 18 tələb et
 """
 
 import datetime
@@ -97,13 +97,13 @@ def load(folder):
 
 
 def missing(quizzes):
-    """Hər gün üçün çatışmayan dil/səviyyə cütləri."""
+    """Hər gün hər dildə 3 quiz olmalıdır."""
     days = {}
     for key, _ in quizzes:
-        day, lang, level, _n = key.split("|")
-        days.setdefault(day, set()).add((lang, level))
-    every = [(lang, level) for lang in LANGS for level in LEVELS]
-    return [f"{d}: {lang}/{level} yoxdur" for d, got in days.items() for lang, level in every if (lang, level) not in got]
+        day, lang, *_rest = key.split("|")
+        days.setdefault(day, []).append(lang)
+    return [f"{d}: {lang} dilində {got.count(lang)} quiz var, 3 olmalıdır"
+            for d, got in days.items() for lang in LANGS if got.count(lang) != 3]
 
 
 if __name__ == "__main__":

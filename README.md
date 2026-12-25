@@ -24,6 +24,7 @@ Bir günün faylı quizlərin siyahısıdır:
 
 - Dil: `az en fr ru de tr`. Səviyyə: `asan orta çətin`. Vaxt: `sec_per_q` (sual başına saniyə) və ya `total_min` (bütün quiz, dəqiqə).
 - Sual: düzgün cavab birinci, sonra 3 səhv variant; və ya `true`/`false`; və ya açıq sual üçün `["cavab"]`.
+- Kanalın JSON-unu çevir: `python3 quiz-server/convert.py YYYY-MM-DD < kanal.json`
 - Göndərməzdən əvvəl yoxla: `python3 quiz-server/quizfeed.py --full`
 - Bu repo açıqdır: feed-dəki suallar və cavablar hamıya görünür.
 
