@@ -920,5 +920,459 @@
     "6√3"
    ]
   ]
+ },
+ {
+  "title": "Ritter, Burgen und Lehnswesen",
+  "language": "de",
+  "level": "asan",
+  "total_min": 4,
+  "questions": [
+   [
+    "Was erhielt ein Vasall im Lehnswesen von seinem Lehnsherrn?",
+    "Ein Lehen (meist Land)",
+    "Einen Doktortitel",
+    "Eine Stadtmauer",
+    "Ein Schiff"
+   ],
+   [
+    "Was versprach der Vasall im Gegenzug?",
+    "Treue und Kriegsdienst",
+    "Steuern an die Kirche",
+    "Einen Teil seiner Ernte an die Stadt",
+    "Nichts"
+   ],
+   [
+    "Welche Stufe kam in der Ritterausbildung direkt vor dem Ritterschlag?",
+    "Knappe",
+    "Page",
+    "Mönch",
+    "Herold"
+   ],
+   [
+    "Wie heißt der Hauptturm einer Burg, der als letzte Zuflucht diente?",
+    "Bergfried",
+    "Zinne",
+    "Palas",
+    "Zugbrücke"
+   ],
+   [
+    "Wie heißt der mit Wasser gefüllte Graben um eine Burg?",
+    "Burggraben",
+    "Kanal",
+    "Brunnen",
+    "Zisterne"
+   ],
+   [
+    "Welcher Herrscher wurde im Jahr 800 in Rom zum Kaiser gekrönt?",
+    "Karl der Große",
+    "Otto der Große",
+    "Friedrich Barbarossa",
+    "Ludwig XIV."
+   ],
+   [
+    "Wie nannte man die Liebeslieder, die an mittelalterlichen Höfen gesungen wurden?",
+    "Minnesang",
+    "Volkslieder",
+    "Choräle",
+    "Balladen der Bauern"
+   ],
+   [
+    "Wie hießen Kampfspiele, bei denen Ritter ihr Können zeigten?",
+    "Turniere",
+    "Marathons",
+    "Olympiaden",
+    "Duelle zu Fuß"
+   ],
+   [
+    "Wie nannte man Bauern, die von ihrem Grundherrn abhängig waren und den Hof nicht verlassen durften?",
+    "Leibeigene",
+    "Bürger",
+    "Ritter",
+    "Händler"
+   ]
+  ]
+ },
+ {
+  "title": "Lineare Funktionen",
+  "language": "de",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "Gegeben ist f(x) = 2x + 3. Berechne f(4).",
+    "11",
+    "9",
+    "14",
+    "8"
+   ],
+   [
+    "Wie groß ist die Steigung der Geraden y = −3x + 5?",
+    "−3",
+    "5",
+    "3",
+    "−5"
+   ],
+   [
+    "Wo schneidet die Gerade y = 4x − 7 die y-Achse?",
+    "(0 | −7)",
+    "(−7 | 0)",
+    "(0 | 4)",
+    "(7 | 0)"
+   ],
+   [
+    "Eine Gerade geht durch (0 | 1) und (2 | 7). Wie lautet ihre Gleichung?",
+    "y = 3x + 1",
+    "y = 2x + 1",
+    "y = 4x + 1",
+    "y = 3x + 7"
+   ],
+   [
+    "Bestimme die Nullstelle von f(x) = 2x − 8.",
+    "x = 4",
+    "x = −4",
+    "x = 8",
+    "x = 16"
+   ],
+   [
+    "Welche Gerade ist parallel zu y = 2x + 1?",
+    "y = 2x − 5",
+    "y = −2x + 1",
+    "y = 0,5x + 1",
+    "y = x + 2"
+   ],
+   [
+    "Welche Funktion ist fallend?",
+    "y = −0,5x + 2",
+    "y = 3x",
+    "y = x − 4",
+    "y = 2x + 7"
+   ],
+   [
+    "In welchem Punkt schneiden sich y = x + 1 und y = −x + 5?",
+    "(2 | 3)",
+    "(3 | 2)",
+    "(1 | 2)",
+    "(4 | 1)"
+   ],
+   [
+    "Der Punkt (3 | 5) liegt auf y = 2x + b. Wie groß ist b?",
+    "−1",
+    "1",
+    "11",
+    "2"
+   ],
+   [
+    "Eine Taxifahrt kostet 4 € Grundgebühr und 2 € pro Kilometer. Was kosten 7 km?",
+    "18 €",
+    "14 €",
+    "22 €",
+    "13 €"
+   ]
+  ]
+ },
+ {
+  "title": "Chemische Bindungen",
+  "language": "de",
+  "level": "çətin",
+  "total_min": 7,
+  "questions": [
+   [
+    "Welche Bindungsart liegt in Natriumchlorid (NaCl) vor?",
+    "Ionenbindung",
+    "Metallbindung",
+    "Unpolare Elektronenpaarbindung",
+    "Wasserstoffbrückenbindung"
+   ],
+   [
+    "Welche Bindung verbindet die Atome im Wassermolekül?",
+    "Polare Elektronenpaarbindung",
+    "Ionenbindung",
+    "Metallbindung",
+    "Unpolare Elektronenpaarbindung"
+   ],
+   [
+    "Warum leiten Metalle den elektrischen Strom?",
+    "Wegen frei beweglicher Elektronen",
+    "Weil sie Ionen in Lösung bilden",
+    "Weil ihre Atome Moleküle bilden",
+    "Weil sie Protonen abgeben"
+   ],
+   [
+    "Wie viele bindende Elektronenpaare hat das Stickstoffmolekül N₂?",
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "Welches Ion bildet Magnesium bevorzugt?",
+    "Mg²⁺",
+    "Mg⁺",
+    "Mg²⁻",
+    "Mg⁻"
+   ],
+   [
+    "Welche Formel hat Aluminiumoxid?",
+    "Al₂O₃",
+    "AlO",
+    "Al₃O₂",
+    "AlO₂"
+   ],
+   [
+    "Welches Element hat die höchste Elektronegativität?",
+    "Fluor",
+    "Sauerstoff",
+    "Chlor",
+    "Stickstoff"
+   ],
+   [
+    "Warum haben Ionenverbindungen meist hohe Schmelztemperaturen?",
+    "Wegen starker Anziehung im Ionengitter",
+    "Weil sie leicht sind",
+    "Weil sie Metalle enthalten",
+    "Weil ihre Moleküle groß sind"
+   ],
+   [
+    "Warum ist CO₂ ein unpolares Molekül, obwohl die C=O-Bindungen polar sind?",
+    "Das Molekül ist linear, die Dipole heben sich auf",
+    "Kohlenstoff hat keine Elektronen",
+    "CO₂ ist eine Ionenverbindung",
+    "Sauerstoff ist unpolar"
+   ],
+   [
+    "Wann leitet ein Salz wie NaCl den elektrischen Strom?",
+    "Geschmolzen oder in Wasser gelöst",
+    "Als fester Kristall",
+    "Nur bei sehr tiefer Temperatur",
+    "Niemals"
+   ]
+  ]
+ },
+ {
+  "title": "Isı ve Sıcaklık",
+  "language": "tr",
+  "level": "asan",
+  "total_min": 3,
+  "questions": [
+   [
+    "Sıcaklığı ölçmek için hangi araç kullanılır?",
+    "Termometre",
+    "Barometre",
+    "Dinamometre",
+    "Ampermetre"
+   ],
+   [
+    "Isının birimi aşağıdakilerden hangisidir?",
+    "Joule",
+    "Derece Celsius",
+    "Metre",
+    "Newton"
+   ],
+   [
+    "Isı hangi yönde akar?",
+    "Sıcaktan soğuğa",
+    "Soğuktan sıcağa",
+    "Her iki yönde eşit",
+    "Hiç akmaz"
+   ],
+   [
+    "Sıcak çaya konan metal kaşığın sapının ısınması hangi yolla olur?",
+    "İletim",
+    "Işıma",
+    "Konveksiyon",
+    "Buharlaşma"
+   ],
+   [
+    "Güneş'in ısısı Dünya'ya hangi yolla ulaşır?",
+    "Işıma",
+    "İletim",
+    "Konveksiyon",
+    "Yoğuşma"
+   ],
+   [
+    "Aşağıdakilerden hangisi ısıyı en iyi iletir?",
+    "Bakır",
+    "Tahta",
+    "Plastik",
+    "Yün"
+   ],
+   [
+    "Kaynamakta olan suyun sıcaklığı kaynama boyunca nasıl değişir?",
+    "Sabit kalır",
+    "Sürekli artar",
+    "Sürekli azalır",
+    "Önce düşer sonra artar"
+   ],
+   [
+    "Odada kaloriferle ısınan havanın yukarı çıkması hangi ısı aktarım yoludur?",
+    "Konveksiyon (taşınma)",
+    "İletim",
+    "Işıma",
+    "Yalıtım"
+   ],
+   [
+    "Saf su deniz seviyesinde kaç °C'de donar?",
+    "0 °C",
+    "4 °C",
+    "−10 °C",
+    "100 °C"
+   ]
+  ]
+ },
+ {
+  "title": "EBOB ve EKOK Problemleri",
+  "language": "tr",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "EBOB(12, 18) kaçtır?",
+    "6",
+    "3",
+    "36",
+    "2"
+   ],
+   [
+    "EKOK(4, 6) kaçtır?",
+    "12",
+    "24",
+    "2",
+    "10"
+   ],
+   [
+    "EBOB(24, 36) kaçtır?",
+    "12",
+    "6",
+    "72",
+    "4"
+   ],
+   [
+    "EKOK(8, 12) kaçtır?",
+    "24",
+    "4",
+    "96",
+    "48"
+   ],
+   [
+    "İki otobüs 15 ve 20 dakikada bir kalkıyor. Saat 08:00'de birlikte kalktılarsa ilk kez ne zaman yine birlikte kalkarlar?",
+    "09:00",
+    "08:35",
+    "08:30",
+    "09:20"
+   ],
+   [
+    "48 elma ve 60 armut, her sepette aynı sayıda elma ve aynı sayıda armut olacak şekilde en çok kaç sepete paylaştırılır?",
+    "12",
+    "6",
+    "24",
+    "4"
+   ],
+   [
+    "EBOB(a, b) = 4 ve a·b = 240 ise EKOK(a, b) kaçtır?",
+    "60",
+    "960",
+    "236",
+    "40"
+   ],
+   [
+    "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+    "8 ve 15",
+    "12 ve 18",
+    "9 ve 15",
+    "14 ve 21"
+   ],
+   [
+    "3, 4 ve 5'e bölündüğünde her seferinde 2 kalanını veren 2'den büyük en küçük sayı kaçtır?",
+    "62",
+    "60",
+    "58",
+    "122"
+   ],
+   [
+    "18 cm × 24 cm'lik bir dikdörtgen, boşluk kalmadan en büyük eş karelere bölünüyor. Kaç kare elde edilir?",
+    "12",
+    "6",
+    "24",
+    "9"
+   ]
+  ]
+ },
+ {
+  "title": "Divan Edebiyatının Şairleri ve Nazım Biçimleri",
+  "language": "tr",
+  "level": "çətin",
+  "total_min": 6,
+  "questions": [
+   [
+    "Türk edebiyatının en ünlü \"Leylâ vü Mecnûn\" mesnevisini kim yazmıştır?",
+    "Fuzûlî",
+    "Bâkî",
+    "Nedîm",
+    "Nef'î"
+   ],
+   [
+    "\"Sultânü'ş-şuarâ\" (şairlerin sultanı) unvanıyla anılan şair kimdir?",
+    "Bâkî",
+    "Şeyh Gâlib",
+    "Fuzûlî",
+    "Nâbî"
+   ],
+   [
+    "Lâle Devri'nin şairi olup şiirinde mahallîleşmeyi (yerlileşmeyi) öne çıkaran kimdir?",
+    "Nedîm",
+    "Nef'î",
+    "Fuzûlî",
+    "Bâkî"
+   ],
+   [
+    "Divan şiirinde kullanılan ölçü hangisidir?",
+    "Aruz ölçüsü",
+    "Hece ölçüsü",
+    "Serbest ölçü",
+    "Vezinsiz"
+   ],
+   [
+    "\"Hüsn ü Aşk\" mesnevisinin yazarı kimdir?",
+    "Şeyh Gâlib",
+    "Nâbî",
+    "Nedîm",
+    "Bâkî"
+   ],
+   [
+    "Her beyti kendi içinde kafiyelenen ve uzun hikâyelerin anlatıldığı nazım biçimi hangisidir?",
+    "Mesnevi",
+    "Gazel",
+    "Rubai",
+    "Kaside"
+   ],
+   [
+    "Divan şiirinde temel nazım birimi nedir?",
+    "Beyit",
+    "Dörtlük",
+    "Bent",
+    "Kıta"
+   ],
+   [
+    "\"Sihâm-ı Kazâ\" adlı hicivleriyle tanınan şair kimdir?",
+    "Nef'î",
+    "Fuzûlî",
+    "Şeyh Gâlib",
+    "Nedîm"
+   ],
+   [
+    "Kasidede şairin padişahı veya devlet büyüğünü övdüğü bölüme ne ad verilir?",
+    "Methiye",
+    "Nesib",
+    "Tegazzül",
+    "Dua"
+   ],
+   [
+    "Gazelin ilk beytine ne ad verilir?",
+    "Matla",
+    "Makta",
+    "Şah beyit",
+    "Redif"
+   ]
+  ]
  }
 ]
