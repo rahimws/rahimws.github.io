@@ -459,5 +459,239 @@
     "70°"
    ]
   ]
+ },
+ {
+  "title": "Fleuves et reliefs de France",
+  "language": "fr",
+  "level": "asan",
+  "total_min": 5,
+  "questions": [
+   [
+    "Quel est le plus long fleuve qui coule entièrement en France ?",
+    "La Loire",
+    "La Seine",
+    "Le Rhône",
+    "La Garonne"
+   ],
+   [
+    "Quel est le plus haut sommet de France ?",
+    "Le mont Blanc",
+    "Le puy de Dôme",
+    "Le Vignemale",
+    "Le Ballon d'Alsace"
+   ],
+   [
+    "Quel fleuve traverse Paris ?",
+    "La Seine",
+    "La Loire",
+    "La Meuse",
+    "Le Rhin"
+   ],
+   [
+    "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+    "Les Pyrénées",
+    "Les Alpes",
+    "Le Jura",
+    "Les Vosges"
+   ],
+   [
+    "Dans quelle mer se jette le Rhône ?",
+    "La mer Méditerranée",
+    "La mer du Nord",
+    "La Manche",
+    "L'océan Atlantique"
+   ],
+   [
+    "Quelle ville se trouve au confluent du Rhône et de la Saône ?",
+    "Lyon",
+    "Marseille",
+    "Dijon",
+    "Grenoble"
+   ],
+   [
+    "Quelle grande ville est traversée par la Garonne ?",
+    "Bordeaux",
+    "Nantes",
+    "Lille",
+    "Strasbourg"
+   ],
+   [
+    "Quel fleuve marque une partie de la frontière entre la France et l'Allemagne ?",
+    "Le Rhin",
+    "La Seine",
+    "La Dordogne",
+    "Le Rhône"
+   ],
+   [
+    "Dans quelle mer se trouve la Corse ?",
+    "La mer Méditerranée",
+    "La mer du Nord",
+    "La Manche",
+    "La mer Baltique"
+   ],
+   [
+    "Quel massif ancien, au centre du pays, possède d'anciens volcans comme la chaîne des Puys ?",
+    "Le Massif central",
+    "Les Alpes",
+    "Les Pyrénées",
+    "Le Jura"
+   ]
+  ]
+ },
+ {
+  "title": "Les temps de l'indicatif",
+  "language": "fr",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "« Nous finissions » est conjugué à quel temps ?",
+    "Imparfait",
+    "Passé simple",
+    "Présent",
+    "Futur simple"
+   ],
+   [
+    "« Il alla » est conjugué à quel temps ?",
+    "Passé simple",
+    "Imparfait",
+    "Passé composé",
+    "Futur antérieur"
+   ],
+   [
+    "Quel auxiliaire utilise le verbe « venir » au passé composé ?",
+    "Être",
+    "Avoir",
+    "Aller",
+    "Faire"
+   ],
+   [
+    "« J'aurai fini » est conjugué à quel temps ?",
+    "Futur antérieur",
+    "Futur simple",
+    "Plus-que-parfait",
+    "Conditionnel présent"
+   ],
+   [
+    "« Ils avaient mangé » est conjugué à quel temps ?",
+    "Plus-que-parfait",
+    "Passé composé",
+    "Imparfait",
+    "Passé antérieur"
+   ],
+   [
+    "Complète : « Hier, elle ___ (partir) à huit heures. »",
+    "est partie",
+    "a parti",
+    "partait",
+    "est parti"
+   ],
+   [
+    "Complète : « Chaque été, nous ___ (aller) à la mer. »",
+    "allions",
+    "allâmes",
+    "sommes allés",
+    "irons"
+   ],
+   [
+    "Quelle est la forme du futur simple de « voir » à la 1re personne du singulier ?",
+    "je verrai",
+    "je voirai",
+    "je vois",
+    "je vis"
+   ],
+   [
+    "Quelle est la forme du passé simple de « être » à la 3e personne du pluriel ?",
+    "ils furent",
+    "ils étaient",
+    "ils seront",
+    "ils ont été"
+   ],
+   [
+    "Quelle phrase est correctement accordée ?",
+    "Les filles sont arrivées.",
+    "Les filles sont arrivé.",
+    "Les filles ont arrivées.",
+    "Les filles sont arrivés."
+   ]
+  ]
+ },
+ {
+  "title": "La Première Guerre mondiale",
+  "language": "fr",
+  "level": "çətin",
+  "total_min": 6,
+  "questions": [
+   [
+    "Quel événement déclenche la crise qui mène à la guerre en 1914 ?",
+    "L'assassinat de l'archiduc François-Ferdinand à Sarajevo",
+    "L'invasion de la Pologne",
+    "La révolution russe",
+    "Le naufrage du Titanic"
+   ],
+   [
+    "Quels pays formaient la Triple-Entente ?",
+    "France, Royaume-Uni, Russie",
+    "Allemagne, Autriche-Hongrie, Italie",
+    "France, Royaume-Uni, États-Unis",
+    "Russie, Serbie, Italie"
+   ],
+   [
+    "Quel pays, membre de la Triple-Alliance, entre en guerre aux côtés de l'Entente en 1915 ?",
+    "L'Italie",
+    "L'Empire ottoman",
+    "La Bulgarie",
+    "L'Espagne"
+   ],
+   [
+    "Quelle bataille de 1916, qui a duré environ dix mois, est devenue le symbole de la résistance française ?",
+    "Verdun",
+    "La Marne",
+    "Le Chemin des Dames",
+    "Les Dardanelles"
+   ],
+   [
+    "Quelle bataille de septembre 1914 arrête l'avancée allemande vers Paris ?",
+    "La Marne",
+    "La Somme",
+    "Verdun",
+    "Tannenberg"
+   ],
+   [
+    "En quelle année les États-Unis entrent-ils en guerre ?",
+    "1917",
+    "1914",
+    "1915",
+    "1918"
+   ],
+   [
+    "Par quel traité la Russie bolchevique se retire-t-elle de la guerre en 1918 ?",
+    "Le traité de Brest-Litovsk",
+    "Le traité de Versailles",
+    "Le traité de Sèvres",
+    "Le traité de Trianon"
+   ],
+   [
+    "Quel surnom donnait-on aux soldats français de cette guerre ?",
+    "Les poilus",
+    "Les grognards",
+    "Les sans-culottes",
+    "Les chouans"
+   ],
+   [
+    "Quelle est la date de l'armistice qui met fin aux combats ?",
+    "11 novembre 1918",
+    "8 mai 1918",
+    "28 juin 1919",
+    "14 juillet 1918"
+   ],
+   [
+    "Que prévoit, entre autres, le traité de Versailles pour la France ?",
+    "Le retour de l'Alsace-Moselle à la France",
+    "L'annexion de la Rhénanie par la France",
+    "La cession de la Corse",
+    "La fin de l'empire colonial français"
+   ]
+  ]
  }
 ]
