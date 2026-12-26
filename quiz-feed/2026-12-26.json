@@ -225,5 +225,239 @@
     "Mübadilə"
    ]
   ]
+ },
+ {
+  "title": "Energy Resources and Conservation",
+  "language": "en",
+  "level": "asan",
+  "total_min": 5,
+  "questions": [
+   [
+    "Which of these energy resources is renewable?",
+    "Wind",
+    "Coal",
+    "Natural gas",
+    "Oil"
+   ],
+   [
+    "What is the unit of energy?",
+    "Joule",
+    "Watt",
+    "Newton",
+    "Volt"
+   ],
+   [
+    "A stretched spring stores which type of energy?",
+    "Elastic potential",
+    "Kinetic",
+    "Thermal",
+    "Nuclear"
+   ],
+   [
+    "As a ball falls, its gravitational potential energy is mainly converted into:",
+    "Kinetic energy",
+    "Chemical energy",
+    "Elastic energy",
+    "Sound energy"
+   ],
+   [
+    "Solar panels convert light energy into:",
+    "Electrical energy",
+    "Chemical energy",
+    "Kinetic energy",
+    "Nuclear energy"
+   ],
+   [
+    "Burning fossil fuels releases which gas that is linked to climate change?",
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Helium"
+   ],
+   [
+    "What does the law of conservation of energy say?",
+    "Energy cannot be created or destroyed, only transferred",
+    "Energy is used up when we use it",
+    "Energy always becomes light",
+    "Energy can be created by machines"
+   ],
+   [
+    "Which of these reduces heat loss from a house?",
+    "Loft insulation",
+    "Opening windows",
+    "Thin curtains",
+    "Single glazing"
+   ],
+   [
+    "Hydroelectric power stations use the energy of:",
+    "Falling water",
+    "Wind",
+    "Sunlight",
+    "Burning wood"
+   ],
+   [
+    "Which resource can produce electricity day and night in any weather?",
+    "Geothermal",
+    "Solar panels",
+    "Wind turbines",
+    "Wave power"
+   ]
+  ]
+ },
+ {
+  "title": "Shakespeare's Plays",
+  "language": "en",
+  "level": "orta",
+  "total_min": 5,
+  "questions": [
+   [
+    "In which city is Romeo and Juliet set?",
+    "Verona",
+    "Venice",
+    "Rome",
+    "Florence"
+   ],
+   [
+    "The line 'To be, or not to be' comes from which play?",
+    "Hamlet",
+    "Macbeth",
+    "King Lear",
+    "Othello"
+   ],
+   [
+    "Which play opens with three witches?",
+    "Macbeth",
+    "The Tempest",
+    "Twelfth Night",
+    "Julius Caesar"
+   ],
+   [
+    "What is Romeo's family name?",
+    "Montague",
+    "Capulet",
+    "Prospero",
+    "Tybalt"
+   ],
+   [
+    "In Othello, who tricks Othello into believing his wife is unfaithful?",
+    "Iago",
+    "Cassio",
+    "Roderigo",
+    "Brabantio"
+   ],
+   [
+    "What was the name of the London theatre linked with Shakespeare's company?",
+    "The Globe",
+    "The Rose Garden",
+    "The Swan Lake",
+    "The Royal Albert"
+   ],
+   [
+    "In which town was Shakespeare born?",
+    "Stratford-upon-Avon",
+    "London",
+    "Oxford",
+    "Canterbury"
+   ],
+   [
+    "How many lines does a Shakespearean sonnet have?",
+    "14",
+    "10",
+    "12",
+    "16"
+   ],
+   [
+    "In her sleepwalking scene, what does Lady Macbeth try to wash from her hands?",
+    "Blood",
+    "Ink",
+    "Mud",
+    "Poison"
+   ],
+   [
+    "Who is the magician who rules the island in The Tempest?",
+    "Prospero",
+    "Ariel",
+    "Caliban",
+    "Oberon"
+   ]
+  ]
+ },
+ {
+  "title": "Circle Theorems",
+  "language": "en",
+  "level": "çətin",
+  "total_min": 8,
+  "questions": [
+   [
+    "An angle at the circumference is 35°. What is the angle at the centre subtended by the same arc?",
+    "70°",
+    "35°",
+    "145°",
+    "17.5°"
+   ],
+   [
+    "Triangle ABC is drawn in a circle with AB as a diameter. If angle A = 28°, what is angle B?",
+    "62°",
+    "28°",
+    "90°",
+    "152°"
+   ],
+   [
+    "In a cyclic quadrilateral, one angle is 110°. What is the opposite angle?",
+    "70°",
+    "110°",
+    "250°",
+    "90°"
+   ],
+   [
+    "A tangent from P touches a circle with centre O at T. The radius is 5 cm and OP = 13 cm. Find PT.",
+    "12 cm",
+    "8 cm",
+    "18 cm",
+    "√194 cm"
+   ],
+   [
+    "Tangents PA and PB touch a circle with centre O. If angle APB = 50°, what is angle AOB?",
+    "130°",
+    "50°",
+    "100°",
+    "40°"
+   ],
+   [
+    "The angle between a tangent and chord AB is 64°. What is the angle subtended by AB in the alternate segment?",
+    "64°",
+    "26°",
+    "116°",
+    "32°"
+   ],
+   [
+    "The reflex angle AOB at the centre is 240°. Point C lies on the minor arc AB. Find angle ACB.",
+    "120°",
+    "60°",
+    "240°",
+    "80°"
+   ],
+   [
+    "A chord of length 16 cm is 6 cm from the centre of the circle. What is the radius?",
+    "10 cm",
+    "8 cm",
+    "22 cm",
+    "√28 cm"
+   ],
+   [
+    "Points C and D lie on the same arc, on the same side of chord AB. If angle ACB = 42°, what is angle ADB?",
+    "42°",
+    "84°",
+    "138°",
+    "21°"
+   ],
+   [
+    "In cyclic quadrilateral ABCD, angle A = (2x + 10)° and angle C = (3x − 5)°. Find angle A.",
+    "80°",
+    "35°",
+    "100°",
+    "70°"
+   ]
+  ]
  }
 ]
