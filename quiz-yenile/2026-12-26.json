@@ -1,0 +1,2393 @@
+[
+ {
+  "title": "Xətti tənliklər və məsələlər",
+  "language": "az",
+  "subject": "Riyaziyyat",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 260,
+  "questions": [
+   {
+    "question": "3x + 5 = 20 tənliyini həll edin.",
+    "options": [
+     "x = 5",
+     "x = 15",
+     "x = 25/3",
+     "x = 4"
+    ],
+    "correct_index": 0,
+    "explanation": "3x = 20 − 5 = 15, x = 15 : 3 = 5."
+   },
+   {
+    "question": "2x − 7 = 9 tənliyinin kökü hansıdır?",
+    "options": [
+     "1",
+     "8",
+     "16",
+     "2"
+    ],
+    "correct_index": 1,
+    "explanation": "2x = 9 + 7 = 16, x = 8."
+   },
+   {
+    "question": "5(x − 2) = 25 tənliyinin kökü hansıdır?",
+    "options": [
+     "3",
+     "5",
+     "7",
+     "27/5"
+    ],
+    "correct_index": 2,
+    "explanation": "x − 2 = 25 : 5 = 5, x = 7."
+   },
+   {
+    "question": "x/4 = 6 tənliyinin kökü hansıdır?",
+    "options": [
+     "1,5",
+     "10",
+     "2",
+     "24"
+    ],
+    "correct_index": 3,
+    "explanation": "x = 6 · 4 = 24."
+   },
+   {
+    "question": "7x = 3x + 36 tənliyinin kökü hansıdır?",
+    "options": [
+     "9",
+     "4,5",
+     "3,6",
+     "6"
+    ],
+    "correct_index": 0,
+    "explanation": "7x − 3x = 36, 4x = 36, x = 9."
+   },
+   {
+    "question": "Hansı tənliyin kökü 3-dür?",
+    "options": [
+     "3x − 1 = 9",
+     "x + 5 = 2",
+     "2x + 1 = 7",
+     "4x = 10"
+    ],
+    "correct_index": 2,
+    "explanation": "2·3 + 1 = 7 doğrudur; digərlərinin kökləri 10/3, −3 və 2,5-dir."
+   },
+   {
+    "question": "Ədədi 3-ə vurub hasildən 4 çıxdıqda 17 alındı. Bu ədəd hansıdır?",
+    "options": [
+     "5",
+     "7",
+     "6",
+     "21"
+    ],
+    "correct_index": 1,
+    "explanation": "3x − 4 = 17, 3x = 21, x = 7."
+   },
+   {
+    "question": "Ana 36, qızı 12 yaşındadır. Neçə ildən sonra ana qızından 2 dəfə böyük olar?",
+    "options": [
+     "6",
+     "10",
+     "24",
+     "12"
+    ],
+    "correct_index": 3,
+    "explanation": "36 + x = 2(12 + x), 36 + x = 24 + 2x, x = 12."
+   },
+   {
+    "question": "Düzbucaqlının perimetri 30 sm, uzunluğu enindən 3 sm çoxdur. Eni nə qədərdir?",
+    "options": [
+     "6 sm",
+     "9 sm",
+     "7,5 sm",
+     "12 sm"
+    ],
+    "correct_index": 0,
+    "explanation": "2(x + x + 3) = 30, 2x + 3 = 15, x = 6 sm."
+   },
+   {
+    "question": "0,5x + 2 = 6 tənliyinin kökü hansıdır?",
+    "options": [
+     "4",
+     "8",
+     "16",
+     "2"
+    ],
+    "correct_index": 1,
+    "explanation": "0,5x = 4, x = 4 : 0,5 = 8."
+   },
+   {
+    "question": "−2x = 14 tənliyinin kökü hansıdır?",
+    "options": [
+     "7",
+     "−28",
+     "−7",
+     "12"
+    ],
+    "correct_index": 2,
+    "explanation": "x = 14 : (−2) = −7."
+   },
+   {
+    "question": "Ardıcıl iki natural ədədin cəmi 37-dir. Kiçik ədəd hansıdır?",
+    "options": [
+     "17",
+     "19",
+     "36",
+     "18"
+    ],
+    "correct_index": 3,
+    "explanation": "x + (x + 1) = 37, 2x = 36, x = 18."
+   },
+   {
+    "question": "Hansı tənliyin kökü yoxdur?",
+    "options": [
+     "2x + 3 = 5",
+     "2x + 3 = 2x + 5",
+     "2x = 0",
+     "x + 3 = 3 + x"
+    ],
+    "correct_index": 1,
+    "explanation": "2x + 3 = 2x + 5 tənliyində 3 = 5 alınır, bu yanlışdır, deməli kök yoxdur."
+   }
+  ]
+ },
+ {
+  "title": "Səfəvilər dövləti",
+  "language": "az",
+  "subject": "Tarix",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 375,
+  "questions": [
+   {
+    "question": "Səfəvi dövlətinin banisi kimdir?",
+    "options": [
+     "Şah Abbas I",
+     "Şah İsmayıl I",
+     "Şah Təhmasib I",
+     "Uzun Həsən"
+    ],
+    "correct_index": 1,
+    "explanation": "Səfəvi dövlətini 1501-ci ildə Şah İsmayıl I yaratmışdır."
+   },
+   {
+    "question": "Səfəvi dövləti neçənci ildə yaranmışdır?",
+    "options": [
+     "1501",
+     "1514",
+     "1555",
+     "1736"
+    ],
+    "correct_index": 0,
+    "explanation": "Şərur döyüşündən sonra, 1501-ci ildə Şah İsmayıl Təbrizdə taxta çıxdı."
+   },
+   {
+    "question": "Səfəvi dövlətinin ilk paytaxtı hansı şəhər olmuşdur?",
+    "options": [
+     "Qəzvin",
+     "İsfahan",
+     "Təbriz",
+     "Ərdəbil"
+    ],
+    "correct_index": 2,
+    "explanation": "1501-ci ildə Təbriz paytaxt elan edildi."
+   },
+   {
+    "question": "1514-cü il Çaldıran döyüşündə Səfəvilər kimə qarşı vuruşmuşdur?",
+    "options": [
+     "Şeybanilər",
+     "Böyük Moğollar",
+     "Ağqoyunlular",
+     "Osmanlı dövləti"
+    ],
+    "correct_index": 3,
+    "explanation": "Çaldıranda Şah İsmayılın qoşunu Sultan I Səlimin Osmanlı ordusu ilə vuruşdu."
+   },
+   {
+    "question": "1500-cü ildə Şirvanşah Fərrux Yasar hansı döyüşdə məğlub oldu?",
+    "options": [
+     "Cabanı döyüşü",
+     "Şərur döyüşü",
+     "Çaldıran döyüşü",
+     "Mərv döyüşü"
+    ],
+    "correct_index": 0,
+    "explanation": "1500-cü ildə Cabanı yaxınlığında İsmayılın qızılbaşları Fərrux Yasarı məğlub etdi."
+   },
+   {
+    "question": "1501-ci il Şərur döyüşündə kim məğlub edildi?",
+    "options": [
+     "Fərrux Yasar",
+     "Əlvənd Mirzə",
+     "Sultan Səlim",
+     "Məhəmməd Şeybani"
+    ],
+    "correct_index": 1,
+    "explanation": "Şərurda Ağqoyunlu hökmdarı Əlvənd Mirzə məğlub oldu və Təbrizə yol açıldı."
+   },
+   {
+    "question": "Paytaxtı Təbrizdən Qəzvinə köçürən Səfəvi hökmdarı kimdir?",
+    "options": [
+     "Şah İsmayıl I",
+     "Şah Abbas I",
+     "Şah Təhmasib I",
+     "Sultan Hüseyn"
+    ],
+    "correct_index": 2,
+    "explanation": "Osmanlı hücumları təhlükəsinə görə Şah Təhmasib I paytaxtı Qəzvinə köçürdü."
+   },
+   {
+    "question": "Paytaxtı İsfahana köçürən Səfəvi hökmdarı kimdir?",
+    "options": [
+     "Şah Abbas I",
+     "Şah Təhmasib I",
+     "Şah İsmayıl I",
+     "Şah Səfi"
+    ],
+    "correct_index": 0,
+    "explanation": "XVI əsrin sonunda Şah Abbas I paytaxtı İsfahana köçürdü."
+   },
+   {
+    "question": "Səfəvi sarayında və orduda əsasən hansı dil işlənirdi?",
+    "options": [
+     "Ərəb dili",
+     "Gürcü dili",
+     "Azərbaycan türkcəsi",
+     "Urdu dili"
+    ],
+    "correct_index": 2,
+    "explanation": "Qızılbaş ordusu və saray Azərbaycan türkcəsində danışırdı."
+   },
+   {
+    "question": "Səfəvi qoşununun əsasını təşkil edən türk tayfaları necə adlanırdı?",
+    "options": [
+     "Yeniçərilər",
+     "Məmlüklər",
+     "Kazaklar",
+     "Qızılbaşlar"
+    ],
+    "correct_index": 3,
+    "explanation": "Başlarına qırmızı papaq qoyduqları üçün onlar qızılbaş adlanırdı."
+   },
+   {
+    "question": "Şah İsmayıl I şeirlərini hansı təxəllüslə yazmışdır?",
+    "options": [
+     "Füzuli",
+     "Xətai",
+     "Nəsimi",
+     "Vahid"
+    ],
+    "correct_index": 1,
+    "explanation": "Şah İsmayıl Xətai təxəllüsü ilə şeirlər və \"Dəhnamə\" poemasını yazmışdır."
+   },
+   {
+    "question": "Şah Abbas I qızılbaş əmirlərinin təsirini zəiflətmək üçün nə yaratdı?",
+    "options": [
+     "Daimi nizami ordu",
+     "Yeniçəri korpusu",
+     "Parlament",
+     "Divani-Hümayun"
+    ],
+    "correct_index": 0,
+    "explanation": "O, şaha tabe olan daimi ordu yaradaraq əmirlərin gücünü azaltdı."
+   },
+   {
+    "question": "Səfəvilərin hakimiyyətinə son qoyan Muğan qurultayı neçənci ildə keçirildi?",
+    "options": [
+     "1722",
+     "1747",
+     "1501",
+     "1736"
+    ],
+    "correct_index": 3,
+    "explanation": "1736-cı ildə Muğan qurultayında Nadir özünü şah elan etdi."
+   },
+   {
+    "question": "1722-ci ildə İsfahanı tutaraq Şah Sultan Hüseyni taxtdan salanlar kim idi?",
+    "options": [
+     "Osmanlılar",
+     "Əfqanlar",
+     "Ruslar",
+     "Özbəklər"
+    ],
+    "correct_index": 1,
+    "explanation": "Mir Mahmudun başçılıq etdiyi əfqanlar 1722-ci ildə İsfahanı ələ keçirdi."
+   },
+   {
+    "question": "Səfəvi sülaləsi öz adını kimin adından almışdır?",
+    "options": [
+     "Şeyx Cüneyd",
+     "Şeyx Heydər",
+     "Şeyx Səfiəddin",
+     "Şeyx Zahid"
+    ],
+    "correct_index": 2,
+    "explanation": "Sülalə Ərdəbildə təriqət yaratmış Şeyx Səfiəddinin adını daşıyır."
+   }
+  ]
+ },
+ {
+  "title": "Kimyəvi reaksiyaların növləri",
+  "language": "az",
+  "subject": "Kimya",
+  "grade": 8,
+  "difficulty": "Çətin",
+  "time_seconds": 320,
+  "questions": [
+   {
+    "question": "CaCO₃ → CaO + CO₂ reaksiyası hansı növə aiddir?",
+    "options": [
+     "Birləşmə",
+     "Parçalanma",
+     "Əvəzetmə",
+     "Mübadilə"
+    ],
+    "correct_index": 1,
+    "explanation": "Bir mürəkkəb maddədən iki yeni maddə alınır – bu, parçalanmadır."
+   },
+   {
+    "question": "Zn + 2HCl → ZnCl₂ + H₂ reaksiyası hansı növə aiddir?",
+    "options": [
+     "Mübadilə",
+     "Birləşmə",
+     "Əvəzetmə",
+     "Parçalanma"
+    ],
+    "correct_index": 2,
+    "explanation": "Sink turşuda hidrogeni əvəz edir: bəsit və mürəkkəb maddədən yeni bəsit və mürəkkəb maddə alınır."
+   },
+   {
+    "question": "Turşu ilə əsas arasında gedən mübadilə reaksiyası necə adlanır?",
+    "options": [
+     "Hidroliz",
+     "Oksidləşmə",
+     "Polimerləşmə",
+     "Neytrallaşma"
+    ],
+    "correct_index": 3,
+    "explanation": "Turşu ilə əsas reaksiyaya girəndə duz və su alınır – neytrallaşma."
+   },
+   {
+    "question": "Al + O₂ → Al₂O₃ tənliyi əmsallarla bərabərləşdirildikdə əmsalların cəmi nə olar?",
+    "options": [
+     "9",
+     "5",
+     "7",
+     "12"
+    ],
+    "correct_index": 0,
+    "explanation": "4Al + 3O₂ → 2Al₂O₃; 4 + 3 + 2 = 9."
+   },
+   {
+    "question": "Hansı reaksiya ekzotermikdir (istilik ayrılır)?",
+    "options": [
+     "CaCO₃ → CaO + CO₂",
+     "CH₄ + 2O₂ → CO₂ + 2H₂O",
+     "2H₂O → 2H₂ + O₂",
+     "N₂ + O₂ → 2NO"
+    ],
+    "correct_index": 1,
+    "explanation": "Metanın yanması istilik ayırır; digər reaksiyalar üçün enerji sərf olunur."
+   },
+   {
+    "question": "Hansı maddələrin məhlulları arasında mübadilə reaksiyası sona qədər gedir?",
+    "options": [
+     "NaCl + KNO₃",
+     "KCl + NaNO₃",
+     "BaCl₂ + Na₂SO₄",
+     "Na₂SO₄ + KCl"
+    ],
+    "correct_index": 2,
+    "explanation": "BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl: çöküntü əmələ gəlir."
+   },
+   {
+    "question": "Hansı reaksiya oksidləşmə-reduksiya reaksiyası deyil?",
+    "options": [
+     "Zn + 2HCl → ZnCl₂ + H₂",
+     "2H₂ + O₂ → 2H₂O",
+     "Fe + CuSO₄ → FeSO₄ + Cu",
+     "NaOH + HCl → NaCl + H₂O"
+    ],
+    "correct_index": 3,
+    "explanation": "Neytrallaşmada heç bir elementin oksidləşmə dərəcəsi dəyişmir."
+   },
+   {
+    "question": "H₂O₂-nin MnO₂ iştirakı ilə parçalanmasında MnO₂ hansı rolu oynayır?",
+    "options": [
+     "Katalizator",
+     "Reagent (sərf olunur)",
+     "Reaksiya məhsulu",
+     "İnhibitor"
+    ],
+    "correct_index": 0,
+    "explanation": "MnO₂ reaksiyanı sürətləndirir, özü isə sərf olunmur – katalizatordur."
+   }
+  ]
+ },
+ {
+  "title": "Energy Resources and Conservation",
+  "language": "en",
+  "subject": "Physics",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 300,
+  "questions": [
+   {
+    "question": "What does the law of conservation of energy say?",
+    "options": [
+     "Energy cannot be created or destroyed",
+     "Energy is always lost as heat",
+     "Energy can be made from nothing",
+     "Energy only comes from the Sun"
+    ],
+    "correct_index": 0,
+    "explanation": "Energy can only be transferred or changed from one form to another; the total stays the same."
+   },
+   {
+    "question": "Which of these is a renewable energy resource?",
+    "options": [
+     "Coal",
+     "Oil",
+     "Wind",
+     "Natural gas"
+    ],
+    "correct_index": 2,
+    "explanation": "Wind will not run out, while coal, oil and gas are fossil fuels."
+   },
+   {
+    "question": "Which of these is a fossil fuel?",
+    "options": [
+     "Solar power",
+     "Wind power",
+     "Geothermal power",
+     "Natural gas"
+    ],
+    "correct_index": 3,
+    "explanation": "Natural gas formed from the remains of ancient living things, like coal and oil."
+   },
+   {
+    "question": "What type of energy is stored in a stretched spring?",
+    "options": [
+     "Kinetic energy",
+     "Elastic potential energy",
+     "Sound energy",
+     "Nuclear energy"
+    ],
+    "correct_index": 1,
+    "explanation": "Stretching or squashing an object stores elastic potential energy."
+   },
+   {
+    "question": "What type of energy does a moving object have?",
+    "options": [
+     "Kinetic energy",
+     "Chemical energy",
+     "Elastic energy",
+     "Nuclear energy"
+    ],
+    "correct_index": 0,
+    "explanation": "All moving objects have kinetic energy."
+   },
+   {
+    "question": "What is the SI unit of energy?",
+    "options": [
+     "Newton",
+     "Watt",
+     "Joule",
+     "Volt"
+    ],
+    "correct_index": 2,
+    "explanation": "Energy is measured in joules (J)."
+   },
+   {
+    "question": "A solar panel changes light energy into which type of energy?",
+    "options": [
+     "Chemical energy",
+     "Sound energy",
+     "Kinetic energy",
+     "Electrical energy"
+    ],
+    "correct_index": 3,
+    "explanation": "Solar (photovoltaic) cells turn light directly into electricity."
+   },
+   {
+    "question": "What does a hydroelectric power station use to make electricity?",
+    "options": [
+     "Burning coal",
+     "Falling water",
+     "Hot rocks",
+     "Ocean waves"
+    ],
+    "correct_index": 1,
+    "explanation": "Water falling from a dam turns turbines that drive generators."
+   },
+   {
+    "question": "Which gas released by burning fossil fuels is the main cause of global warming?",
+    "options": [
+     "Carbon dioxide",
+     "Oxygen",
+     "Nitrogen",
+     "Helium"
+    ],
+    "correct_index": 0,
+    "explanation": "Burning fossil fuels releases carbon dioxide, a greenhouse gas."
+   },
+   {
+    "question": "What type of energy is stored in food and fuels?",
+    "options": [
+     "Thermal energy",
+     "Kinetic energy",
+     "Light energy",
+     "Chemical energy"
+    ],
+    "correct_index": 3,
+    "explanation": "Food and fuels store chemical energy that is released when they react."
+   },
+   {
+    "question": "A ball is held still high above the ground. What energy store does it have?",
+    "options": [
+     "Kinetic energy",
+     "Elastic potential energy",
+     "Gravitational potential energy",
+     "Sound energy"
+    ],
+    "correct_index": 2,
+    "explanation": "Objects raised above the ground store gravitational potential energy."
+   },
+   {
+    "question": "Where does geothermal energy come from?",
+    "options": [
+     "Wind over the sea",
+     "Heat inside the Earth",
+     "Tides of the ocean",
+     "Light from the Sun"
+    ],
+    "correct_index": 1,
+    "explanation": "Geothermal power uses heat from hot rocks deep underground."
+   },
+   {
+    "question": "A lamp uses 100 J of electrical energy and gives out 20 J of light. How much is wasted as heat?",
+    "options": [
+     "80 J",
+     "20 J",
+     "100 J",
+     "120 J"
+    ],
+    "correct_index": 0,
+    "explanation": "Energy is conserved: 100 J − 20 J = 80 J is wasted as heat."
+   },
+   {
+    "question": "Which action best reduces the energy needed to heat a home?",
+    "options": [
+     "Opening windows in winter",
+     "Using more light bulbs",
+     "Insulating the loft",
+     "Leaving the TV on standby"
+    ],
+    "correct_index": 2,
+    "explanation": "Loft insulation reduces heat lost through the roof."
+   },
+   {
+    "question": "Why are fossil fuels called non-renewable?",
+    "options": [
+     "They are found only underground",
+     "They release no pollution",
+     "They come from the Sun",
+     "They take millions of years to form"
+    ],
+    "correct_index": 3,
+    "explanation": "We use fossil fuels much faster than they can form, so they will run out."
+   }
+  ]
+ },
+ {
+  "title": "Shakespeare's Plays",
+  "language": "en",
+  "subject": "English Literature",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 125,
+  "questions": [
+   {
+    "question": "In which play does a prince say \"To be, or not to be\"?",
+    "options": [
+     "Hamlet",
+     "Macbeth",
+     "King Lear",
+     "Othello"
+    ],
+    "correct_index": 0,
+    "explanation": "Hamlet speaks this famous soliloquy while thinking about life and death."
+   },
+   {
+    "question": "In which Italian city is Romeo and Juliet set?",
+    "options": [
+     "Venice",
+     "Rome",
+     "Verona",
+     "Florence"
+    ],
+    "correct_index": 2,
+    "explanation": "The feuding Montagues and Capulets live in Verona."
+   },
+   {
+    "question": "Who persuades Macbeth to murder King Duncan?",
+    "options": [
+     "Banquo",
+     "Lady Macbeth",
+     "The three witches",
+     "Macduff"
+    ],
+    "correct_index": 1,
+    "explanation": "The witches predict he will be king, but Lady Macbeth pushes him to commit the murder."
+   },
+   {
+    "question": "In Othello, which character tricks Othello into doubting Desdemona?",
+    "options": [
+     "Cassio",
+     "Roderigo",
+     "Brabantio",
+     "Iago"
+    ],
+    "correct_index": 3,
+    "explanation": "Iago plants false evidence and lies to make Othello jealous."
+   },
+   {
+    "question": "What was the name of the London theatre linked with Shakespeare's company?",
+    "options": [
+     "The Rose",
+     "The Globe",
+     "The Old Vic",
+     "The Swan"
+    ],
+    "correct_index": 1,
+    "explanation": "Shakespeare's company, the Lord Chamberlain's Men, built the Globe in 1599."
+   }
+  ]
+ },
+ {
+  "title": "Circle Theorems",
+  "language": "en",
+  "subject": "Mathematics",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 360,
+  "questions": [
+   {
+    "question": "An arc subtends 3x at the centre and x + 15° at the circumference. Find x.",
+    "options": [
+     "30°",
+     "15°",
+     "45°",
+     "10°"
+    ],
+    "correct_index": 0,
+    "explanation": "Angle at centre = 2 × angle at circumference: 3x = 2(x + 15°), so x = 30°."
+   },
+   {
+    "question": "AB is a diameter and C is on the circle. If ∠CAB = 34°, what is ∠ABC?",
+    "options": [
+     "34°",
+     "66°",
+     "56°",
+     "146°"
+    ],
+    "correct_index": 2,
+    "explanation": "The angle in a semicircle is 90°, so ∠ABC = 180° − 90° − 34° = 56°."
+   },
+   {
+    "question": "In cyclic quadrilateral ABCD, ∠A = 2x and ∠C = x + 30°. What is ∠A?",
+    "options": [
+     "100°",
+     "50°",
+     "80°",
+     "130°"
+    ],
+    "correct_index": 0,
+    "explanation": "Opposite angles sum to 180°: 3x + 30° = 180°, so x = 50° and ∠A = 100°."
+   },
+   {
+    "question": "PT is a tangent at T to a circle with centre O and radius 5 cm. If OP = 13 cm, find PT.",
+    "options": [
+     "8 cm",
+     "18 cm",
+     "√194 cm",
+     "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation": "The tangent is perpendicular to the radius: PT = √(13² − 5²) = √144 = 12 cm."
+   },
+   {
+    "question": "Tangents from P touch a circle (centre O) at A and B. If ∠APB = 50°, find ∠AOB.",
+    "options": [
+     "50°",
+     "130°",
+     "100°",
+     "140°"
+    ],
+    "correct_index": 1,
+    "explanation": "∠OAP = ∠OBP = 90°, so in quadrilateral OAPB: ∠AOB = 360° − 90° − 90° − 50° = 130°."
+   },
+   {
+    "question": "∠AOB = 140° at the centre O. D is a point on the minor arc AB. Find ∠ADB.",
+    "options": [
+     "110°",
+     "70°",
+     "140°",
+     "40°"
+    ],
+    "correct_index": 0,
+    "explanation": "A point C on the major arc gives ∠ACB = 70°; ACBD is cyclic, so ∠ADB = 180° − 70° = 110°."
+   },
+   {
+    "question": "A tangent at A makes an angle of 58° with chord AB. What is the angle ACB in the alternate segment?",
+    "options": [
+     "32°",
+     "116°",
+     "58°",
+     "122°"
+    ],
+    "correct_index": 2,
+    "explanation": "By the alternate segment theorem, the angle between the tangent and chord equals the angle in the alternate segment."
+   },
+   {
+    "question": "A chord of length 16 cm is 6 cm from the centre of a circle. What is the radius?",
+    "options": [
+     "8 cm",
+     "11 cm",
+     "√292 cm",
+     "10 cm"
+    ],
+    "correct_index": 3,
+    "explanation": "The perpendicular from the centre bisects the chord: r = √(8² + 6²) = √100 = 10 cm."
+   },
+   {
+    "question": "O is the centre and ∠OAB = 25°. C lies on the major arc AB. Find ∠ACB.",
+    "options": [
+     "25°",
+     "65°",
+     "50°",
+     "130°"
+    ],
+    "correct_index": 1,
+    "explanation": "OA = OB, so ∠OBA = 25° and ∠AOB = 130°; the angle at the circumference is 130° ÷ 2 = 65°."
+   }
+  ]
+ },
+ {
+  "title": "Fleuves et reliefs de France",
+  "language": "fr",
+  "subject": "Géographie",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 240,
+  "questions": [
+   {
+    "question": "Quel est le plus long fleuve entièrement situé en France ?",
+    "options": [
+     "La Seine",
+     "La Garonne",
+     "La Loire",
+     "Le Rhône"
+    ],
+    "correct_index": 2,
+    "explanation": "La Loire mesure environ 1 000 km et coule uniquement en France ; le Rhône naît en Suisse."
+   },
+   {
+    "question": "Quel fleuve traverse Paris ?",
+    "options": [
+     "La Seine",
+     "La Loire",
+     "Le Rhône",
+     "La Garonne"
+    ],
+    "correct_index": 0,
+    "explanation": "La Seine traverse Paris avant de se jeter dans la Manche au Havre."
+   },
+   {
+    "question": "Quel est le plus haut sommet de France ?",
+    "options": [
+     "Le puy de Dôme",
+     "Le Vignemale",
+     "Le mont Ventoux",
+     "Le mont Blanc"
+    ],
+    "correct_index": 3,
+    "explanation": "Le mont Blanc, dans les Alpes, culmine à environ 4 800 m."
+   },
+   {
+    "question": "Dans quelle chaîne de montagnes se trouve le mont Blanc ?",
+    "options": [
+     "Les Pyrénées",
+     "Les Alpes",
+     "Les Vosges",
+     "Le Jura"
+    ],
+    "correct_index": 1,
+    "explanation": "Le mont Blanc est situé dans les Alpes, à la frontière avec l'Italie."
+   },
+   {
+    "question": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+    "options": [
+     "Les Alpes",
+     "Le Jura",
+     "Les Vosges",
+     "Les Pyrénées"
+    ],
+    "correct_index": 3,
+    "explanation": "Les Pyrénées forment la frontière naturelle entre la France et l'Espagne."
+   },
+   {
+    "question": "Dans quelle mer se jette le Rhône ?",
+    "options": [
+     "La mer Méditerranée",
+     "La Manche",
+     "La mer du Nord",
+     "La mer Baltique"
+    ],
+    "correct_index": 0,
+    "explanation": "Le Rhône se jette dans la Méditerranée en formant le delta de la Camargue."
+   },
+   {
+    "question": "Quel fleuve passe par Bordeaux ?",
+    "options": [
+     "La Loire",
+     "La Garonne",
+     "La Seine",
+     "Le Rhône"
+    ],
+    "correct_index": 1,
+    "explanation": "La Garonne traverse Toulouse et Bordeaux, puis forme l'estuaire de la Gironde."
+   },
+   {
+    "question": "Qu'est-ce que le Massif central ?",
+    "options": [
+     "Une chaîne jeune aux sommets très hauts",
+     "Une grande plaine du nord de la France",
+     "Un massif ancien aux volcans éteints",
+     "Un ensemble d'îles de l'Atlantique"
+    ],
+    "correct_index": 2,
+    "explanation": "Le Massif central est une montagne ancienne et usée, avec de nombreux volcans éteints comme le puy de Dôme."
+   },
+   {
+    "question": "Comment appelle-t-on un cours d'eau qui se jette dans la mer ou l'océan ?",
+    "options": [
+     "Un fleuve",
+     "Une rivière",
+     "Un affluent",
+     "Un canal"
+    ],
+    "correct_index": 0,
+    "explanation": "Un fleuve se jette dans la mer ; une rivière se jette dans un autre cours d'eau."
+   },
+   {
+    "question": "Dans quel océan se jette la Loire ?",
+    "options": [
+     "L'océan Indien",
+     "L'océan Pacifique",
+     "L'océan Atlantique",
+     "L'océan Arctique"
+    ],
+    "correct_index": 2,
+    "explanation": "La Loire se jette dans l'océan Atlantique près de Saint-Nazaire."
+   },
+   {
+    "question": "Où se jette la Seine ?",
+    "options": [
+     "Dans l'océan Atlantique",
+     "Dans la Méditerranée",
+     "Dans la mer du Nord",
+     "Dans la Manche"
+    ],
+    "correct_index": 3,
+    "explanation": "La Seine se jette dans la Manche, entre Le Havre et Honfleur."
+   },
+   {
+    "question": "Quelle grande région de plaines et de plateaux entoure Paris ?",
+    "options": [
+     "Le Bassin aquitain",
+     "Le Bassin parisien",
+     "La plaine d'Alsace",
+     "Le Massif armoricain"
+    ],
+    "correct_index": 1,
+    "explanation": "Le Bassin parisien est la plus vaste région de plaines et de plateaux de France, centrée sur Paris."
+   }
+  ]
+ },
+ {
+  "title": "Les temps de l'indicatif",
+  "language": "fr",
+  "subject": "Français",
+  "grade": 7,
+  "difficulty": "Orta",
+  "time_seconds": 150,
+  "questions": [
+   {
+    "question": "« Hier, nous sommes allés au cinéma. » À quel temps est le verbe ?",
+    "options": [
+     "Au plus-que-parfait",
+     "Au passé composé",
+     "Au passé simple",
+     "À l'imparfait"
+    ],
+    "correct_index": 1,
+    "explanation": "« Sommes allés » = auxiliaire être au présent + participe passé : c'est le passé composé."
+   },
+   {
+    "question": "Quelle est la forme de « finir » au futur simple, à la 1ʳᵉ personne du pluriel ?",
+    "options": [
+     "nous finissons",
+     "nous finirions",
+     "nous finîmes",
+     "nous finirons"
+    ],
+    "correct_index": 3,
+    "explanation": "Futur simple : infinitif + -ons, donc « nous finirons » ; « finirions » est le conditionnel."
+   },
+   {
+    "question": "« Quand j'étais petit, je jouais au parc. » À quel temps est « jouais » ?",
+    "options": [
+     "À l'imparfait",
+     "Au passé simple",
+     "Au présent",
+     "Au plus-que-parfait"
+    ],
+    "correct_index": 0,
+    "explanation": "La terminaison -ais exprime une habitude dans le passé : c'est l'imparfait."
+   },
+   {
+    "question": "Quelle est la forme de « être » au passé simple, 3ᵉ personne du singulier ?",
+    "options": [
+     "il fit",
+     "il était",
+     "il fut",
+     "il eut"
+    ],
+    "correct_index": 2,
+    "explanation": "Être au passé simple : je fus, tu fus, il fut ; « il fit » vient de faire, « il eut » de avoir."
+   },
+   {
+    "question": "« Elle avait déjà mangé quand je suis arrivé. » À quel temps est « avait mangé » ?",
+    "options": [
+     "Au passé composé",
+     "Au passé antérieur",
+     "Au futur antérieur",
+     "Au plus-que-parfait"
+    ],
+    "correct_index": 3,
+    "explanation": "Auxiliaire avoir à l'imparfait + participe passé : c'est le plus-que-parfait."
+   },
+   {
+    "question": "Quelle forme est au présent de l'indicatif ?",
+    "options": [
+     "vous faites",
+     "vous ferez",
+     "vous faisiez",
+     "vous fîtes"
+    ],
+    "correct_index": 0,
+    "explanation": "« Vous faites » est au présent ; ferez = futur, faisiez = imparfait, fîtes = passé simple."
+   }
+  ]
+ },
+ {
+  "title": "La Première Guerre mondiale",
+  "language": "fr",
+  "subject": "Histoire",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 280,
+  "questions": [
+   {
+    "question": "Quel événement déclenche la crise de l'été 1914 ?",
+    "options": [
+     "L'invasion de la Pologne par l'Allemagne",
+     "La révolution russe de février",
+     "L'assassinat de François-Ferdinand à Sarajevo",
+     "Le naufrage du paquebot Lusitania"
+    ],
+    "correct_index": 2,
+    "explanation": "Le 28 juin 1914, l'archiduc héritier d'Autriche-Hongrie est assassiné à Sarajevo, ce qui déclenche l'engrenage des alliances."
+   },
+   {
+    "question": "Quelle bataille de 1916, qui dure environ dix mois, est le symbole de l'enfer des tranchées pour les Français ?",
+    "options": [
+     "Verdun",
+     "La Marne",
+     "La Somme",
+     "Le Chemin des Dames"
+    ],
+    "correct_index": 0,
+    "explanation": "La bataille de Verdun dure de février à décembre 1916 et fait environ 700 000 victimes (morts, blessés, disparus)."
+   },
+   {
+    "question": "Quels pays forment la Triple-Entente en 1914 ?",
+    "options": [
+     "France, Allemagne, Italie",
+     "France, Royaume-Uni, Russie",
+     "Allemagne, Autriche-Hongrie, Italie",
+     "Royaume-Uni, États-Unis, Japon"
+    ],
+    "correct_index": 1,
+    "explanation": "La Triple-Entente réunit France, Royaume-Uni et Russie ; la Triple-Alliance, Allemagne, Autriche-Hongrie et Italie."
+   },
+   {
+    "question": "En quelle année les États-Unis entrent-ils en guerre aux côtés de l'Entente ?",
+    "options": [
+     "1914",
+     "1916",
+     "1918",
+     "1917"
+    ],
+    "correct_index": 3,
+    "explanation": "Les États-Unis déclarent la guerre à l'Allemagne en avril 1917, notamment à cause de la guerre sous-marine."
+   },
+   {
+    "question": "À quelle date l'armistice met-il fin aux combats sur le front occidental ?",
+    "options": [
+     "Le 28 juin 1919",
+     "Le 8 mai 1918",
+     "Le 11 novembre 1918",
+     "Le 11 novembre 1917"
+    ],
+    "correct_index": 2,
+    "explanation": "L'armistice est signé à Rethondes le 11 novembre 1918 ; le 28 juin 1919 est la date du traité de Versailles."
+   },
+   {
+    "question": "Quel traité de 1919 impose de lourdes conditions à l'Allemagne vaincue ?",
+    "options": [
+     "Le traité de Brest-Litovsk",
+     "Le traité de Rome",
+     "Le traité de Francfort",
+     "Le traité de Versailles"
+    ],
+    "correct_index": 3,
+    "explanation": "Le traité de Versailles (1919) déclare l'Allemagne responsable de la guerre et lui impose réparations et pertes territoriales."
+   },
+   {
+    "question": "Quel État est responsable du génocide des Arméniens en 1915-1916 ?",
+    "options": [
+     "L'Empire ottoman",
+     "L'Empire russe",
+     "L'Autriche-Hongrie",
+     "L'Empire allemand"
+    ],
+    "correct_index": 0,
+    "explanation": "Le gouvernement ottoman organise la déportation et le massacre d'environ 1,2 million d'Arméniens."
+   }
+  ]
+ },
+ {
+  "title": "Природные зоны России",
+  "language": "ru",
+  "subject": "География",
+  "grade": 8,
+  "difficulty": "Asan",
+  "time_seconds": 380,
+  "questions": [
+   {
+    "question": "Какая природная зона занимает в России наибольшую площадь?",
+    "options": [
+     "тундра",
+     "тайга",
+     "степь",
+     "смешанные леса"
+    ],
+    "correct_index": 1,
+    "explanation": "Тайга — самая обширная зона: она тянется от западных границ России до Тихого океана."
+   },
+   {
+    "question": "Какая природная зона России самая северная?",
+    "options": [
+     "тундра",
+     "лесотундра",
+     "арктические пустыни",
+     "тайга"
+    ],
+    "correct_index": 2,
+    "explanation": "Арктические пустыни расположены на островах Северного Ледовитого океана — севернее всех зон."
+   },
+   {
+    "question": "Почему в тундре почти не растут деревья?",
+    "options": [
+     "короткое холодное лето и мерзлота",
+     "засушливый жаркий климат",
+     "частые лесные пожары",
+     "солёные почвы"
+    ],
+    "correct_index": 0,
+    "explanation": "Лето в тундре короткое и холодное, а многолетняя мерзлота мешает корням деревьев."
+   },
+   {
+    "question": "Какое животное типично для тундры?",
+    "options": [
+     "сайгак",
+     "бурундук",
+     "суслик",
+     "северный олень"
+    ],
+    "correct_index": 3,
+    "explanation": "Северный олень питается ягелем и хорошо приспособлен к жизни в тундре."
+   },
+   {
+    "question": "В какой зоне формируются плодородные чернозёмы?",
+    "options": [
+     "в тайге",
+     "в тундре",
+     "в смешанных лесах",
+     "в степи"
+    ],
+    "correct_index": 3,
+    "explanation": "Чернозёмы образуются в степях из-за обилия травянистых остатков и умеренного увлажнения."
+   },
+   {
+    "question": "Какое хвойное дерево сбрасывает хвою на зиму?",
+    "options": [
+     "лиственница",
+     "сосна",
+     "ель",
+     "пихта"
+    ],
+    "correct_index": 0,
+    "explanation": "Лиственница — единственное наше хвойное дерево, которое на зиму сбрасывает хвою."
+   },
+   {
+    "question": "Какое животное характерно для степи?",
+    "options": [
+     "белый медведь",
+     "лемминг",
+     "суслик",
+     "соболь"
+    ],
+    "correct_index": 2,
+    "explanation": "Суслик — типичный грызун степей, живущий в норах."
+   },
+   {
+    "question": "Где в России находится зона субтропиков?",
+    "options": [
+     "на Прикаспийской низменности",
+     "на Черноморском побережье Кавказа",
+     "на юге Дальнего Востока",
+     "на Южном Урале"
+    ],
+    "correct_index": 1,
+    "explanation": "Небольшой участок субтропиков есть на Черноморском побережье Кавказа, в районе Сочи."
+   },
+   {
+    "question": "В каком районе России есть полупустыни и пустыни?",
+    "options": [
+     "в Западной Сибири",
+     "на Кольском полуострове",
+     "на Прикаспийской низменности",
+     "на Камчатке"
+    ],
+    "correct_index": 2,
+    "explanation": "Полупустыни и пустыни России находятся на юге, на Прикаспийской низменности."
+   },
+   {
+    "question": "Какие деревья растут в зоне смешанных лесов?",
+    "options": [
+     "только хвойные",
+     "только мелколиственные",
+     "карликовые кустарнички",
+     "хвойные и широколиственные"
+    ],
+    "correct_index": 3,
+    "explanation": "В смешанных лесах растут вместе хвойные (ель, сосна) и широколиственные (дуб, липа) деревья."
+   },
+   {
+    "question": "Какое дерево относится к широколиственным?",
+    "options": [
+     "ель",
+     "дуб",
+     "лиственница",
+     "кедровая сосна"
+    ],
+    "correct_index": 1,
+    "explanation": "Дуб — широколиственное дерево; остальные варианты — хвойные."
+   },
+   {
+    "question": "Какая зона является переходной между лесами и степями?",
+    "options": [
+     "лесотундра",
+     "лесостепь",
+     "полупустыня",
+     "тайга"
+    ],
+    "correct_index": 1,
+    "explanation": "Лесостепь — переходная зона, где участки леса чередуются со степью."
+   },
+   {
+    "question": "Какая зона лежит между тундрой и тайгой?",
+    "options": [
+     "лесотундра",
+     "лесостепь",
+     "смешанные леса",
+     "арктическая пустыня"
+    ],
+    "correct_index": 0,
+    "explanation": "Лесотундра — переходная зона от тундры к тайге с редкими низкорослыми деревьями."
+   },
+   {
+    "question": "В какой природной зоне обитает белый медведь?",
+    "options": [
+     "в тайге",
+     "в степи",
+     "в смешанных лесах",
+     "в арктических пустынях"
+    ],
+    "correct_index": 3,
+    "explanation": "Белый медведь живёт в арктических пустынях и на льдах Северного Ледовитого океана."
+   },
+   {
+    "question": "Какие почвы типичны для тайги?",
+    "options": [
+     "чернозёмы",
+     "подзолистые",
+     "каштановые",
+     "краснозёмы"
+    ],
+    "correct_index": 1,
+    "explanation": "В тайге при избытке влаги и холоде формируются бедные подзолистые почвы."
+   },
+   {
+    "question": "Почему природные зоны сменяются с севера на юг?",
+    "options": [
+     "меняется соотношение тепла и влаги",
+     "меняется высота гор",
+     "влияют морские течения",
+     "меняется долгота"
+    ],
+    "correct_index": 0,
+    "explanation": "С севера на юг растёт количество тепла и меняется увлажнение, что и определяет смену зон."
+   },
+   {
+    "question": "Как называется смена природных зон в горах с высотой?",
+    "options": [
+     "широтная зональность",
+     "континентальность",
+     "высотная поясность",
+     "муссонность"
+    ],
+    "correct_index": 2,
+    "explanation": "В горах с высотой становится холоднее, и природные пояса сменяют друг друга — это высотная поясность."
+   },
+   {
+    "question": "Какое животное — типичный обитатель тайги?",
+    "options": [
+     "тушканчик",
+     "сайгак",
+     "песец",
+     "соболь"
+    ],
+    "correct_index": 3,
+    "explanation": "Соболь — ценный пушной зверёк таёжных лесов Сибири."
+   },
+   {
+    "question": "Какое растение типично для тундры?",
+    "options": [
+     "карликовая берёза",
+     "дуб черешчатый",
+     "ковыль",
+     "саксаул"
+    ],
+    "correct_index": 0,
+    "explanation": "В тундре растут мхи, лишайники и кустарнички, например карликовая берёза."
+   }
+  ]
+ },
+ {
+  "title": "Причастие и деепричастие",
+  "language": "ru",
+  "subject": "Русский язык",
+  "grade": 7,
+  "difficulty": "Orta",
+  "time_seconds": 225,
+  "questions": [
+   {
+    "question": "Какое слово является причастием?",
+    "options": [
+     "читая",
+     "читающий",
+     "чтение",
+     "читатель"
+    ],
+    "correct_index": 1,
+    "explanation": "«Читающий» обозначает признак предмета по действию и отвечает на вопрос «какой?» — это причастие."
+   },
+   {
+    "question": "Какое слово является деепричастием?",
+    "options": [
+     "прочитанный",
+     "прочтение",
+     "прочитав",
+     "прочитал"
+    ],
+    "correct_index": 2,
+    "explanation": "«Прочитав» обозначает добавочное действие и отвечает на вопрос «что сделав?»."
+   },
+   {
+    "question": "Что обозначает деепричастие?",
+    "options": [
+     "признак предмета по действию",
+     "предмет",
+     "признак другого признака",
+     "добавочное действие"
+    ],
+    "correct_index": 3,
+    "explanation": "Деепричастие обозначает добавочное действие при основном, выраженном глаголом."
+   },
+   {
+    "question": "Какой суффикс у действительных причастий настоящего времени?",
+    "options": [
+     "-ущ-",
+     "-вш-",
+     "-енн-",
+     "-в-"
+    ],
+    "correct_index": 0,
+    "explanation": "Действительные причастия настоящего времени имеют суффиксы -ущ-/-ющ-, -ащ-/-ящ-."
+   },
+   {
+    "question": "Найдите страдательное причастие прошедшего времени.",
+    "options": [
+     "строящий",
+     "построивший",
+     "построенный",
+     "строимый"
+    ],
+    "correct_index": 2,
+    "explanation": "«Построенный» — предмет испытывает действие, суффикс -енн- указывает на прошедшее время."
+   },
+   {
+    "question": "В каком сочетании на месте пропуска пишется НН?",
+    "options": [
+     "жаре..ая картошка",
+     "ране..ый в бою солдат",
+     "варе..ое яйцо",
+     "кваше..ая капуста"
+    ],
+    "correct_index": 1,
+    "explanation": "При наличии зависимого слова («в бою») причастие пишется с НН: раненный в бою солдат."
+   },
+   {
+    "question": "В каком предложении нужно выделить причастный оборот запятыми?",
+    "options": [
+     "Сорванный ветром лист упал в лужу.",
+     "На столе лежала прочитанная мной книга.",
+     "Сверкающая на солнце река текла медленно.",
+     "Лист сорванный ветром упал в лужу."
+    ],
+    "correct_index": 3,
+    "explanation": "Причастный оборот после определяемого слова обособляется: «Лист, сорванный ветром, упал в лужу»."
+   },
+   {
+    "question": "Какое деепричастие несовершенного вида?",
+    "options": [
+     "прочитав",
+     "улыбнувшись",
+     "решая",
+     "написав"
+    ],
+    "correct_index": 2,
+    "explanation": "«Решая» отвечает на вопрос «что делая?» и образовано с суффиксом -я — это несовершенный вид."
+   },
+   {
+    "question": "В каком слове НЕ пишется слитно?",
+    "options": [
+     "(не)годуя",
+     "(не)зная",
+     "(не)думая",
+     "(не)спеша"
+    ],
+    "correct_index": 0,
+    "explanation": "С деепричастиями НЕ пишется раздельно, кроме слов, которые без НЕ не употребляются: негодуя."
+   }
+  ]
+ },
+ {
+  "title": "Тригонометрия: синус, косинус и тангенс",
+  "language": "ru",
+  "subject": "Геометрия",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 560,
+  "questions": [
+   {
+    "question": "Чему равен sin 150°?",
+    "options": [
+     "1/2",
+     "−1/2",
+     "√3/2",
+     "−√3/2"
+    ],
+    "correct_index": 0,
+    "explanation": "sin 150° = sin(180° − 30°) = sin 30° = 1/2."
+   },
+   {
+    "question": "Чему равен cos 120°?",
+    "options": [
+     "1/2",
+     "−1/2",
+     "−√3/2",
+     "√3/2"
+    ],
+    "correct_index": 1,
+    "explanation": "cos 120° = cos(180° − 60°) = −cos 60° = −1/2."
+   },
+   {
+    "question": "Чему равен tg 135°?",
+    "options": [
+     "1",
+     "√3",
+     "−1",
+     "−√3"
+    ],
+    "correct_index": 2,
+    "explanation": "tg 135° = tg(180° − 45°) = −tg 45° = −1."
+   },
+   {
+    "question": "sin α = 3/5, угол α острый. Найдите cos α.",
+    "options": [
+     "3/4",
+     "2/5",
+     "16/25",
+     "4/5"
+    ],
+    "correct_index": 3,
+    "explanation": "cos α = √(1 − 9/25) = √(16/25) = 4/5."
+   },
+   {
+    "question": "cos α = −5/13, угол α тупой. Найдите tg α.",
+    "options": [
+     "12/5",
+     "−12/5",
+     "−5/12",
+     "5/12"
+    ],
+    "correct_index": 1,
+    "explanation": "sin α = √(1 − 25/169) = 12/13; tg α = (12/13) : (−5/13) = −12/5."
+   },
+   {
+    "question": "Катеты прямоугольного треугольника 6 и 8. Найдите синус угла, противолежащего катету 6.",
+    "options": [
+     "3/5",
+     "4/5",
+     "3/4",
+     "4/3"
+    ],
+    "correct_index": 0,
+    "explanation": "Гипотенуза = √(36 + 64) = 10; sin = 6/10 = 3/5."
+   },
+   {
+    "question": "Две стороны треугольника 8 и 10, угол между ними 30°. Найдите площадь.",
+    "options": [
+     "40",
+     "20√3",
+     "20",
+     "40√3"
+    ],
+    "correct_index": 2,
+    "explanation": "S = ½ · 8 · 10 · sin 30° = 40 · ½ = 20."
+   },
+   {
+    "question": "Две стороны треугольника 5 и 8, угол между ними 60°. Найдите третью сторону.",
+    "options": [
+     "√89",
+     "9",
+     "√129",
+     "7"
+    ],
+    "correct_index": 3,
+    "explanation": "c² = 25 + 64 − 2 · 5 · 8 · ½ = 89 − 40 = 49, c = 7."
+   },
+   {
+    "question": "В треугольнике сторона a = 10, противолежащий угол A = 30°. Найдите радиус описанной окружности.",
+    "options": [
+     "10",
+     "20",
+     "5",
+     "10√3"
+    ],
+    "correct_index": 0,
+    "explanation": "По теореме синусов a / sin A = 2R: 10 : ½ = 20 = 2R, R = 10."
+   },
+   {
+    "question": "Найдите значение 2 · sin 45° · cos 45°.",
+    "options": [
+     "√2",
+     "1",
+     "1/2",
+     "2"
+    ],
+    "correct_index": 1,
+    "explanation": "2 · (√2/2) · (√2/2) = 2 · 2/4 = 1."
+   },
+   {
+    "question": "tg α = 2, угол α острый. Найдите cos α.",
+    "options": [
+     "2√5/5",
+     "1/2",
+     "√5/5",
+     "1/3"
+    ],
+    "correct_index": 2,
+    "explanation": "1 + tg²α = 1/cos²α: 1/cos²α = 5, cos α = 1/√5 = √5/5."
+   },
+   {
+    "question": "Стороны треугольника 3, 5 и 7. Найдите его наибольший угол.",
+    "options": [
+     "90°",
+     "120°",
+     "135°",
+     "150°"
+    ],
+    "correct_index": 1,
+    "explanation": "cos C = (9 + 25 − 49) / (2 · 3 · 5) = −15/30 = −1/2, значит C = 120°."
+   },
+   {
+    "question": "Гипотенуза равна 12, острый угол 30°. Найдите катет, прилежащий к этому углу.",
+    "options": [
+     "6",
+     "12√3",
+     "4√3",
+     "6√3"
+    ],
+    "correct_index": 3,
+    "explanation": "Прилежащий катет = 12 · cos 30° = 12 · √3/2 = 6√3."
+   },
+   {
+    "question": "Какое равенство верно для любого угла α от 0° до 180°?",
+    "options": [
+     "cos(180° − α) = cos α",
+     "tg(180° − α) = tg α",
+     "sin(180° − α) = sin α",
+     "sin(180° − α) = −sin α"
+    ],
+    "correct_index": 2,
+    "explanation": "Формула приведения: sin(180° − α) = sin α, а косинус и тангенс меняют знак."
+   }
+  ]
+ },
+ {
+  "title": "Ritter, Burgen und Lehnswesen",
+  "language": "de",
+  "subject": "Geschichte",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 160,
+  "questions": [
+   {
+    "question": "Wie nannte man im Lehnswesen denjenigen, der Land an andere vergab?",
+    "options": [
+     "Vasall",
+     "Lehnsherr",
+     "Knappe",
+     "Leibeigener"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Lehnsherr verlieh Land (ein Lehen) an Vasallen, die ihm dafür Treue und Dienste schuldeten."
+   },
+   {
+    "question": "Was erhielt ein Vasall von seinem Lehnsherrn?",
+    "options": [
+     "Einen Lohn in Gold",
+     "Ein eigenes Schiff",
+     "Land als Lehen",
+     "Einen Platz im Kloster"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Vasall bekam ein Lehen, meist Land, und versprach dafür Treue und Kriegsdienst."
+   },
+   {
+    "question": "Wer stand an der Spitze der Lehnspyramide?",
+    "options": [
+     "Der Ritter",
+     "Der Abt",
+     "Der Graf",
+     "Der König"
+    ],
+    "correct_index": 3,
+    "explanation": "Der König war oberster Lehnsherr; er vergab Land an Fürsten, Grafen und Bischöfe."
+   },
+   {
+    "question": "Welche Stufe folgte in der Ritterausbildung auf die Zeit als Page?",
+    "options": [
+     "Knappe",
+     "Mönch",
+     "Herold",
+     "Vogt"
+    ],
+    "correct_index": 0,
+    "explanation": "Etwa mit 14 Jahren wurde der Page zum Knappen und begleitete einen Ritter auch in den Kampf."
+   },
+   {
+    "question": "Wie nannte man die feierliche Aufnahme eines Knappen in den Ritterstand?",
+    "options": [
+     "Krönung",
+     "Ritterschlag",
+     "Taufe",
+     "Turnier"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Ritterschlag (auch Schwertleite) wurde der Knappe feierlich zum Ritter erhoben."
+   },
+   {
+    "question": "Wie heißt der Hauptturm einer Burg, der als letzte Zuflucht diente?",
+    "options": [
+     "Palas",
+     "Zwinger",
+     "Bergfried",
+     "Burggraben"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Bergfried war der höchste und stärkste Turm; im Palas wohnte die Burgherrenfamilie."
+   },
+   {
+    "question": "Was war ein Turnier?",
+    "options": [
+     "Ein Fest zur Ernte",
+     "Eine Steuer der Bauern",
+     "Ein Gebet in der Kirche",
+     "Ein Kampfspiel der Ritter"
+    ],
+    "correct_index": 3,
+    "explanation": "Bei Turnieren übten und zeigten Ritter ihr Können, z. B. im Lanzenstechen."
+   },
+   {
+    "question": "Was mussten unfreie Bauern ihrem Grundherrn leisten?",
+    "options": [
+     "Abgaben und Frondienste",
+     "Nur Steuern an den Papst",
+     "Dienst als Ritter",
+     "Arbeit im Bergwerk des Königs"
+    ],
+    "correct_index": 0,
+    "explanation": "Hörige Bauern gaben einen Teil ihrer Ernte ab und mussten unbezahlt auf den Feldern des Grundherrn arbeiten (Frondienst)."
+   }
+  ]
+ },
+ {
+  "title": "Lineare Funktionen",
+  "language": "de",
+  "subject": "Mathematik",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 425,
+  "questions": [
+   {
+    "question": "Welche Steigung hat f(x) = 3x − 2?",
+    "options": [
+     "−2",
+     "3",
+     "2",
+     "−3"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei f(x) = mx + b ist m die Steigung, hier m = 3."
+   },
+   {
+    "question": "Wie lautet der y-Achsenabschnitt von f(x) = −2x + 5?",
+    "options": [
+     "−2",
+     "2",
+     "5",
+     "−5"
+    ],
+    "correct_index": 2,
+    "explanation": "Bei f(x) = mx + b ist b der y-Achsenabschnitt: f(0) = 5."
+   },
+   {
+    "question": "Welche Steigung hat die Gerade durch A(1|2) und B(3|8)?",
+    "options": [
+     "2",
+     "6",
+     "4",
+     "3"
+    ],
+    "correct_index": 3,
+    "explanation": "m = (8 − 2) / (3 − 1) = 6 / 2 = 3."
+   },
+   {
+    "question": "Welcher Punkt liegt auf dem Graphen von f(x) = 2x + 1?",
+    "options": [
+     "(3|7)",
+     "(2|4)",
+     "(1|2)",
+     "(0|2)"
+    ],
+    "correct_index": 0,
+    "explanation": "f(3) = 2 · 3 + 1 = 7, also liegt (3|7) auf dem Graphen."
+   },
+   {
+    "question": "Wo liegt die Nullstelle von f(x) = 4x − 8?",
+    "options": [
+     "x = −2",
+     "x = 8",
+     "x = 4",
+     "x = 2"
+    ],
+    "correct_index": 3,
+    "explanation": "4x − 8 = 0 ⇒ 4x = 8 ⇒ x = 2."
+   },
+   {
+    "question": "Welche Gerade hat die Steigung −1 und geht durch P(2|3)?",
+    "options": [
+     "f(x) = −x + 1",
+     "f(x) = −x + 5",
+     "f(x) = x + 1",
+     "f(x) = −x − 5"
+    ],
+    "correct_index": 1,
+    "explanation": "3 = −1 · 2 + b ⇒ b = 5, also f(x) = −x + 5."
+   },
+   {
+    "question": "Welche Gerade verläuft parallel zu f(x) = 2x − 3?",
+    "options": [
+     "g(x) = −2x − 3",
+     "g(x) = 0,5x − 3",
+     "g(x) = 2x + 4",
+     "g(x) = 3x + 2"
+    ],
+    "correct_index": 2,
+    "explanation": "Parallele Geraden haben die gleiche Steigung, hier m = 2."
+   },
+   {
+    "question": "Wie verläuft der Graph von f(x) = −0,5x + 2?",
+    "options": [
+     "fallend",
+     "steigend",
+     "parallel zur x-Achse",
+     "parallel zur y-Achse"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Steigung m = −0,5 ist negativ, also fällt der Graph von links nach rechts."
+   },
+   {
+    "question": "Welche Steigung hat eine Gerade, die parallel zur x-Achse verläuft?",
+    "options": [
+     "1",
+     "−1",
+     "0",
+     "nicht definiert"
+    ],
+    "correct_index": 2,
+    "explanation": "Eine Parallele zur x-Achse hat überall denselben y-Wert, also m = 0."
+   },
+   {
+    "question": "In welchem Punkt schneiden sich f(x) = x + 1 und g(x) = −x + 5?",
+    "options": [
+     "(3|4)",
+     "(1|2)",
+     "(2|5)",
+     "(2|3)"
+    ],
+    "correct_index": 3,
+    "explanation": "x + 1 = −x + 5 ⇒ 2x = 4 ⇒ x = 2; f(2) = 3, also S(2|3)."
+   },
+   {
+    "question": "Ein Handytarif kostet 5 € Grundgebühr und 0,10 € pro Minute. Welche Funktion beschreibt die Kosten für x Minuten?",
+    "options": [
+     "f(x) = 0,1x + 5",
+     "f(x) = 5x + 0,1",
+     "f(x) = 5,1x",
+     "f(x) = 0,1x − 5"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Kosten pro Minute sind die Steigung (0,1), die Grundgebühr ist der y-Achsenabschnitt (5)."
+   },
+   {
+    "question": "Ein Taxi kostet 3,50 € Grundpreis und 2 € pro km. Was kostet eine Fahrt von 12 km?",
+    "options": [
+     "24,00 €",
+     "42,00 €",
+     "27,50 €",
+     "26,00 €"
+    ],
+    "correct_index": 2,
+    "explanation": "f(12) = 2 · 12 + 3,50 = 24 + 3,50 = 27,50 €."
+   },
+   {
+    "question": "Geht man beim Graphen von f(x) = −3x + 1 um 1 nach rechts, wie ändert sich der y-Wert?",
+    "options": [
+     "3 nach oben",
+     "3 nach unten",
+     "1 nach unten",
+     "1 nach oben"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Steigung m = −3 bedeutet: 1 nach rechts, 3 nach unten."
+   },
+   {
+    "question": "Welche Funktion beschreibt eine proportionale Zuordnung?",
+    "options": [
+     "f(x) = x + 1,5",
+     "f(x) = 1,5x − 1",
+     "f(x) = 1,5",
+     "f(x) = 1,5x"
+    ],
+    "correct_index": 3,
+    "explanation": "Proportionale Funktionen haben die Form f(x) = mx (b = 0); ihr Graph ist eine Ursprungsgerade."
+   },
+   {
+    "question": "Für welches x gilt bei f(x) = 3x − 4, dass f(x) = 11 ist?",
+    "options": [
+     "x = 29",
+     "x = 5",
+     "x = 7",
+     "x = 3"
+    ],
+    "correct_index": 1,
+    "explanation": "3x − 4 = 11 ⇒ 3x = 15 ⇒ x = 5."
+   },
+   {
+    "question": "Eine Kerze ist 20 cm lang und brennt pro Stunde 2 cm ab. Nach wie vielen Stunden ist sie abgebrannt?",
+    "options": [
+     "10 h",
+     "8 h",
+     "20 h",
+     "40 h"
+    ],
+    "correct_index": 0,
+    "explanation": "h(t) = 20 − 2t = 0 ⇒ t = 10 Stunden."
+   },
+   {
+    "question": "Was gibt die Steigung m bei f(x) = mx + b an?",
+    "options": [
+     "Den Schnittpunkt mit der y-Achse",
+     "Die Nullstelle der Funktion",
+     "Die Änderung von y, wenn x um 1 wächst",
+     "Den größten Funktionswert"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Steigung gibt an, um wie viel sich y ändert, wenn x um 1 zunimmt."
+   }
+  ]
+ },
+ {
+  "title": "Chemische Bindungen",
+  "language": "de",
+  "subject": "Chemie",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 200,
+  "questions": [
+   {
+    "question": "Welcher dieser Stoffe ist aus Ionen aufgebaut?",
+    "options": [
+     "Magnesiumoxid",
+     "Methan",
+     "Ammoniak",
+     "Kohlenstoffdioxid"
+    ],
+    "correct_index": 0,
+    "explanation": "Magnesiumoxid besteht aus Mg²⁺- und O²⁻-Ionen (Metall + Nichtmetall); die anderen Stoffe bestehen aus Molekülen."
+   },
+   {
+    "question": "Welche Bindung ist am stärksten polar?",
+    "options": [
+     "C–H",
+     "N–H",
+     "H–F",
+     "O–H"
+    ],
+    "correct_index": 2,
+    "explanation": "Fluor ist das elektronegativste Element; die EN-Differenz H–F (≈ 1,8–1,9) ist größer als bei O–H, N–H oder C–H."
+   },
+   {
+    "question": "Welche Kombination erklärt, warum ein Wassermolekül ein Dipol ist?",
+    "options": [
+     "Polare Bindungen, linearer Bau",
+     "Polare Bindungen, gewinkelter Bau",
+     "Unpolare Bindungen, gewinkelter Bau",
+     "Ionenbindungen, linearer Bau"
+    ],
+    "correct_index": 1,
+    "explanation": "Die O–H-Bindungen sind polar und das Molekül ist gewinkelt (≈ 104,5°), daher fallen die Ladungsschwerpunkte nicht zusammen."
+   },
+   {
+    "question": "Wie viele bindende Elektronenpaare enthält ein CO₂-Molekül insgesamt?",
+    "options": [
+     "2",
+     "6",
+     "8",
+     "4"
+    ],
+    "correct_index": 3,
+    "explanation": "CO₂ hat die Struktur O=C=O: zwei Doppelbindungen mit je 2 bindenden Elektronenpaaren, also 4."
+   },
+   {
+    "question": "Wodurch wird der Zusammenhalt in einem Metall erklärt?",
+    "options": [
+     "Anziehung zwischen Anionen und Kationen",
+     "Anziehung zwischen Dipolmolekülen",
+     "Atomrümpfe in einem Elektronengas",
+     "Gemeinsame Elektronenpaare zwischen Atomen"
+    ],
+    "correct_index": 2,
+    "explanation": "In der Metallbindung werden positive Atomrümpfe von frei beweglichen Valenzelektronen (Elektronengas) zusammengehalten."
+   }
+  ]
+ },
+ {
+  "title": "Isı ve Sıcaklık",
+  "language": "tr",
+  "subject": "Fen Bilimleri",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 360,
+  "questions": [
+   {
+    "question": "Sıcaklık hangi araçla ölçülür?",
+    "options": [
+     "Dinamometre",
+     "Barometre",
+     "Termometre",
+     "Kalorimetre kabı"
+    ],
+    "correct_index": 2,
+    "explanation": "Termometre, maddelerin sıcaklığını ölçmek için kullanılan araçtır."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi ısının birimidir?",
+    "options": [
+     "Joule",
+     "Santigrat derece",
+     "Newton",
+     "Metre"
+    ],
+    "correct_index": 0,
+    "explanation": "Isı bir enerji türüdür ve birimi joule (J) veya kaloridir; santigrat derece sıcaklık birimidir."
+   },
+   {
+    "question": "Sıcaklık neyin ölçüsüdür?",
+    "options": [
+     "Maddenin kütlesinin",
+     "Maddenin kapladığı hacmin",
+     "Taneciklerin ortalama hareket enerjisinin",
+     "Maddenin yaydığı ışık miktarının"
+    ],
+    "correct_index": 2,
+    "explanation": "Sıcaklık, maddeyi oluşturan taneciklerin ortalama hareket enerjisinin bir göstergesidir."
+   },
+   {
+    "question": "Sıcak çaya soğuk bir metal kaşık konulduğunda ısı nasıl aktarılır?",
+    "options": [
+     "Kaşıktan çaya",
+     "Çaydan kaşığa",
+     "İki yönde eşit miktarda",
+     "Hiç aktarılmaz"
+    ],
+    "correct_index": 1,
+    "explanation": "Isı her zaman sıcaklığı yüksek olan maddeden düşük olana doğru aktarılır."
+   },
+   {
+    "question": "Bir maddeye ısı verildiğinde taneciklerinin hareketi nasıl değişir?",
+    "options": [
+     "Yavaşlar",
+     "Değişmez",
+     "Hızlanır",
+     "Tamamen durur"
+    ],
+    "correct_index": 2,
+    "explanation": "Isı alan maddenin taneciklerinin hareket enerjisi artar, yani daha hızlı hareket ederler."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi ısıyı en iyi iletir?",
+    "options": [
+     "Bakır",
+     "Tahta",
+     "Plastik",
+     "Yün"
+    ],
+    "correct_index": 0,
+    "explanation": "Metaller ısıyı iyi iletir; bakır bu yüzden tencere ve kablo yapımında kullanılır."
+   },
+   {
+    "question": "Binalarda ısı yalıtımı için aşağıdakilerden hangisi kullanılır?",
+    "options": [
+     "Bakır levha",
+     "Alüminyum levha",
+     "Strafor (köpük levha)",
+     "Demir levha"
+    ],
+    "correct_index": 2,
+    "explanation": "Strafor ısıyı çok az iletir; bu nedenle dış cephe yalıtımında kullanılır."
+   },
+   {
+    "question": "Farklı sıcaklıktaki iki madde temas ettiğinde ısı alışverişi ne zaman durur?",
+    "options": [
+     "Sıcaklıkları eşitlendiğinde",
+     "Kütleleri eşitlendiğinde",
+     "Hacimleri eşitlendiğinde",
+     "Soğuk olan donduğunda"
+    ],
+    "correct_index": 0,
+    "explanation": "Sıcaklıklar eşitlendiğinde ısıl dengeye ulaşılır ve net ısı akışı durur."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi gaz yakıttır?",
+    "options": [
+     "Doğal gaz",
+     "Kömür",
+     "Odun",
+     "Benzin"
+    ],
+    "correct_index": 0,
+    "explanation": "Doğal gaz gaz hâlde, kömür ve odun katı, benzin ise sıvı yakıttır."
+   },
+   {
+    "question": "Sobaların yanlış kullanılması sonucu oluşan ve zehirlenmeye yol açan renksiz, kokusuz gaz hangisidir?",
+    "options": [
+     "Oksijen",
+     "Karbon monoksit",
+     "Azot",
+     "Su buharı"
+    ],
+    "correct_index": 1,
+    "explanation": "Yakıtlar yeterli oksijen olmadan yanınca zehirli karbon monoksit gazı oluşur."
+   },
+   {
+    "question": "Isı alan maddelerin hacminin artmasına ne ad verilir?",
+    "options": [
+     "Büzülme",
+     "Genleşme",
+     "Yoğuşma",
+     "Donma"
+    ],
+    "correct_index": 1,
+    "explanation": "Isınan maddelerin tanecikleri arasındaki uzaklık artar ve madde genleşir."
+   },
+   {
+    "question": "Demir yolu rayları döşenirken aralarına boşluk bırakılmasının nedeni nedir?",
+    "options": [
+     "Trenin daha hızlı gitmesini sağlamak",
+     "Yazın genleşen rayların eğilmesini önlemek",
+     "Rayların daha hafif olmasını sağlamak",
+     "Yağmur sularının akmasını sağlamak"
+    ],
+    "correct_index": 1,
+    "explanation": "Sıcak havada raylar genleşir; boşluk bırakılmazsa raylar birbirini iterek eğilir."
+   },
+   {
+    "question": "Katı bir maddenin ısı alarak sıvı hâle geçmesine ne ad verilir?",
+    "options": [
+     "Donma",
+     "Buharlaşma",
+     "Yoğuşma",
+     "Erime"
+    ],
+    "correct_index": 3,
+    "explanation": "Katı maddeler ısı alınca erir ve sıvı hâle geçer; buz eriyip su olur."
+   },
+   {
+    "question": "Saf su deniz seviyesinde kaç °C'de kaynar?",
+    "options": [
+     "100 °C",
+     "0 °C",
+     "90 °C",
+     "120 °C"
+    ],
+    "correct_index": 0,
+    "explanation": "Saf su deniz seviyesinde 100 °C'de kaynar, 0 °C'de donar."
+   },
+   {
+    "question": "Kışın yün kazak giymemizin nedeni nedir?",
+    "options": [
+     "Yünün kendi kendine ısı üretmesi",
+     "Yünün soğuğu dışarı itmesi",
+     "Yünün ısıyı çok iyi iletmesi",
+     "Yünün ısıyı az iletip vücut ısısını koruması"
+    ],
+    "correct_index": 3,
+    "explanation": "Yün iyi bir yalıtkandır; vücudumuzun ısısının dışarı kaçmasını yavaşlatır."
+   },
+   {
+    "question": "Çift camlı pencereler ısı kaybını neden azaltır?",
+    "options": [
+     "Camlar çok kalın olduğu için",
+     "Camlar güneş ışığını yansıttığı için",
+     "Camlar renkli olduğu için",
+     "İki cam arasındaki hava ısıyı iyi iletmez"
+    ],
+    "correct_index": 3,
+    "explanation": "İki cam arasındaki hava veya gaz tabakası yalıtkan görevi görür ve ısı kaybını azaltır."
+   },
+   {
+    "question": "Aynı sıcaklıktaki bir bardak su ile bir kova su için hangisi doğrudur?",
+    "options": [
+     "Bardaktaki suyun sıcaklığı daha yüksektir",
+     "Kovadaki suyun ısı enerjisi daha fazladır",
+     "Kovadaki suyun sıcaklığı daha yüksektir",
+     "İkisinin ısı enerjisi eşittir"
+    ],
+    "correct_index": 1,
+    "explanation": "Sıcaklıkları eşittir ama kovada daha çok tanecik olduğu için toplam ısı enerjisi daha fazladır."
+   },
+   {
+    "question": "Güneş'in ısısı Dünya'ya hangi yolla ulaşır?",
+    "options": [
+     "İletim",
+     "Konveksiyon",
+     "Genleşme",
+     "Işıma"
+    ],
+    "correct_index": 3,
+    "explanation": "Uzay boşluğunda madde olmadığı için ısı ancak ışıma yoluyla aktarılabilir."
+   }
+  ]
+ },
+ {
+  "title": "EBOB ve EKOK Problemleri",
+  "language": "tr",
+  "subject": "Matematik",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 125,
+  "questions": [
+   {
+    "question": "24 cm × 36 cm boyutlarındaki bir kartondan hiç artmayacak şekilde en büyük eş kareler kesilecektir. Bir karenin kenarı kaç cm olur?",
+    "options": [
+     "6",
+     "4",
+     "12",
+     "72"
+    ],
+    "correct_index": 2,
+    "explanation": "Karenin kenarı EBOB(24, 36) = 12 cm olur."
+   },
+   {
+    "question": "72 m ve 90 m uzunluğundaki iki ip, artmayacak şekilde eşit uzunlukta en uzun parçalara bölünecektir. Toplam kaç parça elde edilir?",
+    "options": [
+     "9",
+     "18",
+     "6",
+     "10"
+    ],
+    "correct_index": 0,
+    "explanation": "Parça boyu EBOB(72, 90) = 18 m; parça sayısı 72 : 18 + 90 : 18 = 4 + 5 = 9."
+   },
+   {
+    "question": "Bir otobüs duraktan 12 dakikada bir, diğeri 18 dakikada bir kalkıyor. İkisi 08.00'de birlikte kalktıysa ilk kez saat kaçta yine birlikte kalkarlar?",
+    "options": [
+     "08.30",
+     "08.18",
+     "09.12",
+     "08.36"
+    ],
+    "correct_index": 3,
+    "explanation": "EKOK(12, 18) = 36 olduğundan 36 dakika sonra, yani 08.36'da birlikte kalkarlar."
+   },
+   {
+    "question": "Bir sınıftaki öğrenciler 4'erli, 6'şarlı ve 9'arlı gruplara ayrıldığında her seferinde 1 öğrenci artıyor. Sınıf mevcudu 50'den az ise kaçtır?",
+    "options": [
+     "36",
+     "37",
+     "38",
+     "49"
+    ],
+    "correct_index": 1,
+    "explanation": "EKOK(4, 6, 9) = 36; her bölmede 1 arttığına göre mevcut 36 + 1 = 37."
+   },
+   {
+    "question": "İki doğal sayının EBOB'u 6, EKOK'u 72'dir. Sayılardan biri 18 ise diğeri kaçtır?",
+    "options": [
+     "24",
+     "12",
+     "36",
+     "48"
+    ],
+    "correct_index": 0,
+    "explanation": "EBOB · EKOK = sayıların çarpımı: 6 · 72 = 432, diğer sayı 432 : 18 = 24."
+   }
+  ]
+ },
+ {
+  "title": "Divan Edebiyatının Şairleri ve Nazım Biçimleri",
+  "language": "tr",
+  "subject": "Türk Dili ve Edebiyatı",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 640,
+  "questions": [
+   {
+    "question": "Gazelde şairin mahlasının geçtiği son beyte ne ad verilir?",
+    "options": [
+     "Matla",
+     "Beytü'l-gazel",
+     "Hüsn-i matla",
+     "Makta"
+    ],
+    "correct_index": 3,
+    "explanation": "Gazelin ilk beytine matla, mahlasın geçtiği son beytine makta denir."
+   },
+   {
+    "question": "Kasidede şairin kendini övdüğü bölüm hangisidir?",
+    "options": [
+     "Methiye",
+     "Nesib",
+     "Fahriye",
+     "Girizgâh"
+    ],
+    "correct_index": 2,
+    "explanation": "Fahriye, kasidede şairin kendi şairliğini ve üstünlüğünü övdüğü bölümdür; methiyede ise övülen kişidir."
+   },
+   {
+    "question": "Her beyti kendi içinde kafiyeli olan ve uzun hikâyelerin anlatıldığı nazım biçimi hangisidir?",
+    "options": [
+     "Mesnevi",
+     "Gazel",
+     "Kaside",
+     "Rubai"
+    ],
+    "correct_index": 0,
+    "explanation": "Mesnevide kafiye düzeni aa, bb, cc… şeklindedir; bu sayede uzun konular rahatça işlenir."
+   },
+   {
+    "question": "Aruzun kendine özgü 24 kalıbıyla yazılan ve kafiye düzeni aaxa olan dört dizelik nazım biçimi hangisidir?",
+    "options": [
+     "Kıta",
+     "Rubai",
+     "Murabba",
+     "Şarkı"
+    ],
+    "correct_index": 1,
+    "explanation": "Rubai, aruzun ahreb ve ahrem kalıplarından türeyen 24 kalıpla yazılır ve aaxa kafiyelidir."
+   },
+   {
+    "question": "Türklerin divan edebiyatına kazandırdığı tuyuğun en başarılı şairi kabul edilen isim kimdir?",
+    "options": [
+     "Kadı Burhaneddin",
+     "Nedim",
+     "Fuzûlî",
+     "Bâkî"
+    ],
+    "correct_index": 0,
+    "explanation": "Kadı Burhaneddin, tuyuğ türünün en önemli ve en başarılı şairi olarak kabul edilir."
+   },
+   {
+    "question": "Divan edebiyatında şarkı türünün en önemli temsilcisi kabul edilen Lale Devri şairi kimdir?",
+    "options": [
+     "Nef'î",
+     "Şeyh Galip",
+     "Nedim",
+     "Nâbî"
+    ],
+    "correct_index": 2,
+    "explanation": "Lale Devri şairi Nedim, şarkılarıyla bu türün en büyük temsilcisi sayılır."
+   },
+   {
+    "question": "Kaside türünün en büyük ustası sayılan ve “Sihâm-ı Kazâ” adlı hiciv eserini yazan şair kimdir?",
+    "options": [
+     "Bâkî",
+     "Nedim",
+     "Fuzûlî",
+     "Nef'î"
+    ],
+    "correct_index": 3,
+    "explanation": "Nef'î kasideleriyle tanınır; hicivlerini “Sihâm-ı Kazâ” adlı eserinde toplamıştır."
+   },
+   {
+    "question": "“Su Kasidesi” ve “Leylâ vü Mecnûn” mesnevisinin şairi kimdir?",
+    "options": [
+     "Şeyh Galip",
+     "Ahmedî",
+     "Nâbî",
+     "Fuzûlî"
+    ],
+    "correct_index": 3,
+    "explanation": "Fuzûlî, Hz. Peygamber için yazdığı Su Kasidesi ve Leylâ vü Mecnûn mesnevisiyle ünlüdür."
+   },
+   {
+    "question": "Sebk-i Hindî akımının en önemli temsilcisi olan ve “Hüsn ü Aşk” mesnevisini yazan şair kimdir?",
+    "options": [
+     "Şeyh Galip",
+     "Fuzûlî",
+     "Bâkî",
+     "Necâtî"
+    ],
+    "correct_index": 0,
+    "explanation": "Şeyh Galip, Sebk-i Hindî'nin en güçlü temsilcisidir; başyapıtı Hüsn ü Aşk mesnevisidir."
+   },
+   {
+    "question": "“Sultânü'ş-şuarâ” unvanıyla anılan ve Kanuni için ünlü bir mersiye yazan şair kimdir?",
+    "options": [
+     "Nef'î",
+     "Nedim",
+     "Bâkî",
+     "Ahmed Paşa"
+    ],
+    "correct_index": 2,
+    "explanation": "Kanuni döneminin şairi Bâkî, “şairlerin sultanı” olarak anılır ve Kanuni Mersiyesi'ni yazmıştır."
+   },
+   {
+    "question": "Hikemî tarzın önemli temsilcisi olan ve oğluna öğütler verdiği “Hayriyye”yi yazan şair kimdir?",
+    "options": [
+     "Nâbî",
+     "Nedim",
+     "Şeyh Galip",
+     "Bâkî"
+    ],
+    "correct_index": 0,
+    "explanation": "Nâbî, öğretici ve düşündürücü hikemî şiirin temsilcisidir; Hayriyye'yi oğlu Ebülhayr için yazmıştır."
+   },
+   {
+    "question": "Mevlid olarak bilinen “Vesîletü'n-Necât” adlı eserin şairi kimdir?",
+    "options": [
+     "Ahmedî",
+     "Süleyman Çelebi",
+     "Şeyhî",
+     "Yazıcıoğlu Mehmed"
+    ],
+    "correct_index": 1,
+    "explanation": "Vesîletü'n-Necât, Süleyman Çelebi'nin Hz. Peygamber'in doğumunu anlatan mesnevisidir."
+   },
+   {
+    "question": "Bentleri bağlayan vasıta beytinin her bentte aynen tekrarlandığı nazım biçimi hangisidir?",
+    "options": [
+     "Terkib-i bent",
+     "Müseddes",
+     "Muhammes",
+     "Terci-i bent"
+    ],
+    "correct_index": 3,
+    "explanation": "Terci-i bentte vasıta beyti değişmeden tekrarlanır; terkib-i bentte ise her bentte farklıdır."
+   },
+   {
+    "question": "Bentleri beşer dizeden oluşan nazım biçimi hangisidir?",
+    "options": [
+     "Müseddes",
+     "Muhammes",
+     "Murabba",
+     "Müstezat"
+    ],
+    "correct_index": 1,
+    "explanation": "Muhammes beşli bentlerden oluşur; murabba dörtlü, müseddes altılı bentlerdir."
+   },
+   {
+    "question": "Uzun dizelerin ardından “ziyade” adı verilen kısa dizelerin geldiği nazım biçimi hangisidir?",
+    "options": [
+     "Kıta",
+     "Müstezat",
+     "Şarkı",
+     "Tuyuğ"
+    ],
+    "correct_index": 1,
+    "explanation": "Müstezatta her uzun dizeden sonra ona bağlı kısa bir ziyade dizesi gelir."
+   },
+   {
+    "question": "Bir eşeğin başından geçenleri fabl tarzında anlatarak toplumu eleştiren “Harnâme”nin şairi kimdir?",
+    "options": [
+     "Ahmedî",
+     "Fuzûlî",
+     "Şeyhî",
+     "Nâbî"
+    ],
+    "correct_index": 2,
+    "explanation": "Harnâme, Şeyhî'nin dönemin aksaklıklarını eşek hikâyesiyle eleştirdiği mesnevisidir."
+   }
+  ]
+ }
+]

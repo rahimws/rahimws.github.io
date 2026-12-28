@@ -1,0 +1,2404 @@
+[
+ {
+  "title": "Faizlər: hesablamalar və məsələlər",
+  "language": "az",
+  "subject": "Riyaziyyat",
+  "grade": 6,
+  "difficulty": "Orta",
+  "time_seconds": 375,
+  "questions": [
+   {
+    "question": "120-nin 15%-i neçədir?",
+    "options": [
+     "12",
+     "15",
+     "18",
+     "24"
+    ],
+    "correct_index": 2,
+    "explanation": "120 · 0,15 = 18."
+   },
+   {
+    "question": "Hansı ədədin 20%-i 14-dür?",
+    "options": [
+     "70",
+     "28",
+     "56",
+     "84"
+    ],
+    "correct_index": 0,
+    "explanation": "14 : 0,2 = 70."
+   },
+   {
+    "question": "45 ədədi 60-ın neçə faizidir?",
+    "options": [
+     "60%",
+     "65%",
+     "70%",
+     "75%"
+    ],
+    "correct_index": 3,
+    "explanation": "45 : 60 · 100% = 75%."
+   },
+   {
+    "question": "3/5 kəsri neçə faizə bərabərdir?",
+    "options": [
+     "35%",
+     "60%",
+     "53%",
+     "30%"
+    ],
+    "correct_index": 1,
+    "explanation": "3/5 = 0,6 = 60%."
+   },
+   {
+    "question": "0,07 onluq kəsri faizlə necə yazılır?",
+    "options": [
+     "0,7%",
+     "70%",
+     "7%",
+     "0,07%"
+    ],
+    "correct_index": 2,
+    "explanation": "0,07 · 100% = 7%."
+   },
+   {
+    "question": "200 manatlıq malın qiyməti 10% endirildi. Yeni qiymət nə qədərdir?",
+    "options": [
+     "190 manat",
+     "180 manat",
+     "170 manat",
+     "100 manat"
+    ],
+    "correct_index": 1,
+    "explanation": "200 · 10% = 20; 200 − 20 = 180 manat."
+   },
+   {
+    "question": "50 manatlıq malın qiyməti 20% artdı. Yeni qiymət nə qədərdir?",
+    "options": [
+     "60 manat",
+     "70 manat",
+     "55 manat",
+     "52 manat"
+    ],
+    "correct_index": 0,
+    "explanation": "50 · 20% = 10; 50 + 10 = 60 manat."
+   },
+   {
+    "question": "Sinifdə 25 şagird var, onların 40%-i qızdır. Sinifdə neçə oğlan var?",
+    "options": [
+     "10",
+     "12",
+     "15",
+     "20"
+    ],
+    "correct_index": 2,
+    "explanation": "Qızlar: 25 · 0,4 = 10; oğlanlar: 25 − 10 = 15."
+   },
+   {
+    "question": "Şagird kitabın 30%-ni oxudu, bu 36 səhifədir. Kitab neçə səhifədir?",
+    "options": [
+     "108",
+     "120",
+     "150",
+     "90"
+    ],
+    "correct_index": 1,
+    "explanation": "36 : 0,3 = 120 səhifə."
+   },
+   {
+    "question": "Qiymət 80 manatdan 100 manata qalxdı. Qiymət neçə faiz artdı?",
+    "options": [
+     "20%",
+     "80%",
+     "125%",
+     "25%"
+    ],
+    "correct_index": 3,
+    "explanation": "Artım 20 manatdır: 20 : 80 · 100% = 25%."
+   },
+   {
+    "question": "Banka illik 8% ilə 500 manat qoyuldu. 1 ildən sonra hesabda nə qədər pul olar?",
+    "options": [
+     "580 manat",
+     "508 manat",
+     "540 manat",
+     "548 manat"
+    ],
+    "correct_index": 2,
+    "explanation": "500 · 8% = 40; 500 + 40 = 540 manat."
+   },
+   {
+    "question": "Ədəd əvvəlcə 10% artırıldı, sonra alınan ədəd 10% azaldıldı. Nəticə necə dəyişdi?",
+    "options": [
+     "Dəyişmədi",
+     "1% azaldı",
+     "1% artdı",
+     "10% azaldı"
+    ],
+    "correct_index": 1,
+    "explanation": "1,1 · 0,9 = 0,99, yəni ilkin ədəddən 1% azdır."
+   },
+   {
+    "question": "250-nin 4%-i neçədir?",
+    "options": [
+     "10",
+     "25",
+     "40",
+     "6,25"
+    ],
+    "correct_index": 0,
+    "explanation": "250 · 0,04 = 10."
+   },
+   {
+    "question": "2 kq duz məhlulunun 5%-i duzdur. Məhlulda neçə qram duz var?",
+    "options": [
+     "100 q",
+     "50 q",
+     "10 q",
+     "200 q"
+    ],
+    "correct_index": 0,
+    "explanation": "2 kq = 2000 q; 2000 · 0,05 = 100 q."
+   },
+   {
+    "question": "İşin 1-ci gün 35%-i, 2-ci gün 40%-i görüldü. 3-cü gün qalan neçə faiz görüldü?",
+    "options": [
+     "15%",
+     "20%",
+     "30%",
+     "25%"
+    ],
+    "correct_index": 3,
+    "explanation": "100% − 35% − 40% = 25%."
+   }
+  ]
+ },
+ {
+  "title": "Azərbaycanın təbiəti",
+  "language": "az",
+  "subject": "Coğrafiya",
+  "grade": 8,
+  "difficulty": "Asan",
+  "time_seconds": 280,
+  "questions": [
+   {
+    "question": "Azərbaycanın ən yüksək zirvəsi hansıdır?",
+    "options": [
+     "Şahdağ",
+     "Bazardüzü",
+     "Tufandağ",
+     "Kəpəz"
+    ],
+    "correct_index": 1,
+    "explanation": "Bazardüzü (4466 m) Böyük Qafqazda yerləşir və ölkənin ən yüksək zirvəsidir."
+   },
+   {
+    "question": "Azərbaycan ərazisindən axan ən uzun çay hansıdır?",
+    "options": [
+     "Araz",
+     "Samur",
+     "Kür",
+     "Tərtər"
+    ],
+    "correct_index": 2,
+    "explanation": "Kür Cənubi Qafqazın ən uzun çayıdır və Xəzər dənizinə tökülür."
+   },
+   {
+    "question": "Azərbaycanın ən böyük gölü hansıdır?",
+    "options": [
+     "Sarısu gölü",
+     "Göygöl",
+     "Ağgöl",
+     "Batabat gölü"
+    ],
+    "correct_index": 0,
+    "explanation": "Sarısu gölü Kür-Araz ovalığında yerləşən ən böyük göldür."
+   },
+   {
+    "question": "Azərbaycan hansı dənizin sahilində yerləşir?",
+    "options": [
+     "Qara dəniz",
+     "Aralıq dənizi",
+     "Azov dənizi",
+     "Xəzər dənizi"
+    ],
+    "correct_index": 3,
+    "explanation": "Azərbaycanın şərq sərhədləri Xəzər dənizi ilə əhatələnir."
+   },
+   {
+    "question": "Azərbaycanın ən böyük su anbarı hansıdır?",
+    "options": [
+     "Şəmkir",
+     "Ceyranbatan",
+     "Mingəçevir",
+     "Sərsəng"
+    ],
+    "correct_index": 2,
+    "explanation": "Kür çayı üzərindəki Mingəçevir su anbarı ən böyük su anbarıdır."
+   },
+   {
+    "question": "Azərbaycanın ən böyük ovalığı hansıdır?",
+    "options": [
+     "Lənkəran ovalığı",
+     "Samur-Dəvəçi ovalığı",
+     "Qarabağ düzü",
+     "Kür-Araz ovalığı"
+    ],
+    "correct_index": 3,
+    "explanation": "Kür-Araz ovalığı ölkənin mərkəzində geniş ərazi tutur."
+   },
+   {
+    "question": "Talış dağları Azərbaycanın hansı hissəsində yerləşir?",
+    "options": [
+     "Şimalda",
+     "Cənub-şərqdə",
+     "Qərbdə",
+     "Mərkəzdə"
+    ],
+    "correct_index": 1,
+    "explanation": "Talış dağları ölkənin cənub-şərqində, Lənkəran ovalığının qərbindədir."
+   },
+   {
+    "question": "Azərbaycan hansı təbiət obyektlərinin sayına görə dünyada öndə gedir?",
+    "options": [
+     "Geyzerlər",
+     "Palçıq vulkanları",
+     "Buzlaqlar",
+     "Mərcan rifləri"
+    ],
+    "correct_index": 1,
+    "explanation": "Dünyadakı palçıq vulkanlarının böyük hissəsi Azərbaycanda, xüsusən Qobustan və Abşeronda yerləşir."
+   },
+   {
+    "question": "Göygöl hansı dağın uçması nəticəsində yaranmışdır?",
+    "options": [
+     "Şahdağ",
+     "Babadağ",
+     "Kəpəz",
+     "Murovdağ"
+    ],
+    "correct_index": 2,
+    "explanation": "1139-cu il zəlzələsində Kəpəz dağının uçqunu Ağsu çayının yolunu bağlamış və Göygöl yaranmışdır."
+   },
+   {
+    "question": "Dünyadakı 11 iqlim tipindən neçəsi Azərbaycanda var?",
+    "options": [
+     "9",
+     "5",
+     "7",
+     "11"
+    ],
+    "correct_index": 0,
+    "explanation": "Azərbaycanda 11 iqlim tipindən 9-u müşahidə olunur, bu da təbiətin müxtəlifliyini göstərir."
+   },
+   {
+    "question": "Lənkəran ovalığının iqlimi hansıdır?",
+    "options": [
+     "Quru subtropik",
+     "Soyuq dağ iqlimi",
+     "Mülayim-isti quru",
+     "Rütubətli subtropik"
+    ],
+    "correct_index": 3,
+    "explanation": "Lənkəran ovalığında yağıntı çox düşür, iqlim rütubətli subtropikdir."
+   },
+   {
+    "question": "Talış dağlarında bitən relikt və endemik ağac hansıdır?",
+    "options": [
+     "Şam",
+     "Dəmirağac",
+     "Ardıc",
+     "Qovaq"
+    ],
+    "correct_index": 1,
+    "explanation": "Dəmirağac Hirkan meşələrinin qədim (relikt) və endemik ağacıdır."
+   },
+   {
+    "question": "Bakı şəhəri hansı yarımadada yerləşir?",
+    "options": [
+     "Abşeron",
+     "Sara",
+     "Qobustan",
+     "Lənkəran"
+    ],
+    "correct_index": 0,
+    "explanation": "Bakı Xəzər dənizinə uzanan Abşeron yarımadasında yerləşir."
+   },
+   {
+    "question": "Naxçıvan Muxtar Respublikasının ən yüksək zirvəsi hansıdır?",
+    "options": [
+     "Bazardüzü",
+     "Şahdağ",
+     "Qapıcıq",
+     "Tufandağ"
+    ],
+    "correct_index": 2,
+    "explanation": "Qapıcıq (3906 m) Zəngəzur silsiləsində, Naxçıvanın ən yüksək zirvəsidir."
+   }
+  ]
+ },
+ {
+  "title": "Azərbaycan ədəbiyyatının klassikləri",
+  "language": "az",
+  "subject": "Ədəbiyyat",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 500,
+  "questions": [
+   {
+    "question": "\"Xəmsə\"nin müəllifi kimdir?",
+    "options": [
+     "Məhəmməd Füzuli",
+     "Nizami Gəncəvi",
+     "İmadəddin Nəsimi",
+     "Şah İsmayıl Xətai"
+    ],
+    "correct_index": 1,
+    "explanation": "\"Xəmsə\" Nizami Gəncəvinin beş poemasından ibarət məşhur toplusudur."
+   },
+   {
+    "question": "\"Leyli və Məcnun\" poemasını 1536-cı ildə ana dilində yazan şair kimdir?",
+    "options": [
+     "Nizami Gəncəvi",
+     "Xaqani Şirvani",
+     "Məhəmməd Füzuli",
+     "Molla Pənah Vaqif"
+    ],
+    "correct_index": 2,
+    "explanation": "Füzuli \"Leyli və Məcnun\"u Azərbaycan türkcəsində yazmışdır."
+   },
+   {
+    "question": "Hansı əsər Nizaminin \"Xəmsə\"sinə daxil deyil?",
+    "options": [
+     "\"Sirlər xəzinəsi\"",
+     "\"Yeddi gözəl\"",
+     "\"İsgəndərnamə\"",
+     "\"Dəhnamə\""
+    ],
+    "correct_index": 3,
+    "explanation": "\"Dəhnamə\" Şah İsmayıl Xətainin əsəridir."
+   },
+   {
+    "question": "\"Dəhnamə\" poemasının müəllifi kimdir?",
+    "options": [
+     "Şah İsmayıl Xətai",
+     "Qazi Bürhanəddin",
+     "İmadəddin Nəsimi",
+     "Məhəmməd Füzuli"
+    ],
+    "correct_index": 0,
+    "explanation": "\"Dəhnamə\" Səfəvi hökmdarı Şah İsmayılın Xətai təxəllüsü ilə yazdığı poemadır."
+   },
+   {
+    "question": "Hürufilik təriqətinin nümayəndəsi olan, Hələbdə edam edilən şair kimdir?",
+    "options": [
+     "Xaqani Şirvani",
+     "Molla Pənah Vaqif",
+     "İmadəddin Nəsimi",
+     "Məhəmməd Füzuli"
+    ],
+    "correct_index": 2,
+    "explanation": "Nəsimi hürufi baxışlarına görə 1417-ci ildə Hələbdə edam olunmuşdur."
+   },
+   {
+    "question": "\"Kitabi-Dədə Qorqud\"da Oğuzun bəylər bəyi kimdir?",
+    "options": [
+     "Bamsı Beyrək",
+     "Salur Qazan",
+     "Dəli Domrul",
+     "Basat"
+    ],
+    "correct_index": 1,
+    "explanation": "Salur Qazan Bayandır xanın kürəkəni və Oğuz bəylərinin başçısıdır."
+   },
+   {
+    "question": "Qarabağ xanı İbrahimxəlil xanın vəziri olmuş şair kimdir?",
+    "options": [
+     "Molla Vəli Vidadi",
+     "Qasım bəy Zakir",
+     "Xurşidbanu Natəvan",
+     "Molla Pənah Vaqif"
+    ],
+    "correct_index": 3,
+    "explanation": "Vaqif Qarabağ xanlığında vəzir olmuş, qoşma janrının ustasıdır."
+   },
+   {
+    "question": "Azərbaycan dramaturgiyasının banisi kimdir?",
+    "options": [
+     "Mirzə Fətəli Axundzadə",
+     "Nəcəf bəy Vəzirov",
+     "Əbdürrəhim bəy Haqverdiyev",
+     "Cəlil Məmmədquluzadə"
+    ],
+    "correct_index": 0,
+    "explanation": "M.F. Axundzadə XIX əsrin ortalarında ilk Azərbaycan komediyalarını yazmışdır."
+   },
+   {
+    "question": "\"Ölülər\" komediyasının müəllifi kimdir?",
+    "options": [
+     "Üzeyir Hacıbəyli",
+     "Cəlil Məmmədquluzadə",
+     "Hüseyn Cavid",
+     "Səməd Vurğun"
+    ],
+    "correct_index": 1,
+    "explanation": "\"Ölülər\" Cəlil Məmmədquluzadənin məşhur komediyasıdır."
+   },
+   {
+    "question": "\"Molla Nəsrəddin\" jurnalı neçənci ildə nəşrə başladı?",
+    "options": [
+     "1875",
+     "1891",
+     "1918",
+     "1906"
+    ],
+    "correct_index": 3,
+    "explanation": "Jurnal 1906-cı ildə Tiflisdə C. Məmmədquluzadənin redaktorluğu ilə çıxmağa başladı."
+   },
+   {
+    "question": "\"Əkinçi\" qəzetinin naşiri kim olmuşdur?",
+    "options": [
+     "Həsən bəy Zərdabi",
+     "Cəlil Məmmədquluzadə",
+     "Mirzə Ələkbər Sabir",
+     "Üzeyir Hacıbəyli"
+    ],
+    "correct_index": 0,
+    "explanation": "İlk Azərbaycan qəzeti \"Əkinçi\"ni 1875-ci ildə Həsən bəy Zərdabi nəşr etmişdir."
+   },
+   {
+    "question": "\"Hophopnamə\" kimin əsərlərinin toplusudur?",
+    "options": [
+     "Abbas Səhhət",
+     "Seyid Əzim Şirvani",
+     "Mirzə Ələkbər Sabir",
+     "Məhəmməd Hadi"
+    ],
+    "correct_index": 2,
+    "explanation": "\"Hophopnamə\" M.Ə. Sabirin satirik şeirlərinin toplusudur."
+   },
+   {
+    "question": "\"Xan qızı\" adı ilə tanınan şairə kimdir?",
+    "options": [
+     "Məhsəti Gəncəvi",
+     "Xurşidbanu Natəvan",
+     "Heyran xanım",
+     "Aşıq Pəri"
+    ],
+    "correct_index": 1,
+    "explanation": "Natəvan Qarabağ xanı Mehdiqulu xanın qızı olduğu üçün \"Xan qızı\" adlanırdı."
+   },
+   {
+    "question": "Məhsəti Gəncəvi daha çox hansı janrda yazmışdır?",
+    "options": [
+     "Qəzəl",
+     "Qoşma",
+     "Məsnəvi",
+     "Rübai"
+    ],
+    "correct_index": 3,
+    "explanation": "Məhsəti Gəncəvi rübailəri ilə məşhurlaşmışdır."
+   },
+   {
+    "question": "\"Şeyx Sənan\" faciəsinin müəllifi kimdir?",
+    "options": [
+     "Cəfər Cabbarlı",
+     "Səməd Vurğun",
+     "Hüseyn Cavid",
+     "Nəcəf bəy Vəzirov"
+    ],
+    "correct_index": 2,
+    "explanation": "\"Şeyx Sənan\" Hüseyn Cavidin məşhur mənzum faciəsidir."
+   },
+   {
+    "question": "\"Vaqif\" mənzum dramının müəllifi kimdir?",
+    "options": [
+     "Səməd Vurğun",
+     "Hüseyn Cavid",
+     "Mikayıl Müşfiq",
+     "Rəsul Rza"
+    ],
+    "correct_index": 0,
+    "explanation": "\"Vaqif\" dramını Səməd Vurğun yazmışdır."
+   },
+   {
+    "question": "\"Sevil\" pyesinin müəllifi kimdir?",
+    "options": [
+     "Hüseyn Cavid",
+     "Əbdürrəhim bəy Haqverdiyev",
+     "Səməd Vurğun",
+     "Cəfər Cabbarlı"
+    ],
+    "correct_index": 3,
+    "explanation": "\"Sevil\" qadın azadlığı mövzusunda Cəfər Cabbarlının pyesidir."
+   },
+   {
+    "question": "\"Heydərbabaya salam\" poemasının müəllifi kimdir?",
+    "options": [
+     "Səməd Vurğun",
+     "Məhəmmədhüseyn Şəhriyar",
+     "Bəxtiyar Vahabzadə",
+     "Rəsul Rza"
+    ],
+    "correct_index": 1,
+    "explanation": "Poemanı Cənubi Azərbaycan şairi Şəhriyar yazmışdır."
+   },
+   {
+    "question": "Füzuli ömrünü əsasən harada keçirmişdir?",
+    "options": [
+     "Təbrizdə",
+     "Şamaxıda",
+     "İraqda (Kərbəla, Bağdad)",
+     "Gəncədə"
+    ],
+    "correct_index": 2,
+    "explanation": "Füzuli İraqda yaşamış, Kərbəla və Bağdadla bağlı olmuşdur."
+   },
+   {
+    "question": "\"Töhfətül-İraqeyn\" poemasının müəllifi kimdir?",
+    "options": [
+     "Xaqani Şirvani",
+     "Nizami Gəncəvi",
+     "Məhsəti Gəncəvi",
+     "Fələki Şirvani"
+    ],
+    "correct_index": 0,
+    "explanation": "Şirvanşahlar sarayında yaşamış Xaqani bu poemanı həcc səfərindən sonra yazmışdır."
+   }
+  ]
+ },
+ {
+  "title": "Forces and Newton's Laws",
+  "language": "en",
+  "subject": "Physics",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 325,
+  "questions": [
+   {
+    "question": "What is the SI unit of force?",
+    "options": [
+     "Joule",
+     "Newton",
+     "Watt",
+     "Pascal"
+    ],
+    "correct_index": 1,
+    "explanation": "Force is measured in newtons (N); 1 N = 1 kg·m/s²."
+   },
+   {
+    "question": "Which law says an object keeps its velocity unless a resultant force acts on it?",
+    "options": [
+     "Newton's first law",
+     "Newton's second law",
+     "Newton's third law",
+     "Law of gravitation"
+    ],
+    "correct_index": 0,
+    "explanation": "Newton's first law (the law of inertia) says motion only changes when a resultant force acts."
+   },
+   {
+    "question": "A resultant force acts on a 5 kg box, giving it an acceleration of 3 m/s². What is the force?",
+    "options": [
+     "8 N",
+     "1.7 N",
+     "15 N",
+     "2 N"
+    ],
+    "correct_index": 2,
+    "explanation": "F = ma = 5 kg × 3 m/s² = 15 N."
+   },
+   {
+    "question": "A 20 N resultant force acts on a 4 kg trolley. What is its acceleration?",
+    "options": [
+     "80 m/s²",
+     "16 m/s²",
+     "0.2 m/s²",
+     "5 m/s²"
+    ],
+    "correct_index": 3,
+    "explanation": "a = F ÷ m = 20 N ÷ 4 kg = 5 m/s²."
+   },
+   {
+    "question": "You push a wall with a force of 50 N. What force does the wall exert on you?",
+    "options": [
+     "0 N",
+     "25 N, opposite direction",
+     "50 N, same direction",
+     "50 N, opposite direction"
+    ],
+    "correct_index": 3,
+    "explanation": "By Newton's third law, forces come in equal and opposite pairs: 50 N back towards you."
+   },
+   {
+    "question": "What is the weight of a 10 kg mass on Earth? (g = 10 N/kg)",
+    "options": [
+     "1 N",
+     "10 N",
+     "100 N",
+     "1000 N"
+    ],
+    "correct_index": 2,
+    "explanation": "W = mg = 10 kg × 10 N/kg = 100 N."
+   },
+   {
+    "question": "A 12 N force pulls a box right and a 5 N force pulls it left. What is the resultant force?",
+    "options": [
+     "7 N to the right",
+     "17 N to the right",
+     "7 N to the left",
+     "12 N to the right"
+    ],
+    "correct_index": 0,
+    "explanation": "The forces act in opposite directions, so 12 N − 5 N = 7 N, in the direction of the larger force."
+   },
+   {
+    "question": "In which direction does friction act on a sliding object?",
+    "options": [
+     "Opposite to its motion",
+     "In the direction of motion",
+     "Straight upwards",
+     "Towards the ground only"
+    ],
+    "correct_index": 0,
+    "explanation": "Friction always opposes the relative motion between two surfaces."
+   },
+   {
+    "question": "A car travels at a constant velocity on a straight road. What is the resultant force on it?",
+    "options": [
+     "Equal to its weight",
+     "Zero",
+     "Equal to the engine force",
+     "Increasing steadily"
+    ],
+    "correct_index": 1,
+    "explanation": "Constant velocity means no acceleration, so the forces are balanced and the resultant is zero."
+   },
+   {
+    "question": "An astronaut goes from Earth to the Moon. What happens to their mass and weight?",
+    "options": [
+     "Both decrease",
+     "Mass same, weight decreases",
+     "Mass decreases, weight same",
+     "Both stay the same"
+    ],
+    "correct_index": 1,
+    "explanation": "Mass is the amount of matter and does not change; weight falls because the Moon's gravity is weaker."
+   },
+   {
+    "question": "Which of these has the greatest inertia?",
+    "options": [
+     "A bicycle",
+     "A football",
+     "A small car",
+     "A loaded lorry"
+    ],
+    "correct_index": 3,
+    "explanation": "Inertia depends on mass, and the loaded lorry has the largest mass."
+   },
+   {
+    "question": "A skydiver falls at a constant (terminal) speed. Which statement is true?",
+    "options": [
+     "Air resistance is zero",
+     "Weight is greater than air resistance",
+     "Air resistance equals weight",
+     "Air resistance is greater than weight"
+    ],
+    "correct_index": 2,
+    "explanation": "At terminal velocity the upward air resistance balances the weight, so there is no acceleration."
+   },
+   {
+    "question": "Which law best explains why a rocket moves upwards when it pushes exhaust gases down?",
+    "options": [
+     "Newton's first law",
+     "Newton's third law",
+     "Hooke's law",
+     "Law of conservation of mass"
+    ],
+    "correct_index": 1,
+    "explanation": "The rocket pushes gases down and the gases push the rocket up with an equal and opposite force."
+   }
+  ]
+ },
+ {
+  "title": "Human Body Systems",
+  "language": "en",
+  "subject": "Biology",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 200,
+  "questions": [
+   {
+    "question": "Which organ pumps blood around the body?",
+    "options": [
+     "Heart",
+     "Liver",
+     "Lungs",
+     "Stomach"
+    ],
+    "correct_index": 0,
+    "explanation": "The heart is a muscular pump in the circulatory system."
+   },
+   {
+    "question": "The lungs are part of which body system?",
+    "options": [
+     "Digestive system",
+     "Nervous system",
+     "Respiratory system",
+     "Skeletal system"
+    ],
+    "correct_index": 2,
+    "explanation": "The respiratory system takes in oxygen and removes carbon dioxide through the lungs."
+   },
+   {
+    "question": "Which gas does the body need from the air we breathe in?",
+    "options": [
+     "Carbon dioxide",
+     "Oxygen",
+     "Nitrogen",
+     "Hydrogen"
+    ],
+    "correct_index": 1,
+    "explanation": "Cells use oxygen to release energy from food in respiration."
+   },
+   {
+    "question": "Where are most nutrients from food absorbed into the blood?",
+    "options": [
+     "Large intestine",
+     "Mouth",
+     "Oesophagus",
+     "Small intestine"
+    ],
+    "correct_index": 3,
+    "explanation": "The small intestine has a huge surface area that absorbs digested food."
+   },
+   {
+    "question": "About how many bones are in an adult human skeleton?",
+    "options": [
+     "206",
+     "106",
+     "156",
+     "306"
+    ],
+    "correct_index": 0,
+    "explanation": "An adult skeleton has 206 bones."
+   },
+   {
+    "question": "The brain, spinal cord and nerves make up which system?",
+    "options": [
+     "Muscular system",
+     "Circulatory system",
+     "Nervous system",
+     "Excretory system"
+    ],
+    "correct_index": 2,
+    "explanation": "The nervous system carries messages around the body and controls it."
+   },
+   {
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+     "Veins",
+     "Arteries",
+     "Capillaries",
+     "Valves"
+    ],
+    "correct_index": 1,
+    "explanation": "Arteries carry blood away from the heart; veins bring it back."
+   },
+   {
+    "question": "The kidneys belong to which body system?",
+    "options": [
+     "Digestive system",
+     "Respiratory system",
+     "Nervous system",
+     "Excretory system"
+    ],
+    "correct_index": 3,
+    "explanation": "The kidneys filter waste from the blood and make urine, so they are part of the excretory (urinary) system."
+   },
+   {
+    "question": "Which system works with the skeleton to move the body?",
+    "options": [
+     "Immune system",
+     "Digestive system",
+     "Respiratory system",
+     "Muscular system"
+    ],
+    "correct_index": 3,
+    "explanation": "Muscles pull on bones to make the body move."
+   },
+   {
+    "question": "What is the largest organ of the human body?",
+    "options": [
+     "Liver",
+     "Brain",
+     "Skin",
+     "Heart"
+    ],
+    "correct_index": 2,
+    "explanation": "The skin covers the whole body and is its largest organ."
+   }
+  ]
+ },
+ {
+  "title": "Ancient Rome",
+  "language": "en",
+  "subject": "History",
+  "grade": 7,
+  "difficulty": "Orta",
+  "time_seconds": 150,
+  "questions": [
+   {
+    "question": "According to tradition, in which year was Rome founded?",
+    "options": [
+     "509 BC",
+     "753 BC",
+     "44 BC",
+     "476 BC"
+    ],
+    "correct_index": 1,
+    "explanation": "Roman tradition dates the founding of Rome by Romulus to 753 BC."
+   },
+   {
+    "question": "In which year was Julius Caesar assassinated?",
+    "options": [
+     "44 BC",
+     "27 BC",
+     "753 BC",
+     "AD 79"
+    ],
+    "correct_index": 0,
+    "explanation": "Caesar was stabbed by senators on the Ides of March, 44 BC."
+   },
+   {
+    "question": "Who became the first Roman emperor?",
+    "options": [
+     "Julius Caesar",
+     "Nero",
+     "Constantine",
+     "Augustus"
+    ],
+    "correct_index": 3,
+    "explanation": "Octavian took the title Augustus in 27 BC and became the first emperor."
+   },
+   {
+    "question": "What was the council of leading citizens that advised Roman leaders called?",
+    "options": [
+     "The Forum",
+     "The Colosseum",
+     "The Senate",
+     "The Legion"
+    ],
+    "correct_index": 2,
+    "explanation": "The Senate was Rome's governing council of elders and magistrates."
+   },
+   {
+    "question": "Which volcano buried the Roman town of Pompeii in AD 79?",
+    "options": [
+     "Mount Etna",
+     "Mount Vesuvius",
+     "Mount Olympus",
+     "Stromboli"
+    ],
+    "correct_index": 1,
+    "explanation": "Vesuvius erupted in AD 79 and covered Pompeii in ash."
+   },
+   {
+    "question": "In which year did the Western Roman Empire fall?",
+    "options": [
+     "AD 79",
+     "AD 313",
+     "AD 1453",
+     "AD 476"
+    ],
+    "correct_index": 3,
+    "explanation": "In AD 476 the last western emperor, Romulus Augustulus, was removed from power."
+   }
+  ]
+ },
+ {
+  "title": "Les fractions",
+  "language": "fr",
+  "subject": "Mathématiques",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 280,
+  "questions": [
+   {
+    "question": "Quelle fraction est égale à 1/2 ?",
+    "options": [
+     "3/6",
+     "2/3",
+     "3/5",
+     "4/7"
+    ],
+    "correct_index": 0,
+    "explanation": "3/6 = (1×3)/(2×3) = 1/2."
+   },
+   {
+    "question": "Quelle est la forme irréductible de 12/18 ?",
+    "options": [
+     "3/4",
+     "3/2",
+     "2/3",
+     "5/6"
+    ],
+    "correct_index": 2,
+    "explanation": "12/18 = (12÷6)/(18÷6) = 2/3."
+   },
+   {
+    "question": "Combien font 2/7 + 3/7 ?",
+    "options": [
+     "5/14",
+     "5/7",
+     "6/7",
+     "1/7"
+    ],
+    "correct_index": 1,
+    "explanation": "Même dénominateur : on ajoute les numérateurs, 2 + 3 = 5, donc 5/7."
+   },
+   {
+    "question": "Combien font 1/2 + 1/4 ?",
+    "options": [
+     "2/6",
+     "1/6",
+     "2/4",
+     "3/4"
+    ],
+    "correct_index": 3,
+    "explanation": "1/2 = 2/4, donc 2/4 + 1/4 = 3/4."
+   },
+   {
+    "question": "Combien font 5/6 − 1/3 ?",
+    "options": [
+     "2/3",
+     "4/3",
+     "4/9",
+     "1/2"
+    ],
+    "correct_index": 3,
+    "explanation": "1/3 = 2/6, donc 5/6 − 2/6 = 3/6 = 1/2."
+   },
+   {
+    "question": "Combien valent les 3/4 de 20 ?",
+    "options": [
+     "15",
+     "12",
+     "16",
+     "5"
+    ],
+    "correct_index": 0,
+    "explanation": "20 ÷ 4 = 5, puis 5 × 3 = 15."
+   },
+   {
+    "question": "Quelle est la plus grande de ces fractions ?",
+    "options": [
+     "3/5",
+     "4/7",
+     "2/3",
+     "5/9"
+    ],
+    "correct_index": 2,
+    "explanation": "2/3 ≈ 0,667 ; 3/5 = 0,6 ; 4/7 ≈ 0,571 ; 5/9 ≈ 0,556."
+   },
+   {
+    "question": "Quelle est l'écriture décimale de 7/4 ?",
+    "options": [
+     "1,74",
+     "1,75",
+     "7,4",
+     "1,4"
+    ],
+    "correct_index": 1,
+    "explanation": "7 ÷ 4 = 1,75."
+   },
+   {
+    "question": "Quelle fraction est égale à 0,25 ?",
+    "options": [
+     "1/4",
+     "2/5",
+     "1/25",
+     "25/10"
+    ],
+    "correct_index": 0,
+    "explanation": "0,25 = 25/100 = 1/4."
+   },
+   {
+    "question": "Dans une classe de 24 élèves, 3/8 portent des lunettes. Combien d'élèves cela fait-il ?",
+    "options": [
+     "8",
+     "6",
+     "12",
+     "9"
+    ],
+    "correct_index": 3,
+    "explanation": "24 ÷ 8 = 3, puis 3 × 3 = 9 élèves."
+   },
+   {
+    "question": "Quel nombre manque : 3/5 = …/20 ?",
+    "options": [
+     "15",
+     "12",
+     "8",
+     "10"
+    ],
+    "correct_index": 1,
+    "explanation": "On multiplie le dénominateur par 4 (5 × 4 = 20), donc le numérateur aussi : 3 × 4 = 12."
+   },
+   {
+    "question": "Une pizza est coupée en 8 parts égales. Léo en mange 3. Quelle fraction de la pizza reste-t-il ?",
+    "options": [
+     "3/8",
+     "3/5",
+     "5/8",
+     "1/8"
+    ],
+    "correct_index": 2,
+    "explanation": "Il reste 8 − 3 = 5 parts sur 8, soit 5/8."
+   },
+   {
+    "question": "Laquelle de ces fractions est supérieure à 1 ?",
+    "options": [
+     "9/7",
+     "7/9",
+     "6/11",
+     "4/5"
+    ],
+    "correct_index": 0,
+    "explanation": "Le numérateur 9 est plus grand que le dénominateur 7, donc 9/7 > 1."
+   },
+   {
+    "question": "Combien font 2 × 3/5 ?",
+    "options": [
+     "6/10",
+     "5/6",
+     "6/5",
+     "2/5"
+    ],
+    "correct_index": 2,
+    "explanation": "On multiplie le numérateur par 2 : (2 × 3)/5 = 6/5."
+   }
+  ]
+ },
+ {
+  "title": "La Révolution française",
+  "language": "fr",
+  "subject": "Histoire",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 150,
+  "questions": [
+   {
+    "question": "En quelle année la Première République est-elle proclamée en France ?",
+    "options": [
+     "1789",
+     "1791",
+     "1792",
+     "1793"
+    ],
+    "correct_index": 2,
+    "explanation": "La République est proclamée le 22 septembre 1792, après la chute de la monarchie le 10 août."
+   },
+   {
+    "question": "Que se passe-t-il à Paris le 14 juillet 1789 ?",
+    "options": [
+     "La prise de la Bastille",
+     "L'exécution de Louis XVI",
+     "Le serment du Jeu de paume",
+     "La fuite à Varennes"
+    ],
+    "correct_index": 0,
+    "explanation": "Le 14 juillet 1789, le peuple parisien prend la forteresse de la Bastille, symbole de l'arbitraire royal."
+   },
+   {
+    "question": "Quel texte l'Assemblée constituante adopte-t-elle le 26 août 1789 ?",
+    "options": [
+     "La Constitution de la Ve République",
+     "Le Code civil des Français",
+     "Le Concordat avec l'Église catholique",
+     "La Déclaration des droits de l'homme et du citoyen"
+    ],
+    "correct_index": 3,
+    "explanation": "La DDHC est adoptée le 26 août 1789 ; le Code civil (1804) et le Concordat (1801) datent de Napoléon."
+   },
+   {
+    "question": "Que votent les députés lors de la nuit du 4 août 1789 ?",
+    "options": [
+     "La fin de la monarchie",
+     "L'abolition des privilèges",
+     "Le suffrage universel masculin",
+     "La déclaration de guerre à l'Autriche"
+    ],
+    "correct_index": 1,
+    "explanation": "Dans la nuit du 4 août 1789, les députés abolissent les privilèges et les droits féodaux."
+   },
+   {
+    "question": "En juin 1791, Louis XVI tente de fuir la France. Où est-il arrêté ?",
+    "options": [
+     "À Valmy",
+     "À Versailles",
+     "À Vincennes",
+     "À Varennes"
+    ],
+    "correct_index": 3,
+    "explanation": "Le roi est reconnu et arrêté à Varennes en juin 1791, ce qui ruine la confiance envers lui."
+   },
+   {
+    "question": "Comment appelle-t-on la période 1793-1794 dominée par le Comité de salut public ?",
+    "options": [
+     "Le Directoire",
+     "La Terreur",
+     "Le Consulat",
+     "La Restauration"
+    ],
+    "correct_index": 1,
+    "explanation": "Sous la Terreur, le gouvernement révolutionnaire (Robespierre) réprime durement ses opposants."
+   }
+  ]
+ },
+ {
+  "title": "Atomes et tableau périodique",
+  "language": "fr",
+  "subject": "Chimie",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 320,
+  "questions": [
+   {
+    "question": "Combien de neutrons contient le noyau de l'atome de soufre ³²₁₆S ?",
+    "options": [
+     "32",
+     "16",
+     "48",
+     "8"
+    ],
+    "correct_index": 1,
+    "explanation": "N = A − Z = 32 − 16 = 16 neutrons."
+   },
+   {
+    "question": "Quelle est la configuration électronique de l'atome de chlore (Z = 17) ?",
+    "options": [
+     "1s² 2s² 2p⁶ 3s² 3p⁶",
+     "1s² 2s² 2p⁶ 3s¹ 3p⁶",
+     "1s² 2s² 2p⁵ 3s² 3p⁶",
+     "1s² 2s² 2p⁶ 3s² 3p⁵"
+    ],
+    "correct_index": 3,
+    "explanation": "17 électrons remplis dans l'ordre : 2 + 2 + 6 + 2 + 5 = 17."
+   },
+   {
+    "question": "Quel ion monoatomique stable forme le magnésium (Z = 12) ?",
+    "options": [
+     "Mg²⁺",
+     "Mg⁺",
+     "Mg²⁻",
+     "Mg³⁺"
+    ],
+    "correct_index": 0,
+    "explanation": "Mg (1s² 2s² 2p⁶ 3s²) perd ses 2 électrons de valence pour avoir la structure du néon."
+   },
+   {
+    "question": "Les éléments d'une même colonne du tableau périodique ont le même nombre…",
+    "options": [
+     "de protons",
+     "de neutrons",
+     "d'électrons de valence",
+     "de couches électroniques"
+    ],
+    "correct_index": 2,
+    "explanation": "Une colonne regroupe des éléments ayant le même nombre d'électrons sur la couche externe, d'où des propriétés chimiques voisines."
+   },
+   {
+    "question": "Dans quelle colonne du tableau périodique se trouvent les gaz nobles ?",
+    "options": [
+     "La 1ʳᵉ colonne",
+     "La 2ᵉ colonne",
+     "La 17ᵉ colonne",
+     "La 18ᵉ colonne"
+    ],
+    "correct_index": 3,
+    "explanation": "Les gaz nobles (He, Ne, Ar…) occupent la dernière colonne, la 18ᵉ ; leur couche externe est saturée."
+   },
+   {
+    "question": "Masse d'un nucléon ≈ 1,67 × 10⁻²⁷ kg. Quelle est la masse approchée d'un atome de ¹²C ?",
+    "options": [
+     "2,0 × 10⁻²⁶ kg",
+     "2,0 × 10⁻²⁷ kg",
+     "1,67 × 10⁻²⁶ kg",
+     "2,0 × 10⁻²³ kg"
+    ],
+    "correct_index": 0,
+    "explanation": "m ≈ A × m(nucléon) = 12 × 1,67 × 10⁻²⁷ ≈ 2,0 × 10⁻²⁶ kg (masse des électrons négligeable)."
+   },
+   {
+    "question": "Le rayon d'un atome est environ combien de fois plus grand que celui de son noyau ?",
+    "options": [
+     "10 fois",
+     "1 000 fois",
+     "100 000 fois",
+     "10 000 000 fois"
+    ],
+    "correct_index": 2,
+    "explanation": "Le rayon atomique (~10⁻¹⁰ m) vaut environ 10⁵ fois celui du noyau (~10⁻¹⁵ m) : la structure est lacunaire."
+   },
+   {
+    "question": "Lequel de ces éléments appartient à la famille des halogènes ?",
+    "options": [
+     "Le sodium",
+     "Le brome",
+     "L'argon",
+     "Le calcium"
+    ],
+    "correct_index": 1,
+    "explanation": "Le brome est dans la 17ᵉ colonne, avec le fluor, le chlore et l'iode : ce sont les halogènes."
+   }
+  ]
+ },
+ {
+  "title": "Русская классика XIX века",
+  "language": "ru",
+  "subject": "Литература",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 425,
+  "questions": [
+   {
+    "question": "Кто автор романа в стихах «Евгений Онегин»?",
+    "options": [
+     "М. Ю. Лермонтов",
+     "А. С. Пушкин",
+     "А. С. Грибоедов",
+     "Н. В. Гоголь"
+    ],
+    "correct_index": 1,
+    "explanation": "Роман в стихах «Евгений Онегин» написал А. С. Пушкин (1823–1831)."
+   },
+   {
+    "question": "Кто написал комедию «Горе от ума»?",
+    "options": [
+     "Д. И. Фонвизин",
+     "А. Н. Островский",
+     "Н. В. Гоголь",
+     "А. С. Грибоедов"
+    ],
+    "correct_index": 3,
+    "explanation": "Комедию «Горе от ума» с главным героем Чацким создал А. С. Грибоедов."
+   },
+   {
+    "question": "Кто главный герой романа «Герой нашего времени»?",
+    "options": [
+     "Печорин",
+     "Онегин",
+     "Чацкий",
+     "Базаров"
+    ],
+    "correct_index": 0,
+    "explanation": "Главный герой романа М. Ю. Лермонтова — Григорий Александрович Печорин."
+   },
+   {
+    "question": "Как сам Гоголь определил жанр «Мёртвых душ»?",
+    "options": [
+     "роман",
+     "повесть",
+     "поэма",
+     "комедия"
+    ],
+    "correct_index": 2,
+    "explanation": "Гоголь назвал «Мёртвые души» поэмой, подчеркнув эпический размах произведения."
+   },
+   {
+    "question": "Что скупает Чичиков у помещиков в «Мёртвых душах»?",
+    "options": [
+     "земли и леса",
+     "умерших крестьян",
+     "старинные иконы",
+     "долговые расписки"
+    ],
+    "correct_index": 1,
+    "explanation": "Чичиков скупает умерших крестьян, которые по ревизским сказкам числятся живыми."
+   },
+   {
+    "question": "Из какого города едет Хлестаков в комедии «Ревизор»?",
+    "options": [
+     "из Москвы",
+     "из Казани",
+     "из Киева",
+     "из Петербурга"
+    ],
+    "correct_index": 3,
+    "explanation": "Хлестаков — мелкий чиновник из Петербурга, едущий к отцу в Саратовскую губернию."
+   },
+   {
+    "question": "Кто автор романтической поэмы «Мцыри»?",
+    "options": [
+     "А. С. Пушкин",
+     "В. А. Жуковский",
+     "М. Ю. Лермонтов",
+     "Н. А. Некрасов"
+    ],
+    "correct_index": 2,
+    "explanation": "Поэму «Мцыри» о юноше-послушнике написал М. Ю. Лермонтов в 1839 году."
+   },
+   {
+    "question": "Каких взглядов придерживается Базаров в «Отцах и детях»?",
+    "options": [
+     "нигилист",
+     "славянофил",
+     "монархист",
+     "декабрист"
+    ],
+    "correct_index": 0,
+    "explanation": "Базаров — нигилист: он отрицает авторитеты, искусство и принципы, принятые на веру."
+   },
+   {
+    "question": "Кто из героев «Преступления и наказания» убивает старуху-процентщицу?",
+    "options": [
+     "Свидригайлов",
+     "Разумихин",
+     "Раскольников",
+     "Лужин"
+    ],
+    "correct_index": 2,
+    "explanation": "Убийство старухи-процентщицы совершает Родион Раскольников, проверяя свою теорию."
+   },
+   {
+    "question": "Какое сражение 1812 года подробно описано в «Войне и мире»?",
+    "options": [
+     "Полтавское",
+     "Бородинское",
+     "Чесменское",
+     "Аустерлицкое"
+    ],
+    "correct_index": 1,
+    "explanation": "Толстой подробно изображает Бородинское сражение 1812 года; Аустерлиц был в 1805 году."
+   },
+   {
+    "question": "Как зовут главную героиню драмы Островского «Гроза»?",
+    "options": [
+     "Катерина",
+     "Лариса",
+     "Татьяна",
+     "Соня"
+    ],
+    "correct_index": 0,
+    "explanation": "Главная героиня «Грозы» — Катерина Кабанова; Лариса — героиня «Бесприданницы»."
+   },
+   {
+    "question": "Какое восстание изображено в «Капитанской дочке»?",
+    "options": [
+     "Степана Разина",
+     "Кондратия Булавина",
+     "Емельяна Пугачёва",
+     "Ивана Болотникова"
+    ],
+    "correct_index": 2,
+    "explanation": "В повести Пушкина показано восстание под предводительством Емельяна Пугачёва."
+   },
+   {
+    "question": "Кто главный герой повести Гоголя «Шинель»?",
+    "options": [
+     "Самсон Вырин",
+     "Акакий Башмачкин",
+     "Максим Максимыч",
+     "Илья Обломов"
+    ],
+    "correct_index": 1,
+    "explanation": "Герой «Шинели» — бедный чиновник Акакий Акакиевич Башмачкин."
+   },
+   {
+    "question": "Кто написал роман «Обломов»?",
+    "options": [
+     "И. С. Тургенев",
+     "Н. С. Лесков",
+     "М. Е. Салтыков-Щедрин",
+     "И. А. Гончаров"
+    ],
+    "correct_index": 3,
+    "explanation": "Роман «Обломов» (1859) написал И. А. Гончаров."
+   },
+   {
+    "question": "Кто автор поэмы «Кому на Руси жить хорошо»?",
+    "options": [
+     "Н. А. Некрасов",
+     "Ф. И. Тютчев",
+     "А. А. Фет",
+     "А. В. Кольцов"
+    ],
+    "correct_index": 0,
+    "explanation": "Поэму о семи странниках, ищущих счастливого человека, создал Н. А. Некрасов."
+   },
+   {
+    "question": "Кого Онегин убивает на дуэли?",
+    "options": [
+     "Ленского",
+     "Грушницкого",
+     "Зарецкого",
+     "Гремина"
+    ],
+    "correct_index": 0,
+    "explanation": "Онегин убивает на дуэли своего друга Владимира Ленского; Грушницкого убил Печорин."
+   },
+   {
+    "question": "Кто автор сказа «Левша»?",
+    "options": [
+     "Н. В. Гоголь",
+     "П. П. Бажов",
+     "А. П. Чехов",
+     "Н. С. Лесков"
+    ],
+    "correct_index": 3,
+    "explanation": "Сказ «Левша» о тульском мастере, подковавшем блоху, написал Н. С. Лесков."
+   }
+  ]
+ },
+ {
+  "title": "Материки и океаны",
+  "language": "ru",
+  "subject": "География",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 140,
+  "questions": [
+   {
+    "question": "Какой материк самый большой по площади?",
+    "options": [
+     "Африка",
+     "Евразия",
+     "Северная Америка",
+     "Антарктида"
+    ],
+    "correct_index": 1,
+    "explanation": "Евразия — крупнейший материк: около 54 млн км²."
+   },
+   {
+    "question": "Какой океан самый большой?",
+    "options": [
+     "Атлантический",
+     "Индийский",
+     "Тихий",
+     "Северный Ледовитый"
+    ],
+    "correct_index": 2,
+    "explanation": "Тихий океан самый большой и глубокий, его площадь около 178 млн км²."
+   },
+   {
+    "question": "Сколько материков на Земле?",
+    "options": [
+     "6",
+     "5",
+     "7",
+     "4"
+    ],
+    "correct_index": 0,
+    "explanation": "Выделяют 6 материков: Евразию, Африку, Северную и Южную Америку, Австралию и Антарктиду."
+   },
+   {
+    "question": "Какой материк самый жаркий?",
+    "options": [
+     "Австралия",
+     "Южная Америка",
+     "Евразия",
+     "Африка"
+    ],
+    "correct_index": 3,
+    "explanation": "Африка почти целиком лежит между тропиками, поэтому это самый жаркий материк."
+   },
+   {
+    "question": "Какой океан самый маленький?",
+    "options": [
+     "Северный Ледовитый",
+     "Индийский",
+     "Атлантический",
+     "Тихий"
+    ],
+    "correct_index": 0,
+    "explanation": "Северный Ледовитый океан — самый маленький и мелководный."
+   },
+   {
+    "question": "Какой материк почти целиком покрыт ледяным щитом?",
+    "options": [
+     "Австралия",
+     "Антарктида",
+     "Южная Америка",
+     "Африка"
+    ],
+    "correct_index": 1,
+    "explanation": "Антарктида почти полностью покрыта льдом толщиной в среднем около 2 км."
+   },
+   {
+    "question": "Какой населённый материк самый засушливый?",
+    "options": [
+     "Африка",
+     "Евразия",
+     "Южная Америка",
+     "Австралия"
+    ],
+    "correct_index": 3,
+    "explanation": "Австралия получает меньше всего осадков среди обитаемых материков."
+   }
+  ]
+ },
+ {
+  "title": "Системы счисления",
+  "language": "ru",
+  "subject": "Информатика",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 600,
+  "questions": [
+   {
+    "question": "Переведите 101101₂ в десятичную систему.",
+    "options": [
+     "43",
+     "45",
+     "53",
+     "41"
+    ],
+    "correct_index": 1,
+    "explanation": "32 + 8 + 4 + 1 = 45."
+   },
+   {
+    "question": "Как записать 100₁₀ в двоичной системе?",
+    "options": [
+     "1100100₂",
+     "1010100₂",
+     "1100010₂",
+     "1001100₂"
+    ],
+    "correct_index": 0,
+    "explanation": "100 = 64 + 32 + 4, значит 1100100₂."
+   },
+   {
+    "question": "Чему равно 1F₁₆ в десятичной системе?",
+    "options": [
+     "15",
+     "25",
+     "31",
+     "32"
+    ],
+    "correct_index": 2,
+    "explanation": "1·16 + 15 = 31."
+   },
+   {
+    "question": "Чему равно 157₈ в десятичной системе?",
+    "options": [
+     "103",
+     "119",
+     "157",
+     "111"
+    ],
+    "correct_index": 3,
+    "explanation": "1·64 + 5·8 + 7 = 64 + 40 + 7 = 111."
+   },
+   {
+    "question": "Как записать 255₁₀ в шестнадцатеричной системе?",
+    "options": [
+     "FF",
+     "EF",
+     "FE",
+     "1FF"
+    ],
+    "correct_index": 0,
+    "explanation": "255 = 15·16 + 15, а 15 — это цифра F, значит FF₁₆."
+   },
+   {
+    "question": "Найдите сумму 10110₂ + 1011₂.",
+    "options": [
+     "11111₂",
+     "100001₂",
+     "100011₂",
+     "101001₂"
+    ],
+    "correct_index": 1,
+    "explanation": "22 + 11 = 33 = 32 + 1, то есть 100001₂."
+   },
+   {
+    "question": "Сколько единиц в двоичной записи числа 200?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "correct_index": 1,
+    "explanation": "200 = 128 + 64 + 8 = 11001000₂, в записи три единицы."
+   },
+   {
+    "question": "В какой системе счисления 23ₓ = 17₁₀?",
+    "options": [
+     "8",
+     "6",
+     "9",
+     "7"
+    ],
+    "correct_index": 3,
+    "explanation": "2·x + 3 = 17, откуда x = 7."
+   },
+   {
+    "question": "Найдите произведение 1101₂ · 101₂.",
+    "options": [
+     "111001₂",
+     "1000011₂",
+     "1000001₂",
+     "110101₂"
+    ],
+    "correct_index": 2,
+    "explanation": "13 · 5 = 65 = 64 + 1, то есть 1000001₂."
+   },
+   {
+    "question": "Как записать 345₈ в двоичной системе?",
+    "options": [
+     "11010101₂",
+     "11100110₂",
+     "10110101₂",
+     "11100101₂"
+    ],
+    "correct_index": 3,
+    "explanation": "Каждая восьмеричная цифра — три бита: 3 = 011, 4 = 100, 5 = 101 → 11100101₂."
+   },
+   {
+    "question": "Как записать A7₁₆ в двоичной системе?",
+    "options": [
+     "10100111₂",
+     "10110111₂",
+     "10101110₂",
+     "11100111₂"
+    ],
+    "correct_index": 0,
+    "explanation": "Каждая шестнадцатеричная цифра — четыре бита: A = 1010, 7 = 0111 → 10100111₂."
+   },
+   {
+    "question": "Сколько разных целых чисел можно закодировать 5 двоичными разрядами?",
+    "options": [
+     "16",
+     "31",
+     "32",
+     "25"
+    ],
+    "correct_index": 2,
+    "explanation": "Количество комбинаций из 5 битов: 2⁵ = 32 (числа от 0 до 31)."
+   },
+   {
+    "question": "Какое из чисел наибольшее?",
+    "options": [
+     "11011₂",
+     "34₈",
+     "1B₁₆",
+     "26₁₀"
+    ],
+    "correct_index": 1,
+    "explanation": "11011₂ = 27, 34₈ = 3·8 + 4 = 28, 1B₁₆ = 27, поэтому наибольшее — 34₈."
+   },
+   {
+    "question": "Как записать число 1024₁₀ в шестнадцатеричной системе?",
+    "options": [
+     "3FF₁₆",
+     "1000₁₆",
+     "400₁₆",
+     "200₁₆"
+    ],
+    "correct_index": 2,
+    "explanation": "1024 = 4·256 = 4·16², значит 400₁₆."
+   },
+   {
+    "question": "Найдите разность 110010₂ − 1111₂.",
+    "options": [
+     "100011₂",
+     "100001₂",
+     "101011₂",
+     "11101₂"
+    ],
+    "correct_index": 0,
+    "explanation": "50 − 15 = 35 = 32 + 2 + 1, то есть 100011₂."
+   }
+  ]
+ },
+ {
+  "title": "Der Satz des Pythagoras",
+  "language": "de",
+  "subject": "Mathematik",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 225,
+  "questions": [
+   {
+    "question": "Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 8 cm. Wie lang ist die Hypotenuse?",
+    "options": [
+     "12 cm",
+     "10 cm",
+     "14 cm",
+     "9 cm"
+    ],
+    "correct_index": 1,
+    "explanation": "c² = 6² + 8² = 36 + 64 = 100, also c = √100 = 10 cm."
+   },
+   {
+    "question": "Welche Gleichung beschreibt den Satz des Pythagoras, wenn c die Hypotenuse ist?",
+    "options": [
+     "a + b = c",
+     "a² − b² = c²",
+     "2a + 2b = c²",
+     "a² + b² = c²"
+    ],
+    "correct_index": 3,
+    "explanation": "Im rechtwinkligen Dreieck ist die Summe der Kathetenquadrate gleich dem Hypotenusenquadrat: a² + b² = c²."
+   },
+   {
+    "question": "Die Hypotenuse ist 13 cm lang, eine Kathete 5 cm. Wie lang ist die andere Kathete?",
+    "options": [
+     "12 cm",
+     "8 cm",
+     "11 cm",
+     "√194 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "b² = 13² − 5² = 169 − 25 = 144, also b = √144 = 12 cm."
+   },
+   {
+    "question": "Welches Zahlentripel ist ein pythagoreisches Tripel?",
+    "options": [
+     "6, 9, 12",
+     "5, 11, 13",
+     "8, 15, 17",
+     "7, 10, 13"
+    ],
+    "correct_index": 2,
+    "explanation": "8² + 15² = 64 + 225 = 289 = 17²."
+   },
+   {
+    "question": "Wie lang ist die Diagonale eines Quadrats mit der Seitenlänge 5 cm?",
+    "options": [
+     "10 cm",
+     "7,5 cm",
+     "5√2 cm",
+     "25 cm"
+    ],
+    "correct_index": 2,
+    "explanation": "d² = 5² + 5² = 50, also d = √50 = 5√2 cm ≈ 7,07 cm."
+   },
+   {
+    "question": "Welche Aussage über ein Dreieck mit den Seiten 7 cm, 24 cm und 25 cm stimmt?",
+    "options": [
+     "Es ist rechtwinklig.",
+     "Es ist stumpfwinklig.",
+     "Es ist spitzwinklig.",
+     "Es ist gleichschenklig."
+    ],
+    "correct_index": 0,
+    "explanation": "7² + 24² = 49 + 576 = 625 = 25². Nach der Umkehrung des Satzes ist das Dreieck rechtwinklig."
+   },
+   {
+    "question": "Eine 5 m lange Leiter lehnt an einer Wand, ihr Fuß steht 3 m von der Wand entfernt. In welcher Höhe berührt sie die Wand?",
+    "options": [
+     "2 m",
+     "4,5 m",
+     "3,5 m",
+     "4 m"
+    ],
+    "correct_index": 3,
+    "explanation": "h² = 5² − 3² = 25 − 9 = 16, also h = 4 m."
+   },
+   {
+    "question": "Wie lang ist die Raumdiagonale eines Würfels mit der Kantenlänge 2 cm?",
+    "options": [
+     "2√2 cm",
+     "2√3 cm",
+     "4 cm",
+     "6 cm"
+    ],
+    "correct_index": 1,
+    "explanation": "d² = 2² + 2² + 2² = 12, also d = √12 = 2√3 cm ≈ 3,46 cm."
+   },
+   {
+    "question": "Wie hoch ist ein gleichseitiges Dreieck mit der Seitenlänge 6 cm?",
+    "options": [
+     "3 cm",
+     "3√2 cm",
+     "3√3 cm",
+     "6√3 cm"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Höhe halbiert die Grundseite: h² = 6² − 3² = 36 − 9 = 27, also h = √27 = 3√3 cm ≈ 5,2 cm."
+   }
+  ]
+ },
+ {
+  "title": "Deutschland von 1945 bis 1990",
+  "language": "de",
+  "subject": "Geschichte",
+  "grade": 10,
+  "difficulty": "Orta",
+  "time_seconds": 250,
+  "questions": [
+   {
+    "question": "An welchem Tag trat die bedingungslose Kapitulation der Wehrmacht in Kraft?",
+    "options": [
+     "30. April 1945",
+     "8. Mai 1945",
+     "2. September 1945",
+     "17. Juli 1945"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Kapitulation trat am 8. Mai 1945 in Kraft; damit endete der Zweite Weltkrieg in Europa."
+   },
+   {
+    "question": "Auf welcher Konferenz im Sommer 1945 berieten die USA, die UdSSR und Großbritannien über Deutschlands Zukunft?",
+    "options": [
+     "Konferenz von Jalta",
+     "Konferenz von Teheran",
+     "Potsdamer Konferenz",
+     "Wiener Kongress"
+    ],
+    "correct_index": 2,
+    "explanation": "Auf der Potsdamer Konferenz (Juli/August 1945) beschlossen die Siegermächte u. a. Entmilitarisierung, Entnazifizierung und Demokratisierung."
+   },
+   {
+    "question": "Wie reagierten die Westmächte auf die sowjetische Blockade West-Berlins 1948/49?",
+    "options": [
+     "Mit der Luftbrücke",
+     "Mit einer Bodenoffensive",
+     "Mit dem Abzug ihrer Truppen",
+     "Mit einer Seeblockade"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Westmächte versorgten West-Berlin fast ein Jahr lang über die Luftbrücke mit Flugzeugen („Rosinenbomber“)."
+   },
+   {
+    "question": "Wann wurde das Grundgesetz der Bundesrepublik Deutschland verkündet?",
+    "options": [
+     "7. Oktober 1949",
+     "17. Juni 1953",
+     "3. Oktober 1990",
+     "23. Mai 1949"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Grundgesetz wurde am 23. Mai 1949 verkündet; die DDR wurde erst am 7. Oktober 1949 gegründet."
+   },
+   {
+    "question": "Wer war der erste Bundeskanzler der Bundesrepublik Deutschland?",
+    "options": [
+     "Ludwig Erhard",
+     "Willy Brandt",
+     "Konrad Adenauer",
+     "Theodor Heuss"
+    ],
+    "correct_index": 2,
+    "explanation": "Konrad Adenauer (CDU) war von 1949 bis 1963 Bundeskanzler; Theodor Heuss war der erste Bundespräsident."
+   },
+   {
+    "question": "Was schlugen sowjetische Truppen am 17. Juni 1953 in der DDR nieder?",
+    "options": [
+     "Einen Volksaufstand",
+     "Den Prager Frühling",
+     "Die Montagsdemonstrationen",
+     "Einen Studentenstreik"
+    ],
+    "correct_index": 0,
+    "explanation": "Am 17. Juni 1953 protestierten Hunderttausende gegen höhere Arbeitsnormen und die SED-Herrschaft; sowjetische Panzer beendeten den Aufstand."
+   },
+   {
+    "question": "In welchem Jahr begann die DDR mit dem Bau der Berliner Mauer?",
+    "options": [
+     "1953",
+     "1961",
+     "1958",
+     "1968"
+    ],
+    "correct_index": 1,
+    "explanation": "Am 13. August 1961 begann der Mauerbau, um die Massenflucht in den Westen zu stoppen."
+   },
+   {
+    "question": "Mit welcher Politik suchte Bundeskanzler Willy Brandt ab 1969 die Annäherung an den Ostblock?",
+    "options": [
+     "Hallstein-Doktrin",
+     "Politik der Westbindung",
+     "Containment-Politik",
+     "Neue Ostpolitik"
+    ],
+    "correct_index": 3,
+    "explanation": "Brandts Neue Ostpolitik („Wandel durch Annäherung“) führte zu Verträgen mit Moskau, Warschau und der DDR."
+   },
+   {
+    "question": "An welchem Tag wurde die Berliner Mauer geöffnet?",
+    "options": [
+     "7. Oktober 1989",
+     "9. November 1989",
+     "3. Oktober 1990",
+     "18. März 1990"
+    ],
+    "correct_index": 1,
+    "explanation": "Am Abend des 9. November 1989 öffneten sich nach einer missverständlichen Pressekonferenz die Grenzübergänge."
+   },
+   {
+    "question": "Welcher Vertrag regelte 1990 mit den vier Siegermächten die äußeren Bedingungen der Einheit?",
+    "options": [
+     "Zwei-plus-Vier-Vertrag",
+     "Grundlagenvertrag",
+     "Moskauer Vertrag",
+     "Warschauer Vertrag"
+    ],
+    "correct_index": 0,
+    "explanation": "Im Zwei-plus-Vier-Vertrag (BRD, DDR, USA, UdSSR, Großbritannien, Frankreich) erhielt Deutschland 1990 die volle Souveränität."
+   }
+  ]
+ },
+ {
+  "title": "Fotosynthese und Nahrungsketten",
+  "language": "de",
+  "subject": "Biologie",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 140,
+  "questions": [
+   {
+    "question": "Welches Gas nehmen Pflanzen für die Fotosynthese aus der Luft auf?",
+    "options": [
+     "Sauerstoff",
+     "Kohlenstoffdioxid",
+     "Stickstoff",
+     "Wasserstoff"
+    ],
+    "correct_index": 1,
+    "explanation": "Pflanzen nehmen Kohlenstoffdioxid über die Spaltöffnungen der Blätter auf und bauen daraus Zucker."
+   },
+   {
+    "question": "In welchen Zellbestandteilen findet die Fotosynthese statt?",
+    "options": [
+     "Mitochondrien",
+     "Zellkern",
+     "Vakuole",
+     "Chloroplasten"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Chloroplasten enthalten den grünen Farbstoff Chlorophyll, der das Licht einfängt."
+   },
+   {
+    "question": "Welche zwei Stoffe entstehen bei der Fotosynthese?",
+    "options": [
+     "Traubenzucker und Sauerstoff",
+     "Wasser und Kohlenstoffdioxid",
+     "Stärke und Stickstoff",
+     "Eiweiß und Wasser"
+    ],
+    "correct_index": 0,
+    "explanation": "Aus Wasser und Kohlenstoffdioxid bilden Pflanzen mit Lichtenergie Traubenzucker (Glucose) und Sauerstoff."
+   },
+   {
+    "question": "Welche Energie nutzen Pflanzen für die Fotosynthese?",
+    "options": [
+     "Wärme aus dem Boden",
+     "Elektrische Energie",
+     "Lichtenergie",
+     "Energie aus Mineralsalzen"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Chlorophyll fängt Lichtenergie (meist Sonnenlicht) ein und wandelt sie in chemische Energie um."
+   },
+   {
+    "question": "Wie nennt man Lebewesen, die wie grüne Pflanzen ihre Nährstoffe selbst herstellen?",
+    "options": [
+     "Konsumenten",
+     "Produzenten",
+     "Destruenten",
+     "Parasiten"
+    ],
+    "correct_index": 1,
+    "explanation": "Grüne Pflanzen sind Produzenten (Erzeuger), weil sie durch Fotosynthese selbst Nährstoffe bilden."
+   },
+   {
+    "question": "Welche Rolle hat der Fuchs in der Nahrungskette Gras → Hase → Fuchs?",
+    "options": [
+     "Produzent",
+     "Destruent",
+     "Konsument 1. Ordnung",
+     "Konsument 2. Ordnung"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Hase frisst das Gras (Konsument 1. Ordnung), der Fuchs frisst den Hasen und ist damit Konsument 2. Ordnung."
+   },
+   {
+    "question": "Welche Lebewesen zersetzen abgestorbene Pflanzen und Tiere zu Mineralstoffen?",
+    "options": [
+     "Bakterien und Pilze",
+     "Pflanzenfresser",
+     "Raubtiere",
+     "Grüne Pflanzen"
+    ],
+    "correct_index": 0,
+    "explanation": "Bakterien und Pilze sind Destruenten; sie bauen tote Biomasse zu Mineralstoffen ab, die Pflanzen wieder nutzen."
+   }
+  ]
+ },
+ {
+  "title": "Güneş Sistemi ve Tutulmalar",
+  "language": "tr",
+  "subject": "Fen Bilimleri",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 160,
+  "questions": [
+   {
+    "question": "Güneş'e en yakın gezegen hangisidir?",
+    "options": [
+     "Merkür",
+     "Venüs",
+     "Mars",
+     "Dünya"
+    ],
+    "correct_index": 0,
+    "explanation": "Güneş'ten uzaklık sırası Merkür, Venüs, Dünya, Mars şeklindedir; ilk sırada Merkür vardır."
+   },
+   {
+    "question": "Güneş sistemindeki en büyük gezegen hangisidir?",
+    "options": [
+     "Satürn",
+     "Jüpiter",
+     "Neptün",
+     "Uranüs"
+    ],
+    "correct_index": 1,
+    "explanation": "Jüpiter, Güneş sistemindeki en büyük ve en kütleli gezegendir."
+   },
+   {
+    "question": "Tam Güneş tutulması Dünya'nın hangi bölgelerinden gözlenebilir?",
+    "options": [
+     "Dünya'nın gece olan her yerinden",
+     "Dünya'nın her yerinden aynı anda",
+     "Yalnızca kutup bölgelerinden",
+     "Ay'ın tam gölgesinin düştüğü yerlerden"
+    ],
+    "correct_index": 3,
+    "explanation": "Tam Güneş tutulması sadece Ay'ın tam gölgesinin düştüğü dar bir bölgeden görülür."
+   },
+   {
+    "question": "Ay tutulması Ay'ın hangi evresinde gerçekleşir?",
+    "options": [
+     "Yeni Ay",
+     "İlk Dördün",
+     "Dolunay",
+     "Son Dördün"
+    ],
+    "correct_index": 2,
+    "explanation": "Ay tutulmasında Dünya, Güneş ile Ay'ın arasına girer; bu durum ancak dolunay evresinde olur."
+   },
+   {
+    "question": "Belirgin ve geniş halkalarıyla tanınan gezegen hangisidir?",
+    "options": [
+     "Mars",
+     "Merkür",
+     "Venüs",
+     "Satürn"
+    ],
+    "correct_index": 3,
+    "explanation": "Satürn, buz ve kaya parçalarından oluşan en belirgin halka sistemine sahip gezegendir."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi dış gezegenlerden biridir?",
+    "options": [
+     "Uranüs",
+     "Merkür",
+     "Venüs",
+     "Mars"
+    ],
+    "correct_index": 0,
+    "explanation": "Dış gezegenler Jüpiter, Satürn, Uranüs ve Neptün'dür; diğerleri iç gezegendir."
+   },
+   {
+    "question": "Ay tutulması sırasında gök cisimlerinin sıralanışı nasıldır?",
+    "options": [
+     "Güneş – Ay – Dünya",
+     "Güneş – Dünya – Ay",
+     "Ay – Güneş – Dünya",
+     "Dünya – Güneş – Ay"
+    ],
+    "correct_index": 1,
+    "explanation": "Ay tutulmasında Dünya ortadadır ve gölgesi Ay'ın üzerine düşer."
+   },
+   {
+    "question": "“Kızıl Gezegen” olarak bilinen gezegen hangisidir?",
+    "options": [
+     "Venüs",
+     "Jüpiter",
+     "Mars",
+     "Merkür"
+    ],
+    "correct_index": 2,
+    "explanation": "Mars'ın yüzeyindeki demir oksit (pas) ona kırmızımsı bir renk verir."
+   }
+  ]
+ },
+ {
+  "title": "Üslü İfadeler",
+  "language": "tr",
+  "subject": "Matematik",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 350,
+  "questions": [
+   {
+    "question": "(−2)⁵ ifadesinin değeri kaçtır?",
+    "options": [
+     "32",
+     "−10",
+     "−32",
+     "10"
+    ],
+    "correct_index": 2,
+    "explanation": "Negatif sayının tek kuvveti negatiftir: (−2)⁵ = −32."
+   },
+   {
+    "question": "(−3)⁴ ifadesinin değeri kaçtır?",
+    "options": [
+     "−81",
+     "81",
+     "−12",
+     "12"
+    ],
+    "correct_index": 1,
+    "explanation": "Negatif sayının çift kuvveti pozitiftir: (−3)⁴ = 81."
+   },
+   {
+    "question": "10⁻³ ifadesinin ondalık gösterimi hangisidir?",
+    "options": [
+     "0,001",
+     "0,01",
+     "0,0001",
+     "−1000"
+    ],
+    "correct_index": 0,
+    "explanation": "10⁻³ = 1/10³ = 1/1000 = 0,001."
+   },
+   {
+    "question": "5⁻² ifadesinin değeri kaçtır?",
+    "options": [
+     "−25",
+     "1/25",
+     "−10",
+     "1/10"
+    ],
+    "correct_index": 1,
+    "explanation": "Negatif üs, tabanın çarpmaya göre tersini verir: 5⁻² = 1/5² = 1/25."
+   },
+   {
+    "question": "3⁴ · 3⁵ işleminin sonucu hangisidir?",
+    "options": [
+     "3²⁰",
+     "9⁹",
+     "6⁹",
+     "3⁹"
+    ],
+    "correct_index": 3,
+    "explanation": "Tabanlar aynıyken üsler toplanır: 3⁴ · 3⁵ = 3⁴⁺⁵ = 3⁹."
+   },
+   {
+    "question": "(2³)⁴ ifadesi hangisine eşittir?",
+    "options": [
+     "2⁷",
+     "2¹²",
+     "2³⁴",
+     "8¹²"
+    ],
+    "correct_index": 1,
+    "explanation": "Üssün üssü alınırken üsler çarpılır: (2³)⁴ = 2³·⁴ = 2¹²."
+   },
+   {
+    "question": "7⁸ : 7⁵ işleminin sonucu kaçtır?",
+    "options": [
+     "49",
+     "2401",
+     "1",
+     "343"
+    ],
+    "correct_index": 3,
+    "explanation": "Tabanlar aynıyken bölmede üsler çıkarılır: 7⁸⁻⁵ = 7³ = 343."
+   },
+   {
+    "question": "(−5)⁰ + (−1)⁷ işleminin sonucu kaçtır?",
+    "options": [
+     "−6",
+     "2",
+     "0",
+     "−1"
+    ],
+    "correct_index": 2,
+    "explanation": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1'dir ve (−1)⁷ = −1; 1 + (−1) = 0."
+   },
+   {
+    "question": "2ˣ = 64 ise x kaçtır?",
+    "options": [
+     "5",
+     "8",
+     "6",
+     "32"
+    ],
+    "correct_index": 2,
+    "explanation": "64 = 2⁶ olduğundan x = 6'dır."
+   },
+   {
+    "question": "8² ifadesi 2'nin kaçıncı kuvvetine eşittir?",
+    "options": [
+     "2⁶",
+     "2⁵",
+     "2⁴",
+     "2⁸"
+    ],
+    "correct_index": 0,
+    "explanation": "8 = 2³ olduğundan 8² = (2³)² = 2⁶ = 64."
+   },
+   {
+    "question": "0,00052 sayısının bilimsel gösterimi hangisidir?",
+    "options": [
+     "5,2 · 10⁻³",
+     "5,2 · 10⁻⁴",
+     "5,2 · 10⁻⁵",
+     "5,2 · 10⁴"
+    ],
+    "correct_index": 1,
+    "explanation": "Virgül 4 basamak sağa kaydırılınca 5,2 elde edilir: 0,00052 = 5,2 · 10⁻⁴."
+   },
+   {
+    "question": "3,7 · 10⁵ sayısı hangisine eşittir?",
+    "options": [
+     "37 000",
+     "3 700 000",
+     "3 700",
+     "370 000"
+    ],
+    "correct_index": 3,
+    "explanation": "10⁵ ile çarpmak virgülü 5 basamak sağa kaydırır: 3,7 · 100 000 = 370 000."
+   },
+   {
+    "question": "2¹⁰ + 2¹⁰ toplamı hangisine eşittir?",
+    "options": [
+     "2¹¹",
+     "2²⁰",
+     "4²⁰",
+     "4¹¹"
+    ],
+    "correct_index": 0,
+    "explanation": "2¹⁰ + 2¹⁰ = 2 · 2¹⁰ = 2¹¹."
+   },
+   {
+    "question": "(1/2)⁻³ ifadesinin değeri kaçtır?",
+    "options": [
+     "8",
+     "−8",
+     "1/8",
+     "−1/8"
+    ],
+    "correct_index": 0,
+    "explanation": "Negatif üs kesri ters çevirir: (1/2)⁻³ = 2³ = 8."
+   }
+  ]
+ },
+ {
+  "title": "Millî Mücadele",
+  "language": "tr",
+  "subject": "T.C. İnkılap Tarihi",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 225,
+  "questions": [
+   {
+    "question": "Mustafa Kemal hangi tarihte Samsun'a çıkarak Millî Mücadele'yi başlatmıştır?",
+    "options": [
+     "23 Nisan 1920",
+     "22 Haziran 1919",
+     "4 Eylül 1919",
+     "19 Mayıs 1919"
+    ],
+    "correct_index": 3,
+    "explanation": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkmış ve Millî Mücadele fiilen başlamıştır."
+   },
+   {
+    "question": "“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ifadesi ilk kez hangi belgede yer almıştır?",
+    "options": [
+     "Amasya Genelgesi",
+     "Havza Genelgesi",
+     "Misak-ı Millî",
+     "Sivas Kongresi kararları"
+    ],
+    "correct_index": 0,
+    "explanation": "Bu ifade 22 Haziran 1919'da yayımlanan Amasya Genelgesi'nde yer alır; Millî Mücadele'nin amacı, gerekçesi ve yöntemi burada belirtilmiştir."
+   },
+   {
+    "question": "Bütün ulusal cemiyetlerin “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” adı altında birleştirildiği kongre hangisidir?",
+    "options": [
+     "Sivas Kongresi",
+     "Erzurum Kongresi",
+     "Balıkesir Kongresi",
+     "Alaşehir Kongresi"
+    ],
+    "correct_index": 0,
+    "explanation": "Sivas Kongresi'nde (1919) tüm yararlı cemiyetler tek çatı altında birleştirilmiştir."
+   },
+   {
+    "question": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+    "options": [
+     "29 Ekim 1923",
+     "30 Ağustos 1922",
+     "23 Nisan 1920",
+     "1 Kasım 1922"
+    ],
+    "correct_index": 2,
+    "explanation": "TBMM 23 Nisan 1920'de Ankara'da açılmıştır."
+   },
+   {
+    "question": "Misak-ı Millî kararları hangi meclis tarafından kabul edilmiştir?",
+    "options": [
+     "Türkiye Büyük Millet Meclisi",
+     "Son Osmanlı Mebusan Meclisi",
+     "Âyan Meclisi",
+     "Temsil Heyeti"
+    ],
+    "correct_index": 1,
+    "explanation": "Misak-ı Millî, 28 Ocak 1920'de İstanbul'daki son Osmanlı Mebusan Meclisi'nde kabul edilmiştir."
+   },
+   {
+    "question": "Doğu Cephesi'nde Ermenilerle imzalanan ve TBMM'nin ilk siyasi başarısı sayılan antlaşma hangisidir?",
+    "options": [
+     "Mudanya Ateşkes Antlaşması",
+     "Ankara Antlaşması",
+     "Moskova Antlaşması",
+     "Gümrü Antlaşması"
+    ],
+    "correct_index": 3,
+    "explanation": "3 Aralık 1920'de imzalanan Gümrü Antlaşması, TBMM'nin uluslararası alandaki ilk siyasi başarısıdır."
+   },
+   {
+    "question": "Sakarya Meydan Muharebesi'nden sonra TBMM, Mustafa Kemal'e ne vermiştir?",
+    "options": [
+     "Başkomutanlık yetkisi",
+     "Gazi unvanı ve mareşal rütbesi",
+     "Atatürk soyadı",
+     "Cumhurbaşkanlığı görevi"
+    ],
+    "correct_index": 1,
+    "explanation": "Sakarya zaferinin ardından TBMM, Mustafa Kemal'e Gazi unvanı ve mareşal rütbesi vermiştir; Başkomutanlık ise savaştan önce verilmişti."
+   },
+   {
+    "question": "Büyük Taarruz'un son aşaması olan ve 30 Ağustos 1922'de kazanılan savaş hangisidir?",
+    "options": [
+     "Sakarya Meydan Muharebesi",
+     "II. İnönü Muharebesi",
+     "Başkomutanlık Meydan Muharebesi",
+     "Kütahya-Eskişehir Muharebeleri"
+    ],
+    "correct_index": 2,
+    "explanation": "26 Ağustos 1922'de başlayan Büyük Taarruz, 30 Ağustos'ta Başkomutanlık Meydan Muharebesi ile sonuçlanmıştır."
+   },
+   {
+    "question": "Güney Cephesi'nde gösterdiği direniş nedeniyle “Gazi” unvanı verilen şehir hangisidir?",
+    "options": [
+     "Antep",
+     "Edirne",
+     "Trabzon",
+     "Bursa"
+    ],
+    "correct_index": 0,
+    "explanation": "Antep, Fransız işgaline karşı gösterdiği kahramanca direniş nedeniyle Gaziantep adını almıştır."
+   }
+  ]
+ }
+]

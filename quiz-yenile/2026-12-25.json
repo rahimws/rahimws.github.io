@@ -1,0 +1,2547 @@
+[
+ {
+  "title": "Hüceyrə: quruluş və orqanoidlər",
+  "language": "az",
+  "subject": "Biologiya",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 400,
+  "questions": [
+   {
+    "question": "Hüceyrənin \"enerji stansiyası\" adlanan orqanoid hansıdır?",
+    "options": [
+     "Ribosom",
+     "Mitoxondri",
+     "Lizosom",
+     "Nüvə"
+    ],
+    "correct_index": 1,
+    "explanation": "Mitoxondrilərdə üzvi maddələr parçalanır və hüceyrə üçün enerji (ATF) yaranır."
+   },
+   {
+    "question": "Fotosintez hansı orqanoiddə baş verir?",
+    "options": [
+     "Xloroplast",
+     "Mitoxondri",
+     "Vakuol",
+     "Holci kompleksi"
+    ],
+    "correct_index": 0,
+    "explanation": "Xloroplastlarda xlorofil işığı udur və üzvi maddə əmələ gəlir."
+   },
+   {
+    "question": "İrsi məlumat hüceyrənin hansı hissəsində saxlanılır?",
+    "options": [
+     "Sitoplazmada",
+     "Ribosomda",
+     "Nüvədə",
+     "Hüceyrə membranında"
+    ],
+    "correct_index": 2,
+    "explanation": "Nüvədəki xromosomlarda olan DNT irsi məlumatı daşıyır."
+   },
+   {
+    "question": "Zülal sintezi hansı orqanoiddə gedir?",
+    "options": [
+     "Lizosom",
+     "Vakuol",
+     "Mitoxondri",
+     "Ribosom"
+    ],
+    "correct_index": 3,
+    "explanation": "Ribosomlar amin turşularından zülal zəncirini yığır."
+   },
+   {
+    "question": "Hansı quruluş bitki hüceyrəsində var, heyvan hüceyrəsində yoxdur?",
+    "options": [
+     "Sitoplazma",
+     "Hüceyrə divarı",
+     "Nüvə",
+     "Ribosom"
+    ],
+    "correct_index": 1,
+    "explanation": "Bitki hüceyrəsini sərt sellüloza divarı əhatə edir, heyvan hüceyrəsində isə bu divar olmur."
+   },
+   {
+    "question": "Bitki hüceyrəsinin divarı əsasən hansı maddədən ibarətdir?",
+    "options": [
+     "Sellüloza",
+     "Xitin",
+     "Nişasta",
+     "Kollagen"
+    ],
+    "correct_index": 0,
+    "explanation": "Bitki hüceyrə divarının əsasını sellüloza təşkil edir."
+   },
+   {
+    "question": "Hüceyrəni ilk dəfə mikroskopla müşahidə edib bu adı verən alim kimdir?",
+    "options": [
+     "Çarlz Darvin",
+     "Robert Huk",
+     "Qreqor Mendel",
+     "Lui Paster"
+    ],
+    "correct_index": 1,
+    "explanation": "Robert Huk 1665-ci ildə mantar kəsiyində kiçik özəkləri görüb onları \"hüceyrə\" adlandırmışdır."
+   },
+   {
+    "question": "Hüceyrə nəzəriyyəsini hansı alimlər yaratmışdır?",
+    "options": [
+     "Mendel və Morqan",
+     "Darvin və Uolles",
+     "Şleyden və Şvann",
+     "Paster və Kox"
+    ],
+    "correct_index": 2,
+    "explanation": "M. Şleyden və T. Şvann bütün canlıların hüceyrələrdən ibarət olduğunu əsaslandırmışlar."
+   },
+   {
+    "question": "Hüceyrəni xarici mühitdən ayıran və maddələrin keçidini tənzimləyən hansıdır?",
+    "options": [
+     "Nüvəcik",
+     "Sentriol",
+     "Vakuol",
+     "Plazmatik membran"
+    ],
+    "correct_index": 3,
+    "explanation": "Plazmatik membran seçici keçiricidir: lazım olan maddələri buraxır."
+   },
+   {
+    "question": "Bitki hüceyrəsində hüceyrə şirəsi ilə dolu böyük boşluq necə adlanır?",
+    "options": [
+     "Vakuol",
+     "Lizosom",
+     "Ribosom",
+     "Nüvə"
+    ],
+    "correct_index": 0,
+    "explanation": "Vakuolda su, duzlar və digər maddələr toplanır."
+   },
+   {
+    "question": "Hüceyrəyə daxil olan qida hissəciklərini həzm edən orqanoid hansıdır?",
+    "options": [
+     "Ribosom",
+     "Lizosom",
+     "Xloroplast",
+     "Sentriol"
+    ],
+    "correct_index": 1,
+    "explanation": "Lizosomlarda həzm fermentləri var və onlar maddələri parçalayır."
+   },
+   {
+    "question": "Bakteriya hüceyrəsinin əsas xüsusiyyəti hansıdır?",
+    "options": [
+     "Çoxlu nüvəsi var",
+     "Xloroplastı çoxdur",
+     "Formalaşmış nüvəsi yoxdur",
+     "Hüceyrə divarı olmur"
+    ],
+    "correct_index": 2,
+    "explanation": "Bakteriyalar prokariotdur: onların DNT-si nüvə qişası ilə əhatə olunmur."
+   },
+   {
+    "question": "Xloroplastlara yaşıl rəng verən maddə hansıdır?",
+    "options": [
+     "Karotin",
+     "Hemoqlobin",
+     "Melanin",
+     "Xlorofil"
+    ],
+    "correct_index": 3,
+    "explanation": "Xlorofil yaşıl piqmentdir və fotosintezdə işığı udur."
+   },
+   {
+    "question": "Hüceyrəni öyrənmək üçün istifadə olunan əsas cihaz hansıdır?",
+    "options": [
+     "Teleskop",
+     "Barometr",
+     "Mikroskop",
+     "Termometr"
+    ],
+    "correct_index": 2,
+    "explanation": "Hüceyrələr çox kiçikdir, onları ancaq mikroskopla görmək olar."
+   },
+   {
+    "question": "Nüvənin daxilində ribosomların hissələrinin yarandığı quruluş hansıdır?",
+    "options": [
+     "Nüvəcik",
+     "Xromosom",
+     "Sentriol",
+     "Vakuol"
+    ],
+    "correct_index": 0,
+    "explanation": "Nüvəcikdə ribosom hissəcikləri formalaşır."
+   },
+   {
+    "question": "Heyvan hüceyrəsində bölünmədə iştirak edən, ali bitkilərdə olmayan quruluş hansıdır?",
+    "options": [
+     "Xloroplast",
+     "Hüceyrə divarı",
+     "Böyük vakuol",
+     "Hüceyrə mərkəzi"
+    ],
+    "correct_index": 3,
+    "explanation": "Hüceyrə mərkəzi (sentriollar) bölünmə zamanı iy əmələ gətirir."
+   },
+   {
+    "question": "Hüceyrədə maddələri daşıyan membran kanallar sistemi necə adlanır?",
+    "options": [
+     "Endoplazmatik şəbəkə",
+     "Lizosom",
+     "Nüvəcik",
+     "Hüceyrə divarı"
+    ],
+    "correct_index": 0,
+    "explanation": "Endoplazmatik şəbəkə hüceyrə daxilində maddələrin daşınmasını təmin edir."
+   },
+   {
+    "question": "Holci kompleksinin əsas funksiyası nədir?",
+    "options": [
+     "Fotosintez",
+     "Maddələrin toplanıb qablaşdırılması",
+     "İrsi məlumatın saxlanması",
+     "Hüceyrənin hərəkəti"
+    ],
+    "correct_index": 1,
+    "explanation": "Holci kompleksi maddələri toplayır, qablaşdırır və hüceyrədən xaric edir."
+   },
+   {
+    "question": "Orqanoidlərin yerləşdiyi yarımmaye daxili mühit necə adlanır?",
+    "options": [
+     "Nüvə şirəsi",
+     "Hüceyrə şirəsi",
+     "Sitoplazma",
+     "Membran"
+    ],
+    "correct_index": 2,
+    "explanation": "Sitoplazma orqanoidləri birləşdirir və onların işləməsi üçün mühit yaradır."
+   },
+   {
+    "question": "Hansı orqanizm yalnız bir hüceyrədən ibarətdir?",
+    "options": [
+     "Hidra",
+     "Papaqlı göbələk",
+     "Mamır",
+     "Amöb"
+    ],
+    "correct_index": 3,
+    "explanation": "Amöb birhüceyrəli orqanizmdir, bütün həyat fəaliyyətini bir hüceyrə yerinə yetirir."
+   }
+  ]
+ },
+ {
+  "title": "Azərbaycan Xalq Cümhuriyyəti (1918–1920)",
+  "language": "az",
+  "subject": "Tarix",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 225,
+  "questions": [
+   {
+    "question": "Azərbaycan Xalq Cümhuriyyəti nə vaxt elan edildi?",
+    "options": [
+     "28 may 1918",
+     "18 oktyabr 1991",
+     "15 iyun 1918",
+     "20 yanvar 1990"
+    ],
+    "correct_index": 0,
+    "explanation": "Milli Şura 28 may 1918-ci ildə İstiqlal Bəyannaməsini qəbul etdi."
+   },
+   {
+    "question": "İstiqlal Bəyannaməsi hansı şəhərdə qəbul edildi?",
+    "options": [
+     "Bakıda",
+     "Gəncədə",
+     "Tiflisdə",
+     "Şuşada"
+    ],
+    "correct_index": 2,
+    "explanation": "Milli Şuranın iclası Tiflisdə keçirilmiş və bəyannamə orada qəbul edilmişdir."
+   },
+   {
+    "question": "Azərbaycan Milli Şurasının sədri kim idi?",
+    "options": [
+     "Fətəli xan Xoyski",
+     "Məhəmməd Əmin Rəsulzadə",
+     "Nəsib bəy Yusifbəyli",
+     "Əlimərdan bəy Topçubaşov"
+    ],
+    "correct_index": 1,
+    "explanation": "Milli Şuraya M.Ə. Rəsulzadə sədrlik edirdi."
+   },
+   {
+    "question": "AXC-nin ilk hökumətinə kim başçılıq etmişdir?",
+    "options": [
+     "Nəsib bəy Yusifbəyli",
+     "Həsən bəy Ağayev",
+     "Məmməd Yusif Cəfərov",
+     "Fətəli xan Xoyski"
+    ],
+    "correct_index": 3,
+    "explanation": "İlk Nazirlər Şurasının sədri Fətəli xan Xoyski olmuşdur."
+   },
+   {
+    "question": "Bakı Qafqaz İslam Ordusu tərəfindən nə vaxt azad edildi?",
+    "options": [
+     "15 sentyabr 1918",
+     "28 may 1918",
+     "27 aprel 1920",
+     "9 noyabr 1918"
+    ],
+    "correct_index": 0,
+    "explanation": "Qafqaz İslam Ordusu və Azərbaycan hissələri 15 sentyabr 1918-də Bakını azad etdi."
+   },
+   {
+    "question": "AXC bayrağında rənglər yuxarıdan aşağı hansı ardıcıllıqla düzülüb?",
+    "options": [
+     "Yaşıl, qırmızı, mavi",
+     "Mavi, qırmızı, yaşıl",
+     "Qırmızı, mavi, yaşıl",
+     "Mavi, yaşıl, qırmızı"
+    ],
+    "correct_index": 1,
+    "explanation": "Mavi türkçülüyü, qırmızı müasirliyi, yaşıl isə islamı bildirir."
+   },
+   {
+    "question": "AXC parlamenti nə vaxt fəaliyyətə başladı?",
+    "options": [
+     "28 may 1919",
+     "1 sentyabr 1919",
+     "7 dekabr 1918",
+     "15 sentyabr 1918"
+    ],
+    "correct_index": 2,
+    "explanation": "Parlamentin ilk iclası 7 dekabr 1918-ci ildə Bakıda keçirildi."
+   },
+   {
+    "question": "1919-cu ildə AXC parlamentinin qərarı ilə hansı ali məktəb təsis edildi?",
+    "options": [
+     "Azərbaycan Texniki Universiteti",
+     "Neft Akademiyası",
+     "Tibb Universiteti",
+     "Bakı Dövlət Universiteti"
+    ],
+    "correct_index": 3,
+    "explanation": "1 sentyabr 1919-cu ildə parlament Bakı Dövlət Universitetinin təsisi haqqında qanun qəbul etdi."
+   },
+   {
+    "question": "AXC hansı ordunun işğalı nəticəsində süqut etdi?",
+    "options": [
+     "XI Qırmızı Ordu",
+     "Qafqaz İslam Ordusu",
+     "Britaniya qoşunları",
+     "Daşnak qoşunları"
+    ],
+    "correct_index": 0,
+    "explanation": "1920-ci il aprelin 27-28-də Sovet Rusiyasının XI Qırmızı Ordusu Bakını işğal etdi."
+   }
+  ]
+ },
+ {
+  "title": "Om qanunu və elektrik dövrəsi",
+  "language": "az",
+  "subject": "Fizika",
+  "grade": 8,
+  "difficulty": "Çətin",
+  "time_seconds": 640,
+  "questions": [
+   {
+    "question": "Rezistora 12 V gərginlik verildikdə ondan 0,4 A cərəyan axır. Müqaviməti nədir?",
+    "options": [
+     "4,8 Ω",
+     "30 Ω",
+     "12,4 Ω",
+     "3 Ω"
+    ],
+    "correct_index": 1,
+    "explanation": "R = U/I = 12 / 0,4 = 30 Ω."
+   },
+   {
+    "question": "6 Ω və 3 Ω rezistorlar paralel qoşulub. Ümumi müqavimət nədir?",
+    "options": [
+     "9 Ω",
+     "4,5 Ω",
+     "2 Ω",
+     "0,5 Ω"
+    ],
+    "correct_index": 2,
+    "explanation": "R = 6·3/(6+3) = 18/9 = 2 Ω."
+   },
+   {
+    "question": "Hər biri 12 Ω olan üç rezistor paralel qoşulub. Ümumi müqavimət nədir?",
+    "options": [
+     "36 Ω",
+     "12 Ω",
+     "6 Ω",
+     "4 Ω"
+    ],
+    "correct_index": 3,
+    "explanation": "Eyni rezistorlar paralel olduqda R = 12/3 = 4 Ω."
+   },
+   {
+    "question": "Naqilin uzunluğunu 2 dəfə artırıb en kəsiyini 2 dəfə azaltsaq, müqaviməti necə dəyişər?",
+    "options": [
+     "Dəyişməz",
+     "2 dəfə artar",
+     "4 dəfə artar",
+     "4 dəfə azalar"
+    ],
+    "correct_index": 2,
+    "explanation": "R = ρl/S: l 2 dəfə artır, S 2 dəfə azalır, R = 2·2 = 4 dəfə artır."
+   },
+   {
+    "question": "Uzunluğu 100 m, en kəsiyi 0,5 mm² olan mis naqilin müqaviməti? (ρ = 0,017 Ω·mm²/m)",
+    "options": [
+     "3,4 Ω",
+     "0,85 Ω",
+     "34 Ω",
+     "1,7 Ω"
+    ],
+    "correct_index": 0,
+    "explanation": "R = ρl/S = 0,017·100/0,5 = 3,4 Ω."
+   },
+   {
+    "question": "4 Ω və 8 Ω rezistorlar ardıcıl qoşulub 24 V mənbəyə birləşdirilib. 4 Ω-dakı gərginlik nədir?",
+    "options": [
+     "8 V",
+     "16 V",
+     "12 V",
+     "6 V"
+    ],
+    "correct_index": 0,
+    "explanation": "I = 24/(4+8) = 2 A; U = 2·4 = 8 V."
+   },
+   {
+    "question": "10 Ω və 15 Ω rezistorlar paralel qoşulub 30 V mənbəyə birləşdirilib. Ümumi cərəyan nədir?",
+    "options": [
+     "5 A",
+     "1,2 A",
+     "2 A",
+     "3 A"
+    ],
+    "correct_index": 0,
+    "explanation": "I₁ = 30/10 = 3 A, I₂ = 30/15 = 2 A; I = 3 + 2 = 5 A."
+   },
+   {
+    "question": "Ampermetr dövrəyə necə qoşulur?",
+    "options": [
+     "İstehlakçıya paralel",
+     "İstehlakçıya ardıcıl",
+     "Mənbəyə paralel",
+     "İstənilən qaydada"
+    ],
+    "correct_index": 1,
+    "explanation": "Ampermetrdən istehlakçıdakı cərəyanın özü keçməlidir, ona görə ardıcıl qoşulur."
+   },
+   {
+    "question": "İdeal voltmetrin daxili müqaviməti necə olmalıdır?",
+    "options": [
+     "Sıfıra bərabər",
+     "Çox kiçik",
+     "Çox böyük",
+     "Ampermetrinki qədər"
+    ],
+    "correct_index": 2,
+    "explanation": "Voltmetr paralel qoşulur; müqaviməti çox böyük olduqda ondan demək olar ki, cərəyan keçmir və dövrəni dəyişmir."
+   },
+   {
+    "question": "Naqilin en kəsiyindən 4 s-də 2 Kl yük keçir. Cərəyan şiddəti nədir?",
+    "options": [
+     "8 A",
+     "0,5 A",
+     "2 A",
+     "6 A"
+    ],
+    "correct_index": 1,
+    "explanation": "I = q/t = 2/4 = 0,5 A."
+   },
+   {
+    "question": "220 V gərginlikdə lampadan 0,5 A cərəyan keçir. Lampanın gücü nədir?",
+    "options": [
+     "440 Vt",
+     "220,5 Vt",
+     "55 Vt",
+     "110 Vt"
+    ],
+    "correct_index": 3,
+    "explanation": "P = U·I = 220·0,5 = 110 Vt."
+   },
+   {
+    "question": "100 Vt gücündə lampa 5 saat yanır. Sərf olunan enerji nə qədərdir?",
+    "options": [
+     "500 kVt·saat",
+     "20 kVt·saat",
+     "5 kVt·saat",
+     "0,5 kVt·saat"
+    ],
+    "correct_index": 3,
+    "explanation": "W = P·t = 0,1 kVt · 5 saat = 0,5 kVt·saat."
+   },
+   {
+    "question": "5 Ω müqavimətli naqildən 2 A cərəyan 10 s keçir. Ayrılan istilik miqdarı nədir?",
+    "options": [
+     "200 C",
+     "100 C",
+     "400 C",
+     "50 C"
+    ],
+    "correct_index": 0,
+    "explanation": "Coul-Lens qanunu: Q = I²Rt = 4·5·10 = 200 C."
+   },
+   {
+    "question": "12 V mənbəyə 2 Ω rezistor və ona ardıcıl paralel qoşulmuş 6 Ω ilə 3 Ω qoşulub. 3 Ω-dan keçən cərəyan?",
+    "options": [
+     "3 A",
+     "1 A",
+     "2 A",
+     "4 A"
+    ],
+    "correct_index": 2,
+    "explanation": "6∥3 = 2 Ω, R = 4 Ω, I = 3 A; paralel hissədə U = 3·2 = 6 V, I₃ = 6/3 = 2 A."
+   },
+   {
+    "question": "Metal naqil qızdırıldıqda onun müqaviməti necə dəyişir?",
+    "options": [
+     "Azalır",
+     "Artır",
+     "Dəyişmir",
+     "Sıfır olur"
+    ],
+    "correct_index": 1,
+    "explanation": "Temperatur artdıqca ionların rəqsi güclənir, elektronların hərəkətinə maneə artır."
+   },
+   {
+    "question": "220 V üçün 60 Vt və 100 Vt-lıq iki lampadan hansının müqaviməti böyükdür?",
+    "options": [
+     "100 Vt-lıq lampanın",
+     "Hər ikisinin eynidir",
+     "Müqayisə etmək olmaz",
+     "60 Vt-lıq lampanın"
+    ],
+    "correct_index": 3,
+    "explanation": "R = U²/P: güc kiçik olduqda müqavimət böyükdür (≈807 Ω və 484 Ω)."
+   }
+  ]
+ },
+ {
+  "title": "Acids, Bases and the pH Scale",
+  "language": "en",
+  "subject": "Chemistry",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 375,
+  "questions": [
+   {
+    "question": "A solution has a pH of exactly 7 at 25 °C. It is:",
+    "options": [
+     "Neutral",
+     "Strongly acidic",
+     "Weakly acidic",
+     "Alkaline"
+    ],
+    "correct_index": 0,
+    "explanation": "pH 7 is neutral; below 7 is acidic and above 7 is alkaline."
+   },
+   {
+    "question": "A solution has a pH of 3. What does this tell you?",
+    "options": [
+     "It is neutral",
+     "It is alkaline",
+     "It is acidic",
+     "It is a salt"
+    ],
+    "correct_index": 2,
+    "explanation": "Any pH below 7 means the solution is acidic."
+   },
+   {
+    "question": "Which ions do acids release when they dissolve in water?",
+    "options": [
+     "OH⁻ ions",
+     "H⁺ ions",
+     "Na⁺ ions",
+     "Cl⁻ ions"
+    ],
+    "correct_index": 1,
+    "explanation": "Acids produce hydrogen ions, H⁺, in aqueous solution."
+   },
+   {
+    "question": "Which ions do alkalis release in water?",
+    "options": [
+     "H⁺ ions",
+     "O²⁻ ions",
+     "CO₃²⁻ ions",
+     "OH⁻ ions"
+    ],
+    "correct_index": 3,
+    "explanation": "Alkalis are soluble bases that produce hydroxide ions, OH⁻."
+   },
+   {
+    "question": "What are the products when an acid neutralises an alkali?",
+    "options": [
+     "A salt and water",
+     "A salt and hydrogen",
+     "Water and carbon dioxide",
+     "A base and oxygen"
+    ],
+    "correct_index": 0,
+    "explanation": "Acid + alkali → salt + water is the general neutralisation reaction."
+   },
+   {
+    "question": "Which salt forms when hydrochloric acid reacts with sodium hydroxide?",
+    "options": [
+     "Sodium sulfate",
+     "Sodium nitrate",
+     "Sodium chloride",
+     "Sodium carbonate"
+    ],
+    "correct_index": 2,
+    "explanation": "HCl + NaOH → NaCl + H₂O, so the salt is sodium chloride."
+   },
+   {
+    "question": "What colour does universal indicator turn in a strong acid?",
+    "options": [
+     "Red",
+     "Green",
+     "Purple",
+     "Blue"
+    ],
+    "correct_index": 0,
+    "explanation": "Universal indicator is red at very low pH, green at 7 and purple at very high pH."
+   },
+   {
+    "question": "What colour does red litmus paper turn in an alkali?",
+    "options": [
+     "Red",
+     "Yellow",
+     "Colourless",
+     "Blue"
+    ],
+    "correct_index": 3,
+    "explanation": "Alkalis turn red litmus blue; acids turn blue litmus red."
+   },
+   {
+    "question": "Which gas is produced when zinc reacts with hydrochloric acid?",
+    "options": [
+     "Oxygen",
+     "Hydrogen",
+     "Chlorine",
+     "Carbon dioxide"
+    ],
+    "correct_index": 1,
+    "explanation": "Metal + acid → salt + hydrogen: Zn + 2HCl → ZnCl₂ + H₂."
+   },
+   {
+    "question": "Which gas is produced when an acid reacts with calcium carbonate?",
+    "options": [
+     "Hydrogen",
+     "Oxygen",
+     "Carbon dioxide",
+     "Nitrogen"
+    ],
+    "correct_index": 2,
+    "explanation": "Acid + carbonate → salt + water + carbon dioxide."
+   },
+   {
+    "question": "Which of these is a strong acid?",
+    "options": [
+     "Ethanoic acid",
+     "Citric acid",
+     "Carbonic acid",
+     "Sulfuric acid"
+    ],
+    "correct_index": 3,
+    "explanation": "Sulfuric acid ionises almost completely in water; the others are weak acids."
+   },
+   {
+    "question": "How many times more H⁺ ions does a pH 3 solution have than a pH 5 solution?",
+    "options": [
+     "2 times",
+     "100 times",
+     "10 times",
+     "1000 times"
+    ],
+    "correct_index": 1,
+    "explanation": "Each pH unit is a factor of 10, so 2 units means 10 × 10 = 100 times."
+   },
+   {
+    "question": "Salts made from sulfuric acid are called:",
+    "options": [
+     "Sulfates",
+     "Chlorides",
+     "Nitrates",
+     "Carbonates"
+    ],
+    "correct_index": 0,
+    "explanation": "Sulfuric acid (H₂SO₄) forms sulfate salts, e.g. copper sulfate."
+   },
+   {
+    "question": "Which household substance is strongly alkaline?",
+    "options": [
+     "Lemon juice",
+     "Vinegar",
+     "Oven cleaner",
+     "Cola"
+    ],
+    "correct_index": 2,
+    "explanation": "Oven cleaner contains sodium hydroxide and has a pH of about 13; the others are acidic."
+   },
+   {
+    "question": "Which ionic equation shows neutralisation?",
+    "options": [
+     "Na⁺ + Cl⁻ → NaCl",
+     "H⁺ + OH⁻ → H₂O",
+     "2H⁺ → H₂",
+     "H₂O → H⁺ + OH⁻"
+    ],
+    "correct_index": 1,
+    "explanation": "In every acid–alkali neutralisation, hydrogen ions and hydroxide ions join to form water."
+   }
+  ]
+ },
+ {
+  "title": "Plate Tectonics and Earth's Layers",
+  "language": "en",
+  "subject": "Geography",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 120,
+  "questions": [
+   {
+    "question": "What is the thin, rocky outer layer of the Earth called?",
+    "options": [
+     "Crust",
+     "Mantle",
+     "Outer core",
+     "Inner core"
+    ],
+    "correct_index": 0,
+    "explanation": "The crust is the outermost and thinnest layer of the Earth."
+   },
+   {
+    "question": "Which layer of the Earth lies between the crust and the core?",
+    "options": [
+     "Lithosphere",
+     "Inner core",
+     "Mantle",
+     "Atmosphere"
+    ],
+    "correct_index": 2,
+    "explanation": "The mantle is the thick layer beneath the crust and above the core."
+   },
+   {
+    "question": "Which layer of the Earth is made of liquid metal?",
+    "options": [
+     "Inner core",
+     "Outer core",
+     "Crust",
+     "Mantle"
+    ],
+    "correct_index": 1,
+    "explanation": "The outer core is liquid iron and nickel; the inner core is solid because of the huge pressure."
+   },
+   {
+    "question": "What do we call a boundary where two plates move apart?",
+    "options": [
+     "Convergent boundary",
+     "Transform boundary",
+     "Collision zone",
+     "Divergent boundary"
+    ],
+    "correct_index": 3,
+    "explanation": "At divergent boundaries plates separate and magma rises to form new crust."
+   },
+   {
+    "question": "What was the name of the supercontinent that existed about 300 million years ago?",
+    "options": [
+     "Atlantis",
+     "Rodinia",
+     "Eurasia",
+     "Pangaea"
+    ],
+    "correct_index": 3,
+    "explanation": "Pangaea joined almost all land together before it slowly broke apart."
+   },
+   {
+    "question": "How were the Himalaya mountains formed?",
+    "options": [
+     "A volcano erupted",
+     "Two plates collided",
+     "Plates moved apart",
+     "Rivers deposited rock"
+    ],
+    "correct_index": 1,
+    "explanation": "The Indian plate collided with the Eurasian plate and pushed the land upwards."
+   }
+  ]
+ },
+ {
+  "title": "Solving Quadratic Equations",
+  "language": "en",
+  "subject": "Mathematics",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 200,
+  "questions": [
+   {
+    "question": "Solve 2x² − 7x + 3 = 0.",
+    "options": [
+     "x = 3 or x = 1/2",
+     "x = −3 or x = −1/2",
+     "x = 3 or x = −1/2",
+     "x = 1 or x = 3/2"
+    ],
+    "correct_index": 0,
+    "explanation": "(2x − 1)(x − 3) = 0, so x = 1/2 or x = 3."
+   },
+   {
+    "question": "For which values of k does x² + kx + 9 = 0 have exactly one (repeated) root?",
+    "options": [
+     "k = ±3",
+     "k = 9",
+     "k = ±6",
+     "k = ±18"
+    ],
+    "correct_index": 2,
+    "explanation": "A repeated root needs b² − 4ac = 0: k² − 36 = 0, so k = ±6."
+   },
+   {
+    "question": "Solve x² − 4x − 1 = 0.",
+    "options": [
+     "x = 2 ± √3",
+     "x = 2 ± √5",
+     "x = −2 ± √5",
+     "x = 4 ± √5"
+    ],
+    "correct_index": 1,
+    "explanation": "x = (4 ± √(16 + 4)) / 2 = (4 ± 2√5) / 2 = 2 ± √5."
+   },
+   {
+    "question": "α and β are the roots of x² − 6x + 4 = 0. What is α² + β²?",
+    "options": [
+     "36",
+     "44",
+     "32",
+     "28"
+    ],
+    "correct_index": 3,
+    "explanation": "α + β = 6 and αβ = 4, so α² + β² = (α + β)² − 2αβ = 36 − 8 = 28."
+   },
+   {
+    "question": "Find all real solutions of x⁴ − 13x² + 36 = 0.",
+    "options": [
+     "x = 4 and x = 9 only",
+     "x = ±2 and x = ±3",
+     "x = ±4 and x = ±9",
+     "x = 2 and x = 3 only"
+    ],
+    "correct_index": 1,
+    "explanation": "Let y = x²: y² − 13y + 36 = (y − 4)(y − 9) = 0, so x² = 4 or 9, giving x = ±2, ±3."
+   }
+  ]
+ },
+ {
+  "title": "Périmètres et aires",
+  "language": "fr",
+  "subject": "Mathématiques",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 300,
+  "questions": [
+   {
+    "question": "Quel est le périmètre d'un carré de 7 cm de côté ?",
+    "options": [
+     "49 cm",
+     "14 cm",
+     "28 cm",
+     "21 cm"
+    ],
+    "correct_index": 2,
+    "explanation": "P = 4 × 7 = 28 cm."
+   },
+   {
+    "question": "Quelle est l'aire d'un rectangle de 8 cm sur 5 cm ?",
+    "options": [
+     "40 cm²",
+     "26 cm²",
+     "13 cm²",
+     "45 cm²"
+    ],
+    "correct_index": 0,
+    "explanation": "A = longueur × largeur = 8 × 5 = 40 cm²."
+   },
+   {
+    "question": "Quel est le périmètre d'un rectangle de 9 m sur 4 m ?",
+    "options": [
+     "36 m",
+     "13 m",
+     "22 m",
+     "26 m"
+    ],
+    "correct_index": 3,
+    "explanation": "P = 2 × (9 + 4) = 2 × 13 = 26 m."
+   },
+   {
+    "question": "Quelle est l'aire d'un carré de 6 cm de côté ?",
+    "options": [
+     "24 cm²",
+     "36 cm²",
+     "12 cm²",
+     "30 cm²"
+    ],
+    "correct_index": 1,
+    "explanation": "A = 6 × 6 = 36 cm²."
+   },
+   {
+    "question": "Les côtés de l'angle droit d'un triangle rectangle mesurent 6 cm et 4 cm. Quelle est son aire ?",
+    "options": [
+     "24 cm²",
+     "12 cm²",
+     "10 cm²",
+     "20 cm²"
+    ],
+    "correct_index": 1,
+    "explanation": "A = (6 × 4) ÷ 2 = 24 ÷ 2 = 12 cm²."
+   },
+   {
+    "question": "Quelle formule donne le périmètre d'un cercle de rayon r ?",
+    "options": [
+     "π × r × r",
+     "2 × r",
+     "π + 2 × r",
+     "2 × π × r"
+    ],
+    "correct_index": 3,
+    "explanation": "Le périmètre d'un cercle vaut 2 × π × r, soit π × diamètre."
+   },
+   {
+    "question": "Quel est le périmètre d'un cercle de 10 cm de diamètre ? (π ≈ 3,14)",
+    "options": [
+     "31,4 cm",
+     "78,5 cm",
+     "62,8 cm",
+     "15,7 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "P = π × d ≈ 3,14 × 10 = 31,4 cm."
+   },
+   {
+    "question": "Quelle est l'aire d'un disque de 10 cm de rayon ? (π ≈ 3,14)",
+    "options": [
+     "62,8 cm²",
+     "31,4 cm²",
+     "314 cm²",
+     "628 cm²"
+    ],
+    "correct_index": 2,
+    "explanation": "A = π × r × r ≈ 3,14 × 10 × 10 = 314 cm²."
+   },
+   {
+    "question": "Combien y a-t-il de cm² dans 1 m² ?",
+    "options": [
+     "100",
+     "1 000",
+     "100 000",
+     "10 000"
+    ],
+    "correct_index": 3,
+    "explanation": "1 m² = 100 cm × 100 cm = 10 000 cm²."
+   },
+   {
+    "question": "Combien de centimètres y a-t-il dans 3,5 m ?",
+    "options": [
+     "35 cm",
+     "350 cm",
+     "3 500 cm",
+     "0,35 cm"
+    ],
+    "correct_index": 1,
+    "explanation": "1 m = 100 cm, donc 3,5 × 100 = 350 cm."
+   },
+   {
+    "question": "Un rectangle a une aire de 24 cm² et une largeur de 3 cm. Quelle est sa longueur ?",
+    "options": [
+     "8 cm",
+     "21 cm",
+     "6 cm",
+     "12 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "Longueur = aire ÷ largeur = 24 ÷ 3 = 8 cm."
+   },
+   {
+    "question": "Un carré a un périmètre de 36 cm. Combien mesure son côté ?",
+    "options": [
+     "6 cm",
+     "12 cm",
+     "9 cm",
+     "18 cm"
+    ],
+    "correct_index": 2,
+    "explanation": "Côté = 36 ÷ 4 = 9 cm."
+   },
+   {
+    "question": "Quelle unité convient pour mesurer une aire ?",
+    "options": [
+     "Le mètre carré (m²)",
+     "Le mètre (m)",
+     "Le mètre cube (m³)",
+     "Le litre (L)"
+    ],
+    "correct_index": 0,
+    "explanation": "Une aire s'exprime en unités « carrées » comme le m² ; le m mesure une longueur, le m³ et le L un volume."
+   },
+   {
+    "question": "Un triangle a des côtés de 5 cm, 7 cm et 8 cm. Quel est son périmètre ?",
+    "options": [
+     "18 cm",
+     "22 cm",
+     "40 cm",
+     "20 cm"
+    ],
+    "correct_index": 3,
+    "explanation": "P = 5 + 7 + 8 = 20 cm."
+   },
+   {
+    "question": "Un jardin rectangulaire mesure 12 m sur 10 m. Quelle longueur de clôture faut-il pour en faire le tour ?",
+    "options": [
+     "120 m",
+     "44 m",
+     "22 m",
+     "34 m"
+    ],
+    "correct_index": 1,
+    "explanation": "On cherche le périmètre : 2 × (12 + 10) = 2 × 22 = 44 m."
+   }
+  ]
+ },
+ {
+  "title": "La Fontaine, Molière et le théâtre classique",
+  "language": "fr",
+  "subject": "Français",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 275,
+  "questions": [
+   {
+    "question": "Qui a écrit la fable « Le Corbeau et le Renard » ?",
+    "options": [
+     "Charles Perrault",
+     "Molière",
+     "Jean Racine",
+     "Jean de La Fontaine"
+    ],
+    "correct_index": 3,
+    "explanation": "Cette fable ouvre le premier recueil des Fables de La Fontaine (1668)."
+   },
+   {
+    "question": "Quel auteur de l'Antiquité grecque a inspiré de nombreuses fables de La Fontaine ?",
+    "options": [
+     "Homère",
+     "Ésope",
+     "Virgile",
+     "Sophocle"
+    ],
+    "correct_index": 1,
+    "explanation": "Ésope, fabuliste grec, est la principale source antique de La Fontaine, avec le latin Phèdre."
+   },
+   {
+    "question": "Complétez la morale : « Rien ne sert de courir ; il faut… »",
+    "options": [
+     "partir à point",
+     "savoir attendre",
+     "aller doucement",
+     "arriver premier"
+    ],
+    "correct_index": 0,
+    "explanation": "C'est la morale du « Lièvre et la Tortue » : il vaut mieux partir à temps que se presser."
+   },
+   {
+    "question": "Dans quelle fable lit-on « La raison du plus fort est toujours la meilleure » ?",
+    "options": [
+     "Le Lion et le Rat",
+     "La Cigale et la Fourmi",
+     "Le Loup et l'Agneau",
+     "Le Chêne et le Roseau"
+    ],
+    "correct_index": 2,
+    "explanation": "Ce vers ouvre « Le Loup et l'Agneau », où le loup dévore l'agneau malgré ses bons arguments."
+   },
+   {
+    "question": "Quel est le vrai nom de Molière ?",
+    "options": [
+     "Jean-Baptiste Lully",
+     "François-Marie Arouet",
+     "Jean-Baptiste Poquelin",
+     "Jean-Pierre Lemoine"
+    ],
+    "correct_index": 2,
+    "explanation": "Molière est le nom de scène de Jean-Baptiste Poquelin ; François-Marie Arouet est le vrai nom de Voltaire."
+   },
+   {
+    "question": "Dans quelle comédie de Molière Harpagon est-il le personnage principal ?",
+    "options": [
+     "L'Avare",
+     "Le Malade imaginaire",
+     "Tartuffe",
+     "Les Fourberies de Scapin"
+    ],
+    "correct_index": 0,
+    "explanation": "Harpagon, obsédé par sa cassette d'argent, est le héros de L'Avare (1668)."
+   },
+   {
+    "question": "Quelle règle du théâtre classique limite l'action à une journée (24 heures) ?",
+    "options": [
+     "L'unité de lieu",
+     "L'unité d'action",
+     "La bienséance",
+     "L'unité de temps"
+    ],
+    "correct_index": 3,
+    "explanation": "La règle des trois unités impose une seule intrigue (action), un seul lieu et une durée de 24 heures (temps)."
+   },
+   {
+    "question": "Combien d'actes compte en général une tragédie classique ?",
+    "options": [
+     "Deux",
+     "Cinq",
+     "Trois",
+     "Sept"
+    ],
+    "correct_index": 1,
+    "explanation": "Les tragédies classiques (Racine, Corneille) sont composées de cinq actes."
+   },
+   {
+    "question": "Quel vers est utilisé dans les grandes pièces classiques en vers ?",
+    "options": [
+     "L'alexandrin",
+     "L'octosyllabe",
+     "Le décasyllabe",
+     "L'hexasyllabe"
+    ],
+    "correct_index": 0,
+    "explanation": "L'alexandrin, vers de douze syllabes, est le vers de la tragédie et de la grande comédie classiques."
+   },
+   {
+    "question": "Lequel de ces auteurs est un grand tragédien du XVIIᵉ siècle ?",
+    "options": [
+     "Victor Hugo",
+     "Émile Zola",
+     "Guy de Maupassant",
+     "Jean Racine"
+    ],
+    "correct_index": 3,
+    "explanation": "Racine (Phèdre, Andromaque) est un tragédien du XVIIᵉ siècle ; les trois autres sont du XIXᵉ siècle."
+   },
+   {
+    "question": "Que demande la règle de la bienséance au théâtre classique ?",
+    "options": [
+     "Limiter le nombre de personnages",
+     "Ne pas montrer sur scène ce qui choque",
+     "Écrire uniquement en prose",
+     "Faire rire le public à chaque scène"
+    ],
+    "correct_index": 1,
+    "explanation": "La bienséance interdit de représenter sur scène la violence, la mort ou ce qui heurte la morale : on les raconte."
+   }
+  ]
+ },
+ {
+  "title": "ADN, chromosomes et hérédité",
+  "language": "fr",
+  "subject": "SVT",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 560,
+  "questions": [
+   {
+    "question": "Combien de chromosomes contient une cellule humaine non reproductrice ?",
+    "options": [
+     "23",
+     "46",
+     "44",
+     "48"
+    ],
+    "correct_index": 1,
+    "explanation": "Les cellules du corps humain contiennent 23 paires de chromosomes, soit 46."
+   },
+   {
+    "question": "Combien de chromosomes contient un gamète humain (ovule ou spermatozoïde) ?",
+    "options": [
+     "46",
+     "22",
+     "12",
+     "23"
+    ],
+    "correct_index": 3,
+    "explanation": "Les gamètes ne possèdent qu'un chromosome de chaque paire, soit 23."
+   },
+   {
+    "question": "Quels chromosomes sexuels possède habituellement un homme ?",
+    "options": [
+     "XY",
+     "XX",
+     "YY",
+     "Un seul X"
+    ],
+    "correct_index": 0,
+    "explanation": "Le caryotype masculin comporte un chromosome X et un chromosome Y ; celui d'une femme, deux X."
+   },
+   {
+    "question": "Où se trouve principalement l'ADN dans une cellule animale ?",
+    "options": [
+     "Dans la membrane plasmique",
+     "Dans la vacuole",
+     "Dans le noyau",
+     "Dans la paroi"
+    ],
+    "correct_index": 2,
+    "explanation": "L'ADN, constituant des chromosomes, est localisé dans le noyau de la cellule."
+   },
+   {
+    "question": "Qu'est-ce qu'un gène ?",
+    "options": [
+     "Une portion d'ADN qui code un caractère",
+     "Un chromosome entier",
+     "Une cellule reproductrice",
+     "Une protéine du noyau"
+    ],
+    "correct_index": 0,
+    "explanation": "Un gène est un segment d'ADN situé à un endroit précis d'un chromosome, qui gouverne un caractère héréditaire."
+   },
+   {
+    "question": "Comment appelle-t-on les différentes versions d'un même gène ?",
+    "options": [
+     "Des chromatides",
+     "Des caryotypes",
+     "Des nucléotides",
+     "Des allèles"
+    ],
+    "correct_index": 3,
+    "explanation": "Un même gène peut exister sous plusieurs formes, les allèles (par exemple pour le groupe sanguin : A, B, O)."
+   },
+   {
+    "question": "Quelles sont les quatre bases azotées de l'ADN ?",
+    "options": [
+     "A, U, C, G",
+     "A, T, C, G",
+     "A, T, G, U",
+     "A, B, C, D"
+    ],
+    "correct_index": 1,
+    "explanation": "L'ADN contient l'adénine, la thymine, la cytosine et la guanine ; l'uracile (U) remplace la thymine dans l'ARN."
+   },
+   {
+    "question": "Quelle anomalie du caryotype caractérise la trisomie 21 ?",
+    "options": [
+     "Un seul chromosome 21",
+     "21 chromosomes au total",
+     "Trois chromosomes 21 au lieu de deux",
+     "Trois chromosomes sexuels"
+    ],
+    "correct_index": 2,
+    "explanation": "Dans la trisomie 21, la paire 21 compte un chromosome supplémentaire : la cellule a 47 chromosomes."
+   },
+   {
+    "question": "Que produit la mitose d'une cellule mère ?",
+    "options": [
+     "Quatre cellules différentes",
+     "Deux cellules à 23 chromosomes",
+     "Une seule cellule plus grosse",
+     "Deux cellules filles identiques"
+    ],
+    "correct_index": 3,
+    "explanation": "La mitose donne deux cellules filles ayant les mêmes chromosomes que la cellule mère."
+   },
+   {
+    "question": "Quel type de division cellulaire produit les gamètes ?",
+    "options": [
+     "La méiose",
+     "La mitose",
+     "La fécondation",
+     "La photosynthèse"
+    ],
+    "correct_index": 0,
+    "explanation": "La méiose divise par deux le nombre de chromosomes (46 → 23) et forme les gamètes."
+   },
+   {
+    "question": "Avant une mitose, chaque chromosome est dupliqué. Il est alors formé de :",
+    "options": [
+     "quatre chromatides",
+     "une seule chromatide",
+     "deux chromatides",
+     "deux noyaux"
+    ],
+    "correct_index": 2,
+    "explanation": "La réplication de l'ADN donne un chromosome à deux chromatides identiques, séparées lors de la mitose."
+   },
+   {
+    "question": "Que rétablit la fécondation dans la cellule-œuf ?",
+    "options": [
+     "Le nombre de 23 chromosomes",
+     "Le nombre de 46 chromosomes",
+     "Le nombre de 92 chromosomes",
+     "Le nombre de 69 chromosomes"
+    ],
+    "correct_index": 1,
+    "explanation": "Un ovule (23) et un spermatozoïde (23) s'unissent : 23 + 23 = 46 chromosomes."
+   },
+   {
+    "question": "L'allèle A est dominant sur l'allèle a. Quel caractère présente un individu de génotype Aa ?",
+    "options": [
+     "Celui de l'allèle A",
+     "Celui de l'allèle a",
+     "Un caractère intermédiaire",
+     "Aucun des deux caractères"
+    ],
+    "correct_index": 0,
+    "explanation": "Chez un individu Aa, l'allèle dominant A s'exprime et masque l'allèle récessif a."
+   },
+   {
+    "question": "Deux parents de génotype Aa ont un enfant. Quelle est la probabilité qu'il soit aa ?",
+    "options": [
+     "1/2",
+     "3/4",
+     "0",
+     "1/4"
+    ],
+    "correct_index": 3,
+    "explanation": "Chaque parent transmet a avec une probabilité 1/2 : 1/2 × 1/2 = 1/4."
+   }
+  ]
+ },
+ {
+  "title": "Пётр I и его реформы",
+  "language": "ru",
+  "subject": "История",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 450,
+  "questions": [
+   {
+    "question": "В какие годы правил Пётр I?",
+    "options": [
+     "1682–1725",
+     "1689–1730",
+     "1672–1725",
+     "1696–1741"
+    ],
+    "correct_index": 0,
+    "explanation": "Пётр I стал царём в 1682 году и правил до своей смерти в 1725 году."
+   },
+   {
+    "question": "В каком году был основан Санкт-Петербург?",
+    "options": [
+     "1700",
+     "1703",
+     "1709",
+     "1712"
+    ],
+    "correct_index": 1,
+    "explanation": "Петербург заложен 16 (27) мая 1703 года в устье Невы."
+   },
+   {
+    "question": "В каком году произошла Полтавская битва?",
+    "options": [
+     "1700",
+     "1714",
+     "1709",
+     "1721"
+    ],
+    "correct_index": 2,
+    "explanation": "Под Полтавой 27 июня 1709 года русская армия разгромила шведов Карла XII."
+   },
+   {
+    "question": "Каким миром завершилась Северная война?",
+    "options": [
+     "Прутским",
+     "Андрусовским",
+     "Столбовским",
+     "Ништадтским"
+    ],
+    "correct_index": 3,
+    "explanation": "Ништадтский мир 1721 года закрепил за Россией выход к Балтийскому морю."
+   },
+   {
+    "question": "С каким государством Россия вела Северную войну?",
+    "options": [
+     "с Османской империей",
+     "с Речью Посполитой",
+     "со Швецией",
+     "с Пруссией"
+    ],
+    "correct_index": 2,
+    "explanation": "Северная война (1700–1721) велась против Швеции за выход к Балтике."
+   },
+   {
+    "question": "Какой орган Пётр I создал в 1711 году вместо Боярской думы?",
+    "options": [
+     "Сенат",
+     "Синод",
+     "Земский собор",
+     "Верховный тайный совет"
+    ],
+    "correct_index": 0,
+    "explanation": "В 1711 году был учреждён Правительствующий сенат — высший орган управления."
+   },
+   {
+    "question": "Что пришло на смену системе приказов?",
+    "options": [
+     "губернии",
+     "коллегии",
+     "министерства",
+     "магистраты"
+    ],
+    "correct_index": 1,
+    "explanation": "Вместо громоздких приказов Пётр создал коллегии с чётким разделением дел."
+   },
+   {
+    "question": "Какой орган стал управлять церковью вместо патриарха?",
+    "options": [
+     "Сенат",
+     "Тайная канцелярия",
+     "Синод",
+     "Преображенский приказ"
+    ],
+    "correct_index": 2,
+    "explanation": "В 1721 году патриаршество заменил Святейший Синод, подчинённый государству."
+   },
+   {
+    "question": "Сколько классов было в Табели о рангах 1722 года?",
+    "options": [
+     "12",
+     "10",
+     "16",
+     "14"
+    ],
+    "correct_index": 3,
+    "explanation": "Табель о рангах делила военные, гражданские и придворные чины на 14 классов."
+   },
+   {
+    "question": "Что устанавливал указ о единонаследии 1714 года?",
+    "options": [
+     "имение передаётся одному наследнику",
+     "сыновья делят имение поровну",
+     "дворяне освобождаются от службы",
+     "крестьяне получают землю"
+    ],
+    "correct_index": 0,
+    "explanation": "По указу 1714 года недвижимость дворянина переходила только к одному сыну."
+   },
+   {
+    "question": "Как комплектовалась армия при Петре I?",
+    "options": [
+     "дворянским ополчением",
+     "только наёмниками",
+     "всеобщей воинской повинностью",
+     "рекрутскими наборами"
+    ],
+    "correct_index": 3,
+    "explanation": "С 1705 года армию пополняли рекрутскими наборами с податных сословий."
+   },
+   {
+    "question": "Какой налог Пётр I ввёл вместо подворного?",
+    "options": [
+     "подушную подать",
+     "соляной налог",
+     "оброк",
+     "десятину"
+    ],
+    "correct_index": 0,
+    "explanation": "Подушная подать взималась с каждой души мужского пола податных сословий."
+   },
+   {
+    "question": "Как называлась поездка Петра в Европу в 1697–1698 годах?",
+    "options": [
+     "Азовский поход",
+     "Великое посольство",
+     "Прутский поход",
+     "Персидский поход"
+    ],
+    "correct_index": 1,
+    "explanation": "Великое посольство отправилось в Европу для поиска союзников и изучения ремёсел."
+   },
+   {
+    "question": "Как называлась первая печатная газета в России?",
+    "options": [
+     "«Куранты»",
+     "«Северная пчела»",
+     "«Ведомости»",
+     "«Московский телеграф»"
+    ],
+    "correct_index": 2,
+    "explanation": "«Ведомости» начали печатать по указу Петра в 1702–1703 годах; «Куранты» были рукописными."
+   },
+   {
+    "question": "С какого года введено летоисчисление от Рождества Христова?",
+    "options": [
+     "1696",
+     "1703",
+     "1725",
+     "1700"
+    ],
+    "correct_index": 3,
+    "explanation": "Указом Петра новый год стали отмечать 1 января, а годы считать от Рождества Христова с 1700 года."
+   },
+   {
+    "question": "На что была разделена страна по реформе 1708 года?",
+    "options": [
+     "на наместничества",
+     "на губернии",
+     "на военные округа",
+     "на земства"
+    ],
+    "correct_index": 1,
+    "explanation": "В 1708 году Россию разделили на 8 губерний во главе с губернаторами."
+   },
+   {
+    "question": "Какая морская победа стала первой крупной победой русского флота?",
+    "options": [
+     "Чесменская",
+     "Синопская",
+     "Гангутская",
+     "Наваринская"
+    ],
+    "correct_index": 2,
+    "explanation": "В 1714 году у мыса Гангут русский флот одержал первую крупную победу над шведами."
+   },
+   {
+    "question": "В каком году Пётр I принял титул императора?",
+    "options": [
+     "1709",
+     "1714",
+     "1725",
+     "1721"
+    ],
+    "correct_index": 3,
+    "explanation": "После Ништадтского мира в 1721 году Сенат поднёс Петру титул императора."
+   }
+  ]
+ },
+ {
+  "title": "Плотность и давление",
+  "language": "ru",
+  "subject": "Физика",
+  "grade": 7,
+  "difficulty": "Orta",
+  "time_seconds": 350,
+  "questions": [
+   {
+    "question": "По какой формуле вычисляют плотность вещества?",
+    "options": [
+     "ρ = m · V",
+     "ρ = V / m",
+     "ρ = m / V",
+     "ρ = m · g"
+    ],
+    "correct_index": 2,
+    "explanation": "Плотность — масса единицы объёма: ρ = m / V."
+   },
+   {
+    "question": "В каких единицах в СИ измеряют давление?",
+    "options": [
+     "в ньютонах",
+     "в паскалях",
+     "в джоулях",
+     "в ваттах"
+    ],
+    "correct_index": 1,
+    "explanation": "Единица давления — паскаль: 1 Па = 1 Н/м²."
+   },
+   {
+    "question": "Брусок массой 540 г имеет объём 200 см³. Какова его плотность?",
+    "options": [
+     "2,7 г/см³",
+     "1,08 г/см³",
+     "0,37 г/см³",
+     "27 г/см³"
+    ],
+    "correct_index": 0,
+    "explanation": "ρ = 540 г : 200 см³ = 2,7 г/см³ (это алюминий)."
+   },
+   {
+    "question": "Какова масса 3 л воды?",
+    "options": [
+     "0,3 кг",
+     "3 кг",
+     "30 кг",
+     "300 кг"
+    ],
+    "correct_index": 1,
+    "explanation": "3 л = 0,003 м³; m = 1000 кг/м³ · 0,003 м³ = 3 кг."
+   },
+   {
+    "question": "Сила 600 Н действует на площадь 0,2 м². Каково давление?",
+    "options": [
+     "120 Па",
+     "600 Па",
+     "30 000 Па",
+     "3000 Па"
+    ],
+    "correct_index": 3,
+    "explanation": "p = F / S = 600 Н : 0,2 м² = 3000 Па."
+   },
+   {
+    "question": "Как изменится давление, если площадь опоры уменьшить в 2 раза, а силу оставить прежней?",
+    "options": [
+     "уменьшится в 2 раза",
+     "не изменится",
+     "увеличится в 2 раза",
+     "увеличится в 4 раза"
+    ],
+    "correct_index": 2,
+    "explanation": "p = F / S: при уменьшении S в 2 раза давление вырастает в 2 раза."
+   },
+   {
+    "question": "Почему острым ножом резать легче, чем тупым?",
+    "options": [
+     "меньше площадь — больше давление",
+     "у острого ножа больше масса",
+     "давление на предмет уменьшается",
+     "увеличивается площадь лезвия"
+    ],
+    "correct_index": 0,
+    "explanation": "У острого лезвия площадь контакта мала, поэтому при той же силе давление больше."
+   },
+   {
+    "question": "Каково давление воды на глубине 10 м? (g = 10 Н/кг, атмосферу не учитывать)",
+    "options": [
+     "10 кПа",
+     "100 кПа",
+     "1000 кПа",
+     "1 кПа"
+    ],
+    "correct_index": 1,
+    "explanation": "p = ρgh = 1000 · 10 · 10 = 100 000 Па = 100 кПа."
+   },
+   {
+    "question": "Что утверждает закон Паскаля о давлении в жидкости или газе?",
+    "options": [
+     "оно действует только вниз",
+     "оно зависит от формы сосуда",
+     "оно убывает с глубиной",
+     "оно передаётся во все стороны одинаково"
+    ],
+    "correct_index": 3,
+    "explanation": "Давление на жидкость или газ передаётся в каждую точку без изменения во всех направлениях."
+   },
+   {
+    "question": "Каково нормальное атмосферное давление?",
+    "options": [
+     "1000 мм рт. ст.",
+     "100 мм рт. ст.",
+     "760 мм рт. ст.",
+     "560 мм рт. ст."
+    ],
+    "correct_index": 2,
+    "explanation": "Нормальное атмосферное давление — 760 мм рт. ст., это примерно 101 300 Па."
+   },
+   {
+    "question": "Когда сплошное тело всплывает в воде?",
+    "options": [
+     "его плотность меньше плотности воды",
+     "его плотность больше плотности воды",
+     "его масса больше 1 кг",
+     "его объём больше 1 л"
+    ],
+    "correct_index": 0,
+    "explanation": "Если плотность тела меньше плотности воды, архимедова сила больше силы тяжести и тело всплывает."
+   },
+   {
+    "question": "Как располагается однородная жидкость в сообщающихся сосудах?",
+    "options": [
+     "выше в широком сосуде",
+     "на одном уровне",
+     "выше в узком сосуде",
+     "ниже в высоком сосуде"
+    ],
+    "correct_index": 1,
+    "explanation": "В сообщающихся сосудах однородная жидкость устанавливается на одном уровне независимо от их формы."
+   },
+   {
+    "question": "Стальная деталь массой 3,9 кг. Плотность стали 7800 кг/м³. Каков её объём?",
+    "options": [
+     "50 см³",
+     "5000 см³",
+     "0,5 см³",
+     "500 см³"
+    ],
+    "correct_index": 3,
+    "explanation": "V = m / ρ = 3,9 : 7800 = 0,0005 м³ = 500 см³."
+   },
+   {
+    "question": "Мальчик массой 45 кг стоит на лыжах площадью 0,3 м². Какое давление он оказывает? (g = 10 Н/кг)",
+    "options": [
+     "150 Па",
+     "15 000 Па",
+     "1500 Па",
+     "135 Па"
+    ],
+    "correct_index": 2,
+    "explanation": "F = 45 · 10 = 450 Н; p = 450 Н : 0,3 м² = 1500 Па."
+   }
+  ]
+ },
+ {
+  "title": "Строение растений",
+  "language": "ru",
+  "subject": "Биология",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 200,
+  "questions": [
+   {
+    "question": "Какой орган растения всасывает воду из почвы?",
+    "options": [
+     "лист",
+     "стебель",
+     "корень",
+     "цветок"
+    ],
+    "correct_index": 2,
+    "explanation": "Корень с помощью корневых волосков всасывает из почвы воду с минеральными солями."
+   },
+   {
+    "question": "Где у растения в основном идёт фотосинтез?",
+    "options": [
+     "в корнях",
+     "в листьях",
+     "в цветках",
+     "в семенах"
+    ],
+    "correct_index": 1,
+    "explanation": "Фотосинтез идёт главным образом в листьях, в клетках с хлоропластами."
+   },
+   {
+    "question": "Какое вещество придаёт листьям зелёный цвет?",
+    "options": [
+     "хлорофилл",
+     "гемоглобин",
+     "каротин",
+     "меланин"
+    ],
+    "correct_index": 0,
+    "explanation": "Зелёный цвет листьям придаёт пигмент хлорофилл, находящийся в хлоропластах."
+   },
+   {
+    "question": "Для чего листу нужны устьица?",
+    "options": [
+     "для всасывания солей",
+     "для запасания крахмала",
+     "для опыления цветков",
+     "для газообмена и испарения воды"
+    ],
+    "correct_index": 3,
+    "explanation": "Через устьица лист поглощает и выделяет газы и испаряет воду."
+   },
+   {
+    "question": "Из какой части цветка развивается плод?",
+    "options": [
+     "из тычинки",
+     "из лепестков",
+     "из завязи пестика",
+     "из чашелистиков"
+    ],
+    "correct_index": 2,
+    "explanation": "После оплодотворения из завязи пестика формируется плод с семенами."
+   },
+   {
+    "question": "В какой части цветка образуется пыльца?",
+    "options": [
+     "в пестике",
+     "в тычинке",
+     "в чашелистике",
+     "в цветоложе"
+    ],
+    "correct_index": 1,
+    "explanation": "Пыльца образуется в пыльниках тычинок."
+   },
+   {
+    "question": "У какого растения стержневая корневая система?",
+    "options": [
+     "одуванчик",
+     "пшеница",
+     "лук",
+     "кукуруза"
+    ],
+    "correct_index": 0,
+    "explanation": "У одуванчика хорошо развит главный корень; у пшеницы, лука и кукурузы корни мочковатые."
+   },
+   {
+    "question": "Что передвигается по сосудам древесины?",
+    "options": [
+     "органические вещества из листьев",
+     "кислород и углекислый газ",
+     "крахмальные зёрна",
+     "вода с минеральными солями"
+    ],
+    "correct_index": 3,
+    "explanation": "По сосудам древесины вода с минеральными солями поднимается от корней к листьям."
+   },
+   {
+    "question": "Клубень картофеля — это видоизменённый…",
+    "options": [
+     "корень",
+     "побег",
+     "лист",
+     "плод"
+    ],
+    "correct_index": 1,
+    "explanation": "Клубень — подземный видоизменённый побег: на нём есть почки-«глазки»."
+   },
+   {
+    "question": "По чему на спиле дерева можно узнать его возраст?",
+    "options": [
+     "по годичным кольцам",
+     "по толщине коры",
+     "по числу ветвей",
+     "по длине корней"
+    ],
+    "correct_index": 0,
+    "explanation": "Каждый год в древесине образуется одно годичное кольцо, поэтому их число равно возрасту."
+   }
+  ]
+ },
+ {
+  "title": "Licht und Optik",
+  "language": "de",
+  "subject": "Physik",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 425,
+  "questions": [
+   {
+    "question": "Wie breitet sich Licht in einem einheitlichen Stoff aus?",
+    "options": [
+     "Geradlinig",
+     "Kreisförmig",
+     "Im Zickzack",
+     "Spiralförmig"
+    ],
+    "correct_index": 0,
+    "explanation": "In einem einheitlichen (homogenen) Stoff breitet sich Licht geradlinig aus; deshalb gibt es scharfe Schatten."
+   },
+   {
+    "question": "Wie groß ist die Lichtgeschwindigkeit im Vakuum ungefähr?",
+    "options": [
+     "300 000 km/h",
+     "30 000 km/s",
+     "300 000 km/s",
+     "3 000 000 km/s"
+    ],
+    "correct_index": 2,
+    "explanation": "Licht legt im Vakuum etwa 300 000 km pro Sekunde zurück (genau 299 792 km/s)."
+   },
+   {
+    "question": "Ein Lichtstrahl trifft mit einem Einfallswinkel von 35° auf einen ebenen Spiegel. Wie groß ist der Reflexionswinkel?",
+    "options": [
+     "55°",
+     "35°",
+     "70°",
+     "145°"
+    ],
+    "correct_index": 1,
+    "explanation": "Nach dem Reflexionsgesetz ist der Reflexionswinkel gleich dem Einfallswinkel, also 35°."
+   },
+   {
+    "question": "Ein Lichtstrahl trifft unter 30° zur Spiegeloberfläche auf. Wie groß ist der Einfallswinkel?",
+    "options": [
+     "30°",
+     "90°",
+     "120°",
+     "60°"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Einfallswinkel wird zum Lot gemessen: 90° − 30° = 60°."
+   },
+   {
+    "question": "Wie nennt man das Abknicken eines Lichtstrahls beim Übergang von Luft in Wasser?",
+    "options": [
+     "Brechung",
+     "Reflexion",
+     "Streuung",
+     "Absorption"
+    ],
+    "correct_index": 0,
+    "explanation": "Beim Übergang in einen anderen Stoff ändert Licht seine Geschwindigkeit und wird gebrochen."
+   },
+   {
+    "question": "Ein Lichtstrahl geht schräg von Luft in Glas über. Wie wird er gebrochen?",
+    "options": [
+     "Vom Lot weg",
+     "Zum Lot hin",
+     "Gar nicht",
+     "Er wird vollständig reflektiert"
+    ],
+    "correct_index": 1,
+    "explanation": "Glas ist optisch dichter als Luft; beim Übergang in den dichteren Stoff wird Licht zum Lot hin gebrochen."
+   },
+   {
+    "question": "Totalreflexion kann nur auftreten, wenn Licht …",
+    "options": [
+     "vom optisch dünneren in den dichteren Stoff übergeht",
+     "senkrecht auf eine Grenzfläche trifft",
+     "vom optisch dichteren in den dünneren Stoff übergeht",
+     "auf einen ebenen Spiegel trifft"
+    ],
+    "correct_index": 2,
+    "explanation": "Nur beim Übergang vom dichteren in den dünneren Stoff wird Licht vom Lot weg gebrochen; oberhalb des Grenzwinkels wird es total reflektiert."
+   },
+   {
+    "question": "Wo wird die Totalreflexion technisch genutzt?",
+    "options": [
+     "Glühlampe",
+     "Lupe",
+     "Lochkamera",
+     "Glasfaserkabel"
+    ],
+    "correct_index": 3,
+    "explanation": "In Glasfaserkabeln wird Licht an der Faserwand immer wieder total reflektiert und so weitergeleitet."
+   },
+   {
+    "question": "Wie heißt der Punkt, in dem sich achsenparallele Strahlen hinter einer Sammellinse treffen?",
+    "options": [
+     "Brennpunkt",
+     "Mittelpunkt",
+     "Scheitelpunkt",
+     "Lotfußpunkt"
+    ],
+    "correct_index": 0,
+    "explanation": "Achsenparallele Strahlen werden von einer Sammellinse so gebrochen, dass sie sich im Brennpunkt treffen."
+   },
+   {
+    "question": "Welche Eigenschaft hat eine Sammellinse?",
+    "options": [
+     "Sie ist am Rand dicker als in der Mitte.",
+     "Sie ist überall gleich dick.",
+     "Sie ist in der Mitte dicker als am Rand.",
+     "Sie lässt kein Licht hindurch."
+    ],
+    "correct_index": 2,
+    "explanation": "Sammellinsen (Konvexlinsen) sind in der Mitte dicker; Zerstreuungslinsen sind am Rand dicker."
+   },
+   {
+    "question": "Welche Brechkraft hat eine Sammellinse mit der Brennweite 0,5 m?",
+    "options": [
+     "0,5 dpt",
+     "2 dpt",
+     "5 dpt",
+     "50 dpt"
+    ],
+    "correct_index": 1,
+    "explanation": "D = 1/f = 1 / 0,5 m = 2 dpt (Dioptrien)."
+   },
+   {
+    "question": "Welche Brillengläser braucht ein kurzsichtiger Mensch?",
+    "options": [
+     "Zerstreuungslinsen",
+     "Sammellinsen",
+     "Prismen",
+     "Getönte Gläser"
+    ],
+    "correct_index": 0,
+    "explanation": "Beim kurzsichtigen Auge entsteht das Bild vor der Netzhaut; Zerstreuungslinsen verschieben es nach hinten auf die Netzhaut."
+   },
+   {
+    "question": "Was entsteht, wenn weißes Licht durch ein Glasprisma fällt?",
+    "options": [
+     "Nur rotes Licht",
+     "Ein heller Punkt",
+     "Nur weißes Licht",
+     "Ein farbiges Spektrum"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Prisma bricht die verschiedenen Farben unterschiedlich stark und zerlegt weißes Licht in ein Spektrum."
+   },
+   {
+    "question": "Welche Farbe des sichtbaren Lichts wird in einem Prisma am stärksten gebrochen?",
+    "options": [
+     "Rot",
+     "Gelb",
+     "Violett",
+     "Grün"
+    ],
+    "correct_index": 2,
+    "explanation": "Violettes Licht hat die kürzeste Wellenlänge im sichtbaren Bereich und wird am stärksten gebrochen, Rot am schwächsten."
+   },
+   {
+    "question": "Ein Körper wird von zwei Lampen beleuchtet. Wie heißt der Bereich dahinter, den nur eine der Lampen erreicht?",
+    "options": [
+     "Kernschatten",
+     "Halbschatten",
+     "Schlagschatten",
+     "Vollschatten"
+    ],
+    "correct_index": 1,
+    "explanation": "Im Halbschatten fehlt das Licht nur einer Lampe; den Kernschatten erreicht keine Lampe."
+   },
+   {
+    "question": "Wann entsteht eine Mondfinsternis?",
+    "options": [
+     "Der Mond steht zwischen Sonne und Erde.",
+     "Die Sonne steht zwischen Erde und Mond.",
+     "Der Mond steht im ersten Viertel.",
+     "Die Erde steht zwischen Sonne und Mond."
+    ],
+    "correct_index": 3,
+    "explanation": "Bei einer Mondfinsternis fällt der Schatten der Erde auf den Vollmond, weil die Erde zwischen Sonne und Mond steht."
+   },
+   {
+    "question": "Eine Person steht 2 m vor einem ebenen Spiegel. Wie weit ist ihr Spiegelbild von ihr entfernt?",
+    "options": [
+     "2 m",
+     "1 m",
+     "4 m",
+     "8 m"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Spiegelbild liegt genauso weit hinter dem Spiegel wie die Person davor: 2 m + 2 m = 4 m."
+   }
+  ]
+ },
+ {
+  "title": "Wortarten und Satzglieder",
+  "language": "de",
+  "subject": "Deutsch",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 140,
+  "questions": [
+   {
+    "question": "Welche Wortart ist „alte“ im Satz „Die alte Katze schläft.“?",
+    "options": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "correct_index": 2,
+    "explanation": "„alte“ beschreibt, wie die Katze ist; Wörter, die Eigenschaften angeben, sind Adjektive."
+   },
+   {
+    "question": "Mit welcher Frage ermittelt man eine Adverbialbestimmung der Zeit?",
+    "options": [
+     "Wo?",
+     "Wann?",
+     "Wie?",
+     "Warum?"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Adverbialbestimmung der Zeit (temporal) beantwortet Fragen wie „Wann?“, „Wie lange?“ oder „Seit wann?“."
+   },
+   {
+    "question": "Welches Wort ist eine Präposition?",
+    "options": [
+     "auf",
+     "Haus",
+     "grün",
+     "singen"
+    ],
+    "correct_index": 0,
+    "explanation": "Präpositionen wie „auf“, „in“ oder „unter“ zeigen Verhältnisse an, z. B. „auf dem Tisch“."
+   },
+   {
+    "question": "Welches Satzglied erfragt man mit „Wer oder was?“?",
+    "options": [
+     "Akkusativobjekt",
+     "Dativobjekt",
+     "Prädikat",
+     "Subjekt"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Subjekt steht im Nominativ und wird mit „Wer oder was?“ erfragt."
+   },
+   {
+    "question": "Was ist das Akkusativobjekt im Satz „Lena liest ein spannendes Buch.“?",
+    "options": [
+     "Lena",
+     "liest",
+     "ein spannendes Buch",
+     "spannendes"
+    ],
+    "correct_index": 2,
+    "explanation": "Wen oder was liest Lena? – ein spannendes Buch. Das ist das Akkusativobjekt."
+   },
+   {
+    "question": "„Der Lehrer hilft dem Schüler.“ Welches Satzglied ist „dem Schüler“?",
+    "options": [
+     "Dativobjekt",
+     "Subjekt",
+     "Akkusativobjekt",
+     "Prädikat"
+    ],
+    "correct_index": 0,
+    "explanation": "Wem hilft der Lehrer? – dem Schüler. Mit „Wem?“ erfragt man das Dativobjekt."
+   },
+   {
+    "question": "Welches Wort ist ein Pronomen?",
+    "options": [
+     "Baum",
+     "wir",
+     "rennen",
+     "leise"
+    ],
+    "correct_index": 1,
+    "explanation": "„wir“ ist ein Personalpronomen; es steht stellvertretend für Personen."
+   }
+  ]
+ },
+ {
+  "title": "Wahrscheinlichkeitsrechnung",
+  "language": "de",
+  "subject": "Mathematik",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 320,
+  "questions": [
+   {
+    "question": "Zwei faire Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 8?",
+    "options": [
+     "1/6",
+     "5/36",
+     "1/9",
+     "2/9"
+    ],
+    "correct_index": 1,
+    "explanation": "Günstig sind (2|6), (3|5), (4|4), (5|3), (6|2): 5 von 36 Ergebnissen, also 5/36."
+   },
+   {
+    "question": "Eine faire Münze wird dreimal geworfen. Wie groß ist P(mindestens einmal Kopf)?",
+    "options": [
+     "3/8",
+     "1/2",
+     "7/8",
+     "3/4"
+    ],
+    "correct_index": 2,
+    "explanation": "Gegenereignis „nie Kopf“: (1/2)³ = 1/8. Also P = 1 − 1/8 = 7/8."
+   },
+   {
+    "question": "Eine Urne enthält 3 rote und 2 blaue Kugeln. Man zieht zweimal ohne Zurücklegen. Wie groß ist P(beide rot)?",
+    "options": [
+     "9/25",
+     "2/5",
+     "3/5",
+     "3/10"
+    ],
+    "correct_index": 3,
+    "explanation": "P = 3/5 · 2/4 = 6/20 = 3/10."
+   },
+   {
+    "question": "A und B sind unabhängig mit P(A) = 0,4 und P(B) = 0,5. Wie groß ist P(A ∪ B)?",
+    "options": [
+     "0,7",
+     "0,9",
+     "0,2",
+     "0,45"
+    ],
+    "correct_index": 0,
+    "explanation": "P(A ∩ B) = 0,4 · 0,5 = 0,2; P(A ∪ B) = 0,4 + 0,5 − 0,2 = 0,7."
+   },
+   {
+    "question": "Ein fairer Würfel wird fünfmal geworfen. Wie groß ist P(genau zwei Sechsen)?",
+    "options": [
+     "≈ 1,6 %",
+     "≈ 16,1 %",
+     "≈ 40,2 %",
+     "≈ 33,3 %"
+    ],
+    "correct_index": 1,
+    "explanation": "Binomialverteilung: (5 über 2) · (1/6)² · (5/6)³ = 10 · 125/7776 = 1250/7776 ≈ 0,161."
+   },
+   {
+    "question": "Ein Spiel kostet 2 € Einsatz. Mit Wahrscheinlichkeit 0,15 zahlt es 10 € aus, sonst nichts. Wie groß ist der Erwartungswert des Gewinns pro Spiel?",
+    "options": [
+     "1,50 €",
+     "0,50 €",
+     "−0,30 €",
+     "−0,50 €"
+    ],
+    "correct_index": 3,
+    "explanation": "E = 0,15 · 10 € − 2 € = 1,50 € − 2 € = −0,50 €."
+   },
+   {
+    "question": "1 % einer Bevölkerung ist krank. Ein Test erkennt 90 % der Kranken, ist aber bei 10 % der Gesunden falsch positiv. Wie groß ist P(krank | positiv)?",
+    "options": [
+     "≈ 90 %",
+     "≈ 50 %",
+     "≈ 8,3 %",
+     "≈ 1 %"
+    ],
+    "correct_index": 2,
+    "explanation": "P = 0,01·0,9 / (0,01·0,9 + 0,99·0,1) = 0,009 / 0,108 ≈ 0,083."
+   },
+   {
+    "question": "Aus 10 Personen werden ein Vorsitz, eine Stellvertretung und eine Kasse gewählt (je eine Person). Wie viele Möglichkeiten gibt es?",
+    "options": [
+     "720",
+     "120",
+     "1000",
+     "30"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Reihenfolge der Ämter zählt, ohne Wiederholung: 10 · 9 · 8 = 720."
+   }
+  ]
+ },
+ {
+  "title": "Osmanlı Devleti'nin Kuruluş Dönemi",
+  "language": "tr",
+  "subject": "Tarih",
+  "grade": 10,
+  "difficulty": "Orta",
+  "time_seconds": 275,
+  "questions": [
+   {
+    "question": "Osmanlı Beyliği ile Bizans arasında yapılan ilk savaş hangisidir?",
+    "options": [
+     "Sırpsındığı Savaşı",
+     "Maltepe (Pelekanon) Savaşı",
+     "Koyunhisar (Bafeus) Savaşı",
+     "Çirmen Savaşı"
+    ],
+    "correct_index": 2,
+    "explanation": "Osman Bey döneminde 1302'de yapılan Koyunhisar Savaşı, Osmanlı ile Bizans arasındaki ilk savaştır."
+   },
+   {
+    "question": "Orhan Bey döneminde yapılan ve Bizans'ın Anadolu'daki etkisini büyük ölçüde sona erdiren savaş hangisidir?",
+    "options": [
+     "Maltepe (Pelekanon) Savaşı",
+     "Koyunhisar Savaşı",
+     "I. Kosova Savaşı",
+     "Niğbolu Savaşı"
+    ],
+    "correct_index": 0,
+    "explanation": "1329'daki Maltepe Savaşı'nda yenilen Bizans, Anadolu'daki topraklarını koruyamaz hâle gelmiştir."
+   },
+   {
+    "question": "Osmanlı Devleti'nin topraklarına kattığı ilk Türk beyliği hangisidir?",
+    "options": [
+     "Germiyanoğulları",
+     "Karesi Beyliği",
+     "Hamitoğulları",
+     "Candaroğulları"
+    ],
+    "correct_index": 1,
+    "explanation": "Orhan Bey döneminde alınan Karesi Beyliği, Osmanlı'ya katılan ilk Türk beyliğidir ve Rumeli'ye geçişi kolaylaştırmıştır."
+   },
+   {
+    "question": "Osmanlılar Rumeli'ye ilk kez hangi kaleyi alarak geçmiştir?",
+    "options": [
+     "Çimpe Kalesi",
+     "Gelibolu Kalesi",
+     "Edirne Kalesi",
+     "Filibe Kalesi"
+    ],
+    "correct_index": 0,
+    "explanation": "Orhan Bey döneminde Süleyman Paşa komutasında 1353'te Çimpe Kalesi alınmış ve Rumeli'de ilk toprak elde edilmiştir."
+   },
+   {
+    "question": "Osmanlı Devleti ile Haçlılar arasındaki ilk savaş hangisidir?",
+    "options": [
+     "Niğbolu Savaşı",
+     "Varna Savaşı",
+     "Sırpsındığı Savaşı",
+     "I. Kosova Savaşı"
+    ],
+    "correct_index": 2,
+    "explanation": "I. Murat döneminde 1364'te yapılan Sırpsındığı Savaşı, Osmanlı ile Haçlılar arasındaki ilk savaştır."
+   },
+   {
+    "question": "Yeniçeri Ocağı hangi padişah döneminde kurulmuştur?",
+    "options": [
+     "Orhan Bey",
+     "Yıldırım Bayezid",
+     "I. Murat",
+     "Çelebi Mehmet"
+    ],
+    "correct_index": 2,
+    "explanation": "Devşirme sistemi ve Yeniçeri Ocağı I. Murat döneminde kurulmuştur; Orhan Bey ise yaya ve müsellemleri oluşturmuştur."
+   },
+   {
+    "question": "1402 Ankara Savaşı'nın ardından şehzadeler arasında yaşanan taht kavgaları dönemine ne ad verilir?",
+    "options": [
+     "Lale Devri",
+     "Fetret Devri",
+     "Duraklama Dönemi",
+     "Islahat Devri"
+    ],
+    "correct_index": 1,
+    "explanation": "Timur'a yenilen Yıldırım Bayezid'in ardından şehzadeler arasında yaşanan mücadele dönemine Fetret Devri denir."
+   },
+   {
+    "question": "Fetret Devri'ni sona erdirerek devlet birliğini yeniden sağlayan padişah kimdir?",
+    "options": [
+     "Musa Çelebi",
+     "II. Murat",
+     "Süleyman Çelebi",
+     "Çelebi Mehmet"
+    ],
+    "correct_index": 3,
+    "explanation": "Çelebi Mehmet (I. Mehmet) 1413'te kardeşlerini yenerek Fetret Devri'ne son vermiştir."
+   },
+   {
+    "question": "İstanbul'u kuşatan ilk Osmanlı padişahı kimdir?",
+    "options": [
+     "I. Murat",
+     "Yıldırım Bayezid",
+     "II. Murat",
+     "Orhan Bey"
+    ],
+    "correct_index": 1,
+    "explanation": "Yıldırım Bayezid İstanbul'u kuşatan ilk Osmanlı padişahıdır; kuşatma Timur tehlikesi nedeniyle kaldırılmıştır."
+   },
+   {
+    "question": "II. Murat döneminde 1444'te Macarlarla imzalanan antlaşma hangisidir?",
+    "options": [
+     "Edirne-Segedin Antlaşması",
+     "Amasya Antlaşması",
+     "Karlofça Antlaşması",
+     "Zitvatorok Antlaşması"
+    ],
+    "correct_index": 0,
+    "explanation": "1444'te imzalanan Edirne-Segedin Antlaşması'nın Haçlılarca bozulması Varna Savaşı'na yol açmıştır."
+   },
+   {
+    "question": "Savaş meydanında şehit düşen ilk Osmanlı padişahı kimdir?",
+    "options": [
+     "Yıldırım Bayezid",
+     "Osman Bey",
+     "II. Murat",
+     "I. Murat"
+    ],
+    "correct_index": 3,
+    "explanation": "I. Murat, 1389'daki I. Kosova Savaşı'nın ardından savaş alanında şehit edilmiştir."
+   }
+  ]
+ },
+ {
+  "title": "Türkiye'de İklim Tipleri",
+  "language": "tr",
+  "subject": "Coğrafya",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 150,
+  "questions": [
+   {
+    "question": "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim tipi hangisidir?",
+    "options": [
+     "Karadeniz iklimi",
+     "Karasal iklim",
+     "Akdeniz iklimi",
+     "Marmara iklimi"
+    ],
+    "correct_index": 2,
+    "explanation": "Akdeniz ikliminde yaz kuraklığı belirgindir, yağışlar daha çok kışın düşer."
+   },
+   {
+    "question": "Her mevsim yağışlı olan Karadeniz ikliminin doğal bitki örtüsü hangisidir?",
+    "options": [
+     "Maki",
+     "Orman",
+     "Bozkır",
+     "Garig"
+    ],
+    "correct_index": 1,
+    "explanation": "Yağışın yıl boyunca düzenli olması Karadeniz kıyılarında gür ormanların oluşmasını sağlar."
+   },
+   {
+    "question": "İç Anadolu'da görülen karasal iklimde yağışlar en çok hangi mevsimde düşer?",
+    "options": [
+     "İlkbahar",
+     "Yaz",
+     "Sonbahar",
+     "Kış"
+    ],
+    "correct_index": 0,
+    "explanation": "İç Anadolu'da yağış maksimumu ilkbahardadır; yazlar ise kurak geçer."
+   },
+   {
+    "question": "Akdeniz, Karadeniz ve karasal iklim arasında geçiş özelliği gösteren iklim hangisidir?",
+    "options": [
+     "Akdeniz iklimi",
+     "Marmara iklimi",
+     "Karadeniz iklimi",
+     "Karasal iklim"
+    ],
+    "correct_index": 1,
+    "explanation": "Marmara iklimi bir geçiş iklimidir; bu yüzden bölgede orman, maki ve bozkır bir arada görülür."
+   },
+   {
+    "question": "Türkiye'de yıllık sıcaklık farkının en fazla olduğu iklim tipi hangisidir?",
+    "options": [
+     "Karasal iklim",
+     "Karadeniz iklimi",
+     "Akdeniz iklimi",
+     "Marmara iklimi"
+    ],
+    "correct_index": 0,
+    "explanation": "Denizden uzak ve yüksek olan iç kesimlerde yazlar sıcak, kışlar çok soğuk geçer; bu da sıcaklık farkını artırır."
+   },
+   {
+    "question": "Doğu Karadeniz kıyılarının Türkiye'de en çok yağış alan yer olmasının temel nedeni nedir?",
+    "options": [
+     "Ekvatora diğer bölgelerden daha yakın olması",
+     "Kıyı kesimlerinde yükseltinin çok az olması",
+     "Karasallık etkisinin çok güçlü olması",
+     "Nemli hava kütlelerinin kıyıya paralel dağlara çarparak yükselmesi"
+    ],
+    "correct_index": 3,
+    "explanation": "Denizden gelen nemli hava, kıyıya paralel dağlar boyunca yükselip soğuyarak bol orografik yağış bırakır."
+   }
+  ]
+ },
+ {
+  "title": "Oran ve Orantı",
+  "language": "tr",
+  "subject": "Matematik",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 260,
+  "questions": [
+   {
+    "question": "12'nin 18'e oranının en sade biçimi hangisidir?",
+    "options": [
+     "3/2",
+     "4/9",
+     "2/3",
+     "3/4"
+    ],
+    "correct_index": 2,
+    "explanation": "12/18 kesrinin pay ve paydası 6'ya bölünür: 12/18 = 2/3."
+   },
+   {
+    "question": "a/b = 3/5 ve a = 12 ise b kaçtır?",
+    "options": [
+     "15",
+     "20",
+     "25",
+     "18"
+    ],
+    "correct_index": 1,
+    "explanation": "3 birim 12 ise 1 birim 4'tür; b = 5 · 4 = 20."
+   },
+   {
+    "question": "3 kalem 15 TL ise aynı kalemlerden 7 tanesi kaç TL'dir?",
+    "options": [
+     "35 TL",
+     "30 TL",
+     "40 TL",
+     "21 TL"
+    ],
+    "correct_index": 0,
+    "explanation": "Bir kalem 15 : 3 = 5 TL; 7 kalem 7 · 5 = 35 TL."
+   },
+   {
+    "question": "4 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
+    "options": [
+     "12",
+     "2",
+     "4",
+     "3"
+    ],
+    "correct_index": 3,
+    "explanation": "İşçi sayısı ile süre ters orantılıdır: 4 · 6 = 8 · x, x = 24 : 8 = 3 gün."
+   },
+   {
+    "question": "3/4 = x/20 orantısında x kaçtır?",
+    "options": [
+     "12",
+     "15",
+     "16",
+     "18"
+    ],
+    "correct_index": 1,
+    "explanation": "İçler dışlar çarpımı: 4x = 3 · 20 = 60, x = 15."
+   },
+   {
+    "question": "Bir sınıfta kızların sayısının erkeklerin sayısına oranı 4/5'tir. Sınıf mevcudu 36 ise kaç kız vardır?",
+    "options": [
+     "16",
+     "20",
+     "18",
+     "12"
+    ],
+    "correct_index": 0,
+    "explanation": "Toplam 4 + 5 = 9 birim; 1 birim 36 : 9 = 4, kızlar 4 · 4 = 16."
+   },
+   {
+    "question": "Aşağıdaki çokluklardan hangisi doğru orantılıdır?",
+    "options": [
+     "Bir işi yapan işçi sayısı ile işin bitme süresi",
+     "Sabit bir yolda aracın hızı ile yolculuk süresi",
+     "Sabit hızla giden aracın aldığı yol ile geçen süre",
+     "Pastayı paylaşan kişi sayısı ile kişi başı pay"
+    ],
+    "correct_index": 2,
+    "explanation": "Hız sabitken süre kaç katına çıkarsa alınan yol da o kadar artar; diğerleri ters orantılıdır."
+   },
+   {
+    "question": "x ile y ters orantılıdır. x = 6 iken y = 10 ise x = 15 iken y kaçtır?",
+    "options": [
+     "25",
+     "4",
+     "6",
+     "9"
+    ],
+    "correct_index": 1,
+    "explanation": "Ters orantıda çarpım sabittir: 6 · 10 = 60, y = 60 : 15 = 4."
+   },
+   {
+    "question": "x ile y doğru orantılıdır. x = 4 iken y = 10 ise x = 10 iken y kaçtır?",
+    "options": [
+     "25",
+     "16",
+     "4",
+     "20"
+    ],
+    "correct_index": 0,
+    "explanation": "Doğru orantıda oran sabittir: y/x = 10/4 = 2,5; y = 10 · 2,5 = 25."
+   },
+   {
+    "question": "Bir tarifte 3 su bardağı una 2 yumurta konuyor. 9 su bardağı un kullanılırsa kaç yumurta gerekir?",
+    "options": [
+     "4",
+     "5",
+     "8",
+     "6"
+    ],
+    "correct_index": 3,
+    "explanation": "Un 3 katına çıktığı için (9 : 3 = 3) yumurta da 3 katına çıkar: 2 · 3 = 6."
+   },
+   {
+    "question": "Aşağıdaki pirinç paketlerinden hangisinin kilogram fiyatı en ucuzdur?",
+    "options": [
+     "5 kg – 60 TL",
+     "2 kg – 30 TL",
+     "3 kg – 42 TL",
+     "4 kg – 52 TL"
+    ],
+    "correct_index": 0,
+    "explanation": "Kilogram fiyatları: 60 : 5 = 12 TL, 30 : 2 = 15 TL, 42 : 3 = 14 TL, 52 : 4 = 13 TL; en ucuzu 12 TL."
+   },
+   {
+    "question": "a : b = 2 : 3 ve b : c = 3 : 4 ise a : c oranı nedir?",
+    "options": [
+     "2 : 3",
+     "3 : 4",
+     "1 : 2",
+     "2 : 1"
+    ],
+    "correct_index": 2,
+    "explanation": "b ortak olarak 3 alınırsa a = 2, c = 4 olur; a : c = 2 : 4 = 1 : 2."
+   },
+   {
+    "question": "Saatte 60 km hızla giden bir araç bir yolu 4 saatte alıyor. Saatte 80 km hızla bu yol kaç saatte alınır?",
+    "options": [
+     "5",
+     "2",
+     "3,5",
+     "3"
+    ],
+    "correct_index": 3,
+    "explanation": "Yol = 60 · 4 = 240 km; süre = 240 : 80 = 3 saat."
+   }
+  ]
+ }
+]

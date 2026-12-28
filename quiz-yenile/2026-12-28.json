@@ -1,0 +1,2360 @@
+[
+ {
+  "title": "Mexaniki hərəkət və sürət",
+  "language": "az",
+  "subject": "Fizika",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 120,
+  "questions": [
+   {
+    "question": "36 km/saat neçə m/san edir?",
+    "options": [
+     "3,6 m/san",
+     "10 m/san",
+     "36 m/san",
+     "100 m/san"
+    ],
+    "correct_index": 1,
+    "explanation": "36 000 m : 3600 san = 10 m/san."
+   },
+   {
+    "question": "Avtomobil 2 saatda 120 km yol gedir. Onun sürəti nədir?",
+    "options": [
+     "240 km/saat",
+     "40 km/saat",
+     "60 km/saat",
+     "122 km/saat"
+    ],
+    "correct_index": 2,
+    "explanation": "v = s : t = 120 km : 2 saat = 60 km/saat."
+   },
+   {
+    "question": "BS-də sürətin vahidi hansıdır?",
+    "options": [
+     "m/san",
+     "km/saat",
+     "sm/dəq",
+     "m/dəq"
+    ],
+    "correct_index": 0,
+    "explanation": "Beynəlxalq Vahidlər Sistemində sürət metr/saniyə (m/san) ilə ölçülür."
+   },
+   {
+    "question": "Velosipedçi 5 m/san sürətlə 2 dəqiqə hərəkət edir. O, nə qədər yol gedər?",
+    "options": [
+     "10 m",
+     "60 m",
+     "300 m",
+     "600 m"
+    ],
+    "correct_index": 3,
+    "explanation": "2 dəq = 120 san; s = v · t = 5 · 120 = 600 m."
+   },
+   {
+    "question": "Hərəkətdə olan qatarda oturan sərnişin hansı cismə nəzərən sükunətdədir?",
+    "options": [
+     "Relslərə",
+     "Vaqona",
+     "Stansiyaya",
+     "Yol kənarındakı ağaca"
+    ],
+    "correct_index": 1,
+    "explanation": "Sərnişinin vaqona nəzərən vəziyyəti dəyişmir, ona görə vaqona nəzərən sükunətdədir."
+   },
+   {
+    "question": "Cismin hərəkəti zamanı cızdığı xətt necə adlanır?",
+    "options": [
+     "Yerdəyişmə",
+     "Sürət",
+     "Trayektoriya",
+     "Yol"
+    ],
+    "correct_index": 2,
+    "explanation": "Cismin hərəkət etdiyi xətt trayektoriya adlanır; yol isə bu xəttin uzunluğudur."
+   }
+  ]
+ },
+ {
+  "title": "Nizami Gəncəvi və «Xəmsə»",
+  "language": "az",
+  "subject": "Ədəbiyyat",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 175,
+  "questions": [
+   {
+    "question": "«Xəmsə»yə daxil olan ilk poema hansıdır?",
+    "options": [
+     "Yeddi gözəl",
+     "Sirlər xəzinəsi",
+     "İskəndərnamə",
+     "Leyli və Məcnun"
+    ],
+    "correct_index": 1,
+    "explanation": "Nizami «Xəmsə»ni «Sirlər xəzinəsi» ilə başlamış, «İskəndərnamə» ilə bitirmişdir."
+   },
+   {
+    "question": "Fərhad obrazı Nizaminin hansı poemasındadır?",
+    "options": [
+     "Leyli və Məcnun",
+     "Yeddi gözəl",
+     "Xosrov və Şirin",
+     "Sirlər xəzinəsi"
+    ],
+    "correct_index": 2,
+    "explanation": "Dağ çapan Fərhad «Xosrov və Şirin» poemasının qəhrəmanlarındandır."
+   },
+   {
+    "question": "Bəhram Gur hansı poemanın baş qəhrəmanıdır?",
+    "options": [
+     "Yeddi gözəl",
+     "İskəndərnamə",
+     "Xosrov və Şirin",
+     "Leyli və Məcnun"
+    ],
+    "correct_index": 0,
+    "explanation": "«Yeddi gözəl» poemasında Bəhram şahın həyatı və yeddi gözəlin hekayələri təsvir olunur."
+   },
+   {
+    "question": "Nizami «Leyli və Məcnun»u kimin sifarişi ilə yazmışdır?",
+    "options": [
+     "Qızıl Arslan",
+     "Məhəmməd Cahan Pəhləvan",
+     "Toğrul III",
+     "Şirvanşah Axsitan"
+    ],
+    "correct_index": 3,
+    "explanation": "Poema 1188-ci ildə Şirvanşah Axsitanın xahişi ilə yazılmışdır."
+   },
+   {
+    "question": "«İskəndərnamə» poemasının hissələrindən biri hansıdır?",
+    "options": [
+     "Qabusnamə",
+     "Şərəfnamə",
+     "Siyasətnamə",
+     "Şahnamə"
+    ],
+    "correct_index": 1,
+    "explanation": "«İskəndərnamə» iki hissədən ibarətdir: «Şərəfnamə» və «İqbalnamə»."
+   },
+   {
+    "question": "Nizami «Xəmsə»ni hansı dildə yazmışdır?",
+    "options": [
+     "Ərəb",
+     "Türk",
+     "Fars",
+     "Yunan"
+    ],
+    "correct_index": 2,
+    "explanation": "Nizami poemalarını o dövrdə poeziyada geniş yayılmış fars dilində yazmışdır."
+   },
+   {
+    "question": "Nizami Gəncəvi hansı əsrdə yaşayıb-yaratmışdır?",
+    "options": [
+     "X əsr",
+     "XIV əsr",
+     "XVI əsr",
+     "XII əsr"
+    ],
+    "correct_index": 3,
+    "explanation": "Nizami 1141-ci ildə Gəncədə doğulmuş, XII əsrdə yaşamışdır."
+   }
+  ]
+ },
+ {
+  "title": "Qısa vurma düsturları",
+  "language": "az",
+  "subject": "Riyaziyyat",
+  "grade": 7,
+  "difficulty": "Çətin",
+  "time_seconds": 560,
+  "questions": [
+   {
+    "question": "(2x + 3y)² ifadəsini çoxhədli şəklində yazın.",
+    "options": [
+     "4x² + 9y²",
+     "4x² + 6xy + 9y²",
+     "4x² + 12xy + 9y²",
+     "2x² + 12xy + 3y²"
+    ],
+    "correct_index": 2,
+    "explanation": "(a + b)² = a² + 2ab + b²: 4x² + 2·2x·3y + 9y² = 4x² + 12xy + 9y²."
+   },
+   {
+    "question": "(3a − 5)² nəyə bərabərdir?",
+    "options": [
+     "9a² − 30a + 25",
+     "9a² − 15a + 25",
+     "9a² − 25",
+     "9a² + 30a + 25"
+    ],
+    "correct_index": 0,
+    "explanation": "9a² − 2·3a·5 + 25 = 9a² − 30a + 25."
+   },
+   {
+    "question": "(0,5m − 2n)(0,5m + 2n) hasilini tapın.",
+    "options": [
+     "0,25m² + 4n²",
+     "0,25m² − 2n²",
+     "m² − 4n²",
+     "0,25m² − 4n²"
+    ],
+    "correct_index": 3,
+    "explanation": "Kvadratlar fərqi: (0,5m)² − (2n)² = 0,25m² − 4n²."
+   },
+   {
+    "question": "101² − 99² ifadəsinin qiyməti nədir?",
+    "options": [
+     "2",
+     "400",
+     "200",
+     "4"
+    ],
+    "correct_index": 1,
+    "explanation": "(101 − 99)(101 + 99) = 2 · 200 = 400."
+   },
+   {
+    "question": "(a − b)² − (a + b)² ifadəsini sadələşdirin.",
+    "options": [
+     "−4ab",
+     "−2b²",
+     "4ab",
+     "0"
+    ],
+    "correct_index": 0,
+    "explanation": "(a² − 2ab + b²) − (a² + 2ab + b²) = −4ab."
+   },
+   {
+    "question": "(a + 2)³ ifadəsini çoxhədli şəklində yazın.",
+    "options": [
+     "a³ + 8",
+     "a³ + 6a² + 6a + 8",
+     "a³ + 2a² + 4a + 8",
+     "a³ + 6a² + 12a + 8"
+    ],
+    "correct_index": 3,
+    "explanation": "(a + b)³ = a³ + 3a²b + 3ab² + b³: a³ + 6a² + 12a + 8."
+   },
+   {
+    "question": "x³ − 27 ifadəsini vuruqlara ayırın.",
+    "options": [
+     "(x − 3)(x² − 3x + 9)",
+     "(x − 3)(x² + 3x + 9)",
+     "(x − 3)(x² + 6x + 9)",
+     "(x + 3)(x² − 3x + 9)"
+    ],
+    "correct_index": 1,
+    "explanation": "Kublar fərqi: a³ − b³ = (a − b)(a² + ab + b²), b = 3."
+   },
+   {
+    "question": "8a³ + 1 ifadəsini vuruqlara ayırın.",
+    "options": [
+     "(2a + 1)(4a² + 2a + 1)",
+     "(2a − 1)(4a² + 2a + 1)",
+     "(2a + 1)(4a² − 2a + 1)",
+     "(8a + 1)(a² − a + 1)"
+    ],
+    "correct_index": 2,
+    "explanation": "Kublar cəmi: (2a)³ + 1³ = (2a + 1)(4a² − 2a + 1)."
+   },
+   {
+    "question": "a + b = 7 və ab = 10 olarsa, a² + b² neçədir?",
+    "options": [
+     "49",
+     "29",
+     "39",
+     "69"
+    ],
+    "correct_index": 1,
+    "explanation": "a² + b² = (a + b)² − 2ab = 49 − 20 = 29."
+   },
+   {
+    "question": "x + 1/x = 5 olarsa, x² + 1/x² neçədir?",
+    "options": [
+     "25",
+     "27",
+     "23",
+     "10"
+    ],
+    "correct_index": 2,
+    "explanation": "(x + 1/x)² = x² + 2 + 1/x², deməli 25 − 2 = 23."
+   },
+   {
+    "question": "25x² − 20xy + 4y² ifadəsini vuruqlara ayırın.",
+    "options": [
+     "(5x − 2y)²",
+     "(5x + 2y)²",
+     "(5x − 4y)²",
+     "(25x − 4y)²"
+    ],
+    "correct_index": 0,
+    "explanation": "25x² − 2·5x·2y + 4y² = (5x − 2y)²."
+   },
+   {
+    "question": "k > 0 olduqda 9x² + kx + 16 ifadəsi tam kvadrat olarsa, k neçədir?",
+    "options": [
+     "12",
+     "48",
+     "4",
+     "24"
+    ],
+    "correct_index": 3,
+    "explanation": "9x² + kx + 16 = (3x + 4)² olmalıdır, onda k = 2·3·4 = 24."
+   },
+   {
+    "question": "(x + 3)² − (x − 3)² = 24 tənliyini həll edin.",
+    "options": [
+     "x = 4",
+     "x = 1",
+     "x = 2",
+     "x = 3"
+    ],
+    "correct_index": 2,
+    "explanation": "Sol tərəf 12x-ə bərabərdir: 12x = 24, x = 2."
+   },
+   {
+    "question": "68² − 2·68·18 + 18² ifadəsinin qiyməti nədir?",
+    "options": [
+     "2500",
+     "7396",
+     "3600",
+     "2400"
+    ],
+    "correct_index": 0,
+    "explanation": "Bu, (68 − 18)² = 50² = 2500-dür."
+   }
+  ]
+ },
+ {
+  "title": "The Industrial Revolution",
+  "language": "en",
+  "subject": "History",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 400,
+  "questions": [
+   {
+    "question": "In which country did the Industrial Revolution begin?",
+    "options": [
+     "France",
+     "Great Britain",
+     "Germany",
+     "United States"
+    ],
+    "correct_index": 1,
+    "explanation": "It began in Great Britain, which had coal, iron, capital and a large empire for trade."
+   },
+   {
+    "question": "In which century did the Industrial Revolution begin in Britain?",
+    "options": [
+     "18th century",
+     "16th century",
+     "17th century",
+     "19th century"
+    ],
+    "correct_index": 0,
+    "explanation": "It started around the 1760s, in the second half of the 18th century."
+   },
+   {
+    "question": "Who greatly improved the steam engine in the 1760s–70s, making it much more efficient?",
+    "options": [
+     "Thomas Newcomen",
+     "George Stephenson",
+     "Richard Arkwright",
+     "James Watt"
+    ],
+    "correct_index": 3,
+    "explanation": "James Watt added a separate condenser, which saved a lot of fuel compared with Newcomen's engine."
+   },
+   {
+    "question": "Who invented the spinning jenny in about 1764?",
+    "options": [
+     "Samuel Crompton",
+     "Edmund Cartwright",
+     "James Hargreaves",
+     "John Kay"
+    ],
+    "correct_index": 2,
+    "explanation": "James Hargreaves' spinning jenny let one worker spin several threads at once."
+   },
+   {
+    "question": "Which industry was the first to be mechanised on a large scale?",
+    "options": [
+     "Cotton textiles",
+     "Steel shipbuilding",
+     "Oil refining",
+     "Railway engineering"
+    ],
+    "correct_index": 0,
+    "explanation": "Machines such as the spinning jenny and water frame transformed cotton textiles first."
+   },
+   {
+    "question": "What did Britain's Factory Act of 1833 mainly do?",
+    "options": [
+     "Gave all workers the vote",
+     "Set a national minimum wage",
+     "Restricted child labour in textile mills",
+     "Nationalised the coal mines"
+    ],
+    "correct_index": 2,
+    "explanation": "It banned children under 9 from textile factories and limited the hours of older children."
+   },
+   {
+    "question": "Which fuel powered most steam engines and iron furnaces of the period?",
+    "options": [
+     "Oil",
+     "Coal",
+     "Natural gas",
+     "Wood"
+    ],
+    "correct_index": 1,
+    "explanation": "Coal (and coke made from it) was the main fuel of the Industrial Revolution."
+   },
+   {
+    "question": "Abraham Darby's breakthrough in 1709 was smelting iron using…",
+    "options": [
+     "charcoal",
+     "peat",
+     "oil",
+     "coke"
+    ],
+    "correct_index": 3,
+    "explanation": "Using coke instead of charcoal allowed cheaper iron production on a large scale."
+   },
+   {
+    "question": "Why is the Stockton and Darlington Railway (1825) famous?",
+    "options": [
+     "First underground railway",
+     "First electric tramway",
+     "First railway in North America",
+     "First public steam railway"
+    ],
+    "correct_index": 3,
+    "explanation": "It was the first public railway to use steam locomotives."
+   },
+   {
+    "question": "Who built the steam locomotive Rocket in 1829?",
+    "options": [
+     "Richard Trevithick",
+     "George and Robert Stephenson",
+     "Isambard Kingdom Brunel",
+     "Thomas Telford"
+    ],
+    "correct_index": 1,
+    "explanation": "The Stephensons' Rocket won the Rainhill Trials and was used on the Liverpool–Manchester line."
+   },
+   {
+    "question": "What is the movement of people from the countryside into towns and cities called?",
+    "options": [
+     "Urbanisation",
+     "Enclosure",
+     "Colonisation",
+     "Industrial action"
+    ],
+    "correct_index": 0,
+    "explanation": "Urbanisation is the growth of towns as people move there, often to work in factories."
+   },
+   {
+    "question": "Who were the Luddites?",
+    "options": [
+     "Campaigners for women's votes",
+     "The first canal builders",
+     "Workers who smashed machines",
+     "Founders of the first bank"
+    ],
+    "correct_index": 2,
+    "explanation": "Luddites broke textile machines they feared would take away their jobs (1811–1816)."
+   },
+   {
+    "question": "How did the enclosure of farmland help the Industrial Revolution?",
+    "options": [
+     "It created new colonies",
+     "It lowered factory taxes",
+     "It pushed farm workers into towns",
+     "It banned cloth imports"
+    ],
+    "correct_index": 2,
+    "explanation": "Enclosure left many rural labourers without land, so they moved to towns to work in factories."
+   },
+   {
+    "question": "Which invention developed by Samuel Morse let messages travel quickly over long distances?",
+    "options": [
+     "The telephone",
+     "The radio",
+     "The typewriter",
+     "The electric telegraph"
+    ],
+    "correct_index": 3,
+    "explanation": "Morse developed an electric telegraph and Morse code in the 1830s–40s."
+   },
+   {
+    "question": "Henry Bessemer's process of 1856 made it cheap to mass-produce…",
+    "options": [
+     "steel",
+     "glass",
+     "cotton",
+     "paper"
+    ],
+    "correct_index": 0,
+    "explanation": "The Bessemer process blew air through molten iron to make steel quickly and cheaply."
+   },
+   {
+    "question": "The Bridgewater Canal (1761) was built mainly to carry what to Manchester?",
+    "options": [
+     "Wool",
+     "Coal",
+     "Grain",
+     "Timber"
+    ],
+    "correct_index": 1,
+    "explanation": "It carried coal from the Duke of Bridgewater's mines at Worsley, halving its price in Manchester."
+   }
+  ]
+ },
+ {
+  "title": "Waves and Sound",
+  "language": "en",
+  "subject": "Physics",
+  "grade": 8,
+  "difficulty": "Asan",
+  "time_seconds": 160,
+  "questions": [
+   {
+    "question": "What type of wave is a sound wave?",
+    "options": [
+     "Longitudinal",
+     "Transverse",
+     "Electromagnetic",
+     "Surface"
+    ],
+    "correct_index": 0,
+    "explanation": "In sound waves particles vibrate back and forth in the same direction the wave travels."
+   },
+   {
+    "question": "Sound cannot travel through…",
+    "options": [
+     "water",
+     "steel",
+     "a vacuum",
+     "air"
+    ],
+    "correct_index": 2,
+    "explanation": "Sound needs particles to vibrate, and a vacuum has none."
+   },
+   {
+    "question": "The pitch of a sound depends mainly on its…",
+    "options": [
+     "amplitude",
+     "frequency",
+     "speed",
+     "direction"
+    ],
+    "correct_index": 1,
+    "explanation": "Higher frequency means a higher pitch."
+   },
+   {
+    "question": "In which unit is frequency measured?",
+    "options": [
+     "Decibels",
+     "Metres",
+     "Seconds",
+     "Hertz"
+    ],
+    "correct_index": 3,
+    "explanation": "Frequency is measured in hertz (Hz), the number of waves per second."
+   },
+   {
+    "question": "A wave has a frequency of 50 Hz and a wavelength of 4 m. What is its speed?",
+    "options": [
+     "12.5 m/s",
+     "54 m/s",
+     "200 m/s",
+     "46 m/s"
+    ],
+    "correct_index": 2,
+    "explanation": "v = f × λ = 50 × 4 = 200 m/s."
+   },
+   {
+    "question": "What happens to a sound when its amplitude increases?",
+    "options": [
+     "It gets higher",
+     "It gets lower",
+     "It travels faster",
+     "It gets louder"
+    ],
+    "correct_index": 3,
+    "explanation": "Amplitude relates to the energy of the wave; a bigger amplitude gives a louder sound."
+   },
+   {
+    "question": "An echo is caused by sound being…",
+    "options": [
+     "refracted",
+     "reflected",
+     "absorbed",
+     "diffracted"
+    ],
+    "correct_index": 1,
+    "explanation": "An echo is sound that bounces back (reflects) off a hard surface."
+   },
+   {
+    "question": "What is the approximate speed of sound in air at room temperature?",
+    "options": [
+     "About 340 m/s",
+     "About 3,000 m/s",
+     "About 30 m/s",
+     "About 300,000 km/s"
+    ],
+    "correct_index": 0,
+    "explanation": "Sound travels at roughly 340 m/s in air at about 20 °C."
+   }
+  ]
+ },
+ {
+  "title": "Simultaneous Equations",
+  "language": "en",
+  "subject": "Mathematics",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 680,
+  "questions": [
+   {
+    "question": "Solve: x + y = 10 and x − y = 4.",
+    "options": [
+     "x = 6, y = 4",
+     "x = 3, y = 7",
+     "x = 7, y = 3",
+     "x = 8, y = 2"
+    ],
+    "correct_index": 2,
+    "explanation": "Adding gives 2x = 14, so x = 7 and y = 10 − 7 = 3."
+   },
+   {
+    "question": "Solve: 2x + 3y = 12 and x − y = 1.",
+    "options": [
+     "x = 3, y = 2",
+     "x = 2, y = 3",
+     "x = 4, y = 1",
+     "x = 0, y = 4"
+    ],
+    "correct_index": 0,
+    "explanation": "x = y + 1, so 2(y + 1) + 3y = 12, 5y = 10, y = 2 and x = 3."
+   },
+   {
+    "question": "Solve: 3x + 2y = 16 and 5x − 2y = 0.",
+    "options": [
+     "x = 5, y = 2",
+     "x = 2, y = −5",
+     "x = 4, y = 2",
+     "x = 2, y = 5"
+    ],
+    "correct_index": 3,
+    "explanation": "Adding gives 8x = 16, so x = 2; then 6 + 2y = 16 gives y = 5."
+   },
+   {
+    "question": "Solve: 4x − 3y = 1 and 2x + y = 13.",
+    "options": [
+     "x = 5, y = 3",
+     "x = 4, y = 5",
+     "x = 3, y = 7",
+     "x = 4, y = −5"
+    ],
+    "correct_index": 1,
+    "explanation": "y = 13 − 2x, so 4x − 39 + 6x = 1, 10x = 40, x = 4 and y = 5."
+   },
+   {
+    "question": "Where do the lines y = 2x − 1 and y = −x + 8 intersect?",
+    "options": [
+     "(5, 3)",
+     "(3, 5)",
+     "(−3, −7)",
+     "(2, 6)"
+    ],
+    "correct_index": 1,
+    "explanation": "2x − 1 = −x + 8 gives 3x = 9, x = 3 and y = 2·3 − 1 = 5."
+   },
+   {
+    "question": "Two numbers add up to 38 and differ by 12. What is the larger number?",
+    "options": [
+     "13",
+     "26",
+     "19",
+     "25"
+    ],
+    "correct_index": 3,
+    "explanation": "x + y = 38 and x − y = 12 give 2x = 50, so x = 25 (the other is 13)."
+   },
+   {
+    "question": "3 pens and 2 notebooks cost $13; 2 pens and 3 notebooks cost $17. How much is one notebook?",
+    "options": [
+     "$5",
+     "$4",
+     "$1",
+     "$6"
+    ],
+    "correct_index": 0,
+    "explanation": "Adding: 5(p + n) = 30, so p + n = 6; subtracting: n − p = 4, so n = 5 (and p = 1)."
+   },
+   {
+    "question": "Adult tickets cost $8 and child tickets $5. 20 tickets were sold for $139. How many were adult tickets?",
+    "options": [
+     "7",
+     "12",
+     "13",
+     "15"
+    ],
+    "correct_index": 2,
+    "explanation": "a + c = 20 and 8a + 5c = 139: 8a + 100 − 5a = 139, so 3a = 39 and a = 13."
+   },
+   {
+    "question": "For which k does the system 2x + 3y = 5 and 4x + ky = 7 have no solution?",
+    "options": [
+     "3",
+     "−6",
+     "12",
+     "6"
+    ],
+    "correct_index": 3,
+    "explanation": "No solution when the lines are parallel: 2/4 = 3/k gives k = 6, and 5/7 ≠ 1/2, so they do not coincide."
+   },
+   {
+    "question": "How many solutions does the system x + 2y = 4 and 3x + 6y = 12 have?",
+    "options": [
+     "None",
+     "Exactly one",
+     "Infinitely many",
+     "Exactly two"
+    ],
+    "correct_index": 2,
+    "explanation": "The second equation is 3 times the first, so both describe the same line."
+   },
+   {
+    "question": "Solve: y = x² and y = x + 2.",
+    "options": [
+     "(2, 4) and (−1, 1)",
+     "(−2, 4) and (1, 1)",
+     "(2, 4) and (1, 3)",
+     "(−2, 0) and (1, 3)"
+    ],
+    "correct_index": 0,
+    "explanation": "x² = x + 2 gives (x − 2)(x + 1) = 0, so x = 2, y = 4 or x = −1, y = 1."
+   },
+   {
+    "question": "If x + y = 7 and xy = 12, what is x² + y²?",
+    "options": [
+     "37",
+     "25",
+     "49",
+     "24"
+    ],
+    "correct_index": 1,
+    "explanation": "x² + y² = (x + y)² − 2xy = 49 − 24 = 25."
+   },
+   {
+    "question": "If x/2 + y/3 = 4 and x − y = 3, what is x + y?",
+    "options": [
+     "8",
+     "10",
+     "9",
+     "12"
+    ],
+    "correct_index": 2,
+    "explanation": "×6: 3x + 2y = 24; with x = y + 3: 5y + 9 = 24, y = 3, x = 6, so x + y = 9."
+   },
+   {
+    "question": "A two-digit number's digits add up to 9. Swapping the digits increases it by 27. What is the number?",
+    "options": [
+     "63",
+     "45",
+     "27",
+     "36"
+    ],
+    "correct_index": 3,
+    "explanation": "a + b = 9 and 9(b − a) = 27 give b − a = 3, so a = 3, b = 6: the number is 36 (63 − 36 = 27)."
+   },
+   {
+    "question": "A parent is 4 times as old as their child. In 20 years the parent will be twice as old. How old is the child now?",
+    "options": [
+     "5",
+     "10",
+     "15",
+     "20"
+    ],
+    "correct_index": 1,
+    "explanation": "4c + 20 = 2(c + 20) gives 2c = 20, so c = 10 (parent 40; in 20 years 60 and 30)."
+   },
+   {
+    "question": "Solve: x + y + z = 6, x − y = 1 and y − z = 1. What is x?",
+    "options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "correct_index": 0,
+    "explanation": "x = y + 1 and z = y − 1, so 3y = 6, y = 2, x = 3 (z = 1)."
+   },
+   {
+    "question": "To eliminate y from 3x + 4y = 10 and 5x − 6y = 4, multiply the first by 3 and the second by what, then add?",
+    "options": [
+     "3",
+     "4",
+     "2",
+     "6"
+    ],
+    "correct_index": 2,
+    "explanation": "3·4y = 12y and 2·(−6y) = −12y cancel: 9x + 10x = 30 + 8, so x = 2."
+   }
+  ]
+ },
+ {
+  "title": "La Gaule romaine",
+  "language": "fr",
+  "subject": "Histoire",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 140,
+  "questions": [
+   {
+    "question": "En quelle année Jules César remporte-t-il la bataille d'Alésia ?",
+    "options": [
+     "753 av. J.-C.",
+     "52 av. J.-C.",
+     "44 av. J.-C.",
+     "212 apr. J.-C."
+    ],
+    "correct_index": 1,
+    "explanation": "En 52 av. J.-C., César assiège Alésia et oblige les Gaulois à se rendre."
+   },
+   {
+    "question": "Quel chef gaulois se rend à Jules César après le siège d'Alésia ?",
+    "options": [
+     "Vercingétorix",
+     "Clovis",
+     "Charlemagne",
+     "Brennus"
+    ],
+    "correct_index": 0,
+    "explanation": "Vercingétorix, chef des Arvernes, dirige la révolte gauloise puis se rend à César à Alésia."
+   },
+   {
+    "question": "Quelle langue se diffuse en Gaule avec la romanisation ?",
+    "options": [
+     "Le grec",
+     "L'anglais",
+     "Le gaulois",
+     "Le latin"
+    ],
+    "correct_index": 3,
+    "explanation": "Les Romains apportent le latin, langue de l'administration ; le français en est issu."
+   },
+   {
+    "question": "Qu'est-ce que le pont du Gard ?",
+    "options": [
+     "Un amphithéâtre romain",
+     "Un temple romain",
+     "Un aqueduc romain",
+     "Un arc de triomphe"
+    ],
+    "correct_index": 2,
+    "explanation": "Le pont du Gard est un pont-aqueduc qui transportait l'eau jusqu'à la ville de Nîmes."
+   },
+   {
+    "question": "Quelle ville gallo-romaine s'appelait Lugdunum ?",
+    "options": [
+     "Paris",
+     "Lyon",
+     "Nîmes",
+     "Marseille"
+    ],
+    "correct_index": 1,
+    "explanation": "Lugdunum est l'actuelle Lyon ; Paris s'appelait Lutèce et Nîmes Nemausus."
+   },
+   {
+    "question": "Que décide l'empereur Caracalla en 212 ?",
+    "options": [
+     "Interdire le latin en Gaule",
+     "Abolir l'esclavage dans l'Empire",
+     "Partager l'Empire en deux parties",
+     "Donner la citoyenneté à tous les hommes libres"
+    ],
+    "correct_index": 3,
+    "explanation": "Par l'édit de Caracalla (212), tous les hommes libres de l'Empire deviennent citoyens romains."
+   },
+   {
+    "question": "Dans quel monument assistait-on aux combats de gladiateurs ?",
+    "options": [
+     "L'amphithéâtre",
+     "Le théâtre",
+     "Les thermes",
+     "Le forum"
+    ],
+    "correct_index": 0,
+    "explanation": "Les combats de gladiateurs avaient lieu dans l'amphithéâtre, comme les arènes de Nîmes."
+   }
+  ]
+ },
+ {
+  "title": "Les figures de style",
+  "language": "fr",
+  "subject": "Français",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 275,
+  "questions": [
+   {
+    "question": "« Cet homme est un lion. » Quelle figure de style est employée ?",
+    "options": [
+     "Une métaphore",
+     "Une comparaison",
+     "Une personnification",
+     "Une hyperbole"
+    ],
+    "correct_index": 0,
+    "explanation": "On rapproche l'homme et le lion sans outil de comparaison : c'est une métaphore."
+   },
+   {
+    "question": "« Ses yeux brillaient comme des étoiles. » Quelle figure de style ?",
+    "options": [
+     "Une métaphore",
+     "Une personnification",
+     "Une comparaison",
+     "Une hyperbole"
+    ],
+    "correct_index": 2,
+    "explanation": "Le rapprochement se fait avec un outil de comparaison, « comme » : c'est une comparaison."
+   },
+   {
+    "question": "« Le vent hurlait dans la nuit. » Quelle figure de style ?",
+    "options": [
+     "Une allitération",
+     "Une personnification",
+     "Une métonymie",
+     "Une litote"
+    ],
+    "correct_index": 1,
+    "explanation": "Le vent reçoit une action humaine (hurler) : c'est une personnification."
+   },
+   {
+    "question": "« Je te l'ai répété mille fois ! » Quelle figure de style ?",
+    "options": [
+     "Une litote",
+     "Une anaphore",
+     "Un euphémisme",
+     "Une hyperbole"
+    ],
+    "correct_index": 3,
+    "explanation": "L'exagération volontaire (« mille fois ») pour insister est une hyperbole."
+   },
+   {
+    "question": "« Va, je ne te hais point » (Corneille). Quelle figure de style ?",
+    "options": [
+     "Une litote",
+     "Un euphémisme",
+     "Une antithèse",
+     "Un oxymore"
+    ],
+    "correct_index": 0,
+    "explanation": "Chimène dit moins pour faire entendre plus (« je t'aime ») : c'est une litote."
+   },
+   {
+    "question": "« Son grand-père nous a quittés l'an dernier. » Quelle figure ?",
+    "options": [
+     "Une litote",
+     "Une hyperbole",
+     "Un euphémisme",
+     "Une antithèse"
+    ],
+    "correct_index": 2,
+    "explanation": "« Nous a quittés » adoucit une réalité pénible (la mort) : c'est un euphémisme."
+   },
+   {
+    "question": "« Cette obscure clarté qui tombe des étoiles » (Corneille). Quelle figure ?",
+    "options": [
+     "Une antithèse",
+     "Un chiasme",
+     "Une comparaison",
+     "Un oxymore"
+    ],
+    "correct_index": 3,
+    "explanation": "Deux mots de sens opposé sont unis dans un même groupe (« obscure clarté ») : c'est un oxymore."
+   },
+   {
+    "question": "« Je vis, je meurs ; je me brûle et me noie » (Louise Labé). Quelle figure ?",
+    "options": [
+     "Un oxymore",
+     "Une antithèse",
+     "Une gradation",
+     "Une périphrase"
+    ],
+    "correct_index": 1,
+    "explanation": "Des idées opposées (vivre/mourir, brûler/noyer) sont placées en parallèle dans la phrase : c'est une antithèse."
+   },
+   {
+    "question": "Comment appelle-t-on la répétition d'un mot en début de vers ou de phrase ?",
+    "options": [
+     "Une anaphore",
+     "Une allitération",
+     "Un chiasme",
+     "Une gradation"
+    ],
+    "correct_index": 0,
+    "explanation": "L'anaphore répète un même mot ou groupe de mots au début de plusieurs vers ou phrases."
+   },
+   {
+    "question": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine). Quelle figure ?",
+    "options": [
+     "Une assonance",
+     "Une anaphore",
+     "Une onomatopée",
+     "Une allitération"
+    ],
+    "correct_index": 3,
+    "explanation": "La répétition du son consonne [s] imite le sifflement des serpents : c'est une allitération."
+   },
+   {
+    "question": "Désigner Paris par « la Ville Lumière » est :",
+    "options": [
+     "Une métonymie",
+     "Une périphrase",
+     "Une litote",
+     "Un euphémisme"
+    ],
+    "correct_index": 1,
+    "explanation": "On remplace le nom de Paris par une expression plus longue qui le caractérise : c'est une périphrase."
+   }
+  ]
+ },
+ {
+  "title": "La Ve République et ses institutions",
+  "language": "fr",
+  "subject": "EMC",
+  "grade": 11,
+  "difficulty": "Çətin",
+  "time_seconds": 400,
+  "questions": [
+   {
+    "question": "Quelle est la date de la Constitution de la Ve République ?",
+    "options": [
+     "13 mai 1958",
+     "8 janvier 1959",
+     "4 octobre 1958",
+     "1er juin 1958"
+    ],
+    "correct_index": 2,
+    "explanation": "Approuvée par référendum le 28 septembre 1958, la Constitution est promulguée le 4 octobre 1958."
+   },
+   {
+    "question": "En quelle année est adoptée l'élection du président au suffrage universel direct ?",
+    "options": [
+     "1958",
+     "1962",
+     "1965",
+     "1969"
+    ],
+    "correct_index": 1,
+    "explanation": "Le référendum d'octobre 1962 l'adopte ; la première élection de ce type a lieu en 1965."
+   },
+   {
+    "question": "Depuis quelle élection présidentielle le mandat du président dure-t-il cinq ans ?",
+    "options": [
+     "2002",
+     "1995",
+     "2007",
+     "1988"
+    ],
+    "correct_index": 0,
+    "explanation": "Le quinquennat est adopté par référendum en 2000 et s'applique dès l'élection de 2002."
+   },
+   {
+    "question": "Que permet l'article 49, alinéa 3, de la Constitution ?",
+    "options": [
+     "Dissoudre l'Assemblée nationale",
+     "Exercer des pouvoirs exceptionnels",
+     "Soumettre un texte au référendum",
+     "Adopter un texte sans vote, sauf censure"
+    ],
+    "correct_index": 3,
+    "explanation": "Le gouvernement engage sa responsabilité : le texte est adopté sauf si une motion de censure est votée."
+   },
+   {
+    "question": "Quel article permet au président de dissoudre l'Assemblée nationale ?",
+    "options": [
+     "L'article 12",
+     "L'article 16",
+     "L'article 49",
+     "L'article 89"
+    ],
+    "correct_index": 0,
+    "explanation": "L'article 12 donne au président le droit de dissolution ; l'article 16 concerne les pouvoirs exceptionnels."
+   },
+   {
+    "question": "Combien de membres nommés compte le Conseil constitutionnel ?",
+    "options": [
+     "12",
+     "15",
+     "9",
+     "7"
+    ],
+    "correct_index": 2,
+    "explanation": "Neuf membres sont nommés pour neuf ans (trois par le président et trois par chaque président d'assemblée)."
+   },
+   {
+    "question": "Comment les sénateurs sont-ils élus ?",
+    "options": [
+     "Au suffrage indirect, pour six ans",
+     "Au suffrage direct, pour cinq ans",
+     "Nommés par le président, pour neuf ans",
+     "Au suffrage direct, pour six ans"
+    ],
+    "correct_index": 0,
+    "explanation": "Les sénateurs sont élus pour six ans par des grands électeurs, surtout des élus locaux."
+   },
+   {
+    "question": "Quelle fut la première cohabitation de la Ve République ?",
+    "options": [
+     "Mitterrand et Balladur (1993-1995)",
+     "Mitterrand et Chirac (1986-1988)",
+     "Chirac et Jospin (1997-2002)",
+     "De Gaulle et Pompidou (1962-1968)"
+    ],
+    "correct_index": 1,
+    "explanation": "En 1986, la droite gagne les législatives : le président Mitterrand nomme Jacques Chirac Premier ministre."
+   },
+   {
+    "question": "Sans référendum, le Congrès adopte une révision constitutionnelle à la majorité :",
+    "options": [
+     "absolue",
+     "des deux tiers",
+     "simple",
+     "des trois cinquièmes"
+    ],
+    "correct_index": 3,
+    "explanation": "Selon l'article 89, le Congrès doit réunir les trois cinquièmes des suffrages exprimés."
+   },
+   {
+    "question": "Depuis la révision de 2008, quel mécanisme permet à un justiciable de contester une loi ?",
+    "options": [
+     "La motion de censure",
+     "Le référendum d'initiative partagée",
+     "La question prioritaire de constitutionnalité",
+     "La saisine du Conseil d'État"
+    ],
+    "correct_index": 2,
+    "explanation": "La QPC, en vigueur depuis 2010, permet de demander au Conseil constitutionnel si une loi respecte les droits garantis."
+   }
+  ]
+ },
+ {
+  "title": "Фонетика: звуки и буквы",
+  "language": "ru",
+  "subject": "Русский язык",
+  "grade": 5,
+  "difficulty": "Asan",
+  "time_seconds": 240,
+  "questions": [
+   {
+    "question": "Сколько букв в русском алфавите?",
+    "options": [
+     "32",
+     "31",
+     "36",
+     "33"
+    ],
+    "correct_index": 3,
+    "explanation": "В современном русском алфавите 33 буквы."
+   },
+   {
+    "question": "Сколько гласных звуков в русском языке?",
+    "options": [
+     "10",
+     "6",
+     "5",
+     "9"
+    ],
+    "correct_index": 1,
+    "explanation": "Гласных звуков шесть: [а], [о], [у], [ы], [и], [э]; а гласных букв — десять."
+   },
+   {
+    "question": "Какие буквы не обозначают звуков?",
+    "options": [
+     "Ь и Ъ",
+     "Й и Щ",
+     "Е и Ё",
+     "Ы и Э"
+    ],
+    "correct_index": 0,
+    "explanation": "Мягкий и твёрдый знаки звуков не обозначают, они лишь показывают мягкость или разделяют."
+   },
+   {
+    "question": "В каком слове звуков больше, чем букв?",
+    "options": [
+     "конь",
+     "съел",
+     "ёлка",
+     "письмо"
+    ],
+    "correct_index": 2,
+    "explanation": "«Ёлка» — 4 буквы, 5 звуков [й'олка]: буква «ё» в начале слова даёт два звука."
+   },
+   {
+    "question": "Какие согласные всегда твёрдые?",
+    "options": [
+     "[ж], [ш], [ц]",
+     "[ч'], [щ'], [й']",
+     "[б], [п], [т]",
+     "[л], [м], [н]"
+    ],
+    "correct_index": 0,
+    "explanation": "Звуки [ж], [ш], [ц] в русском языке всегда твёрдые."
+   },
+   {
+    "question": "Какой звук слышится на конце слова «дуб»?",
+    "options": [
+     "[б]",
+     "[б']",
+     "[п']",
+     "[п]"
+    ],
+    "correct_index": 3,
+    "explanation": "На конце слова звонкий согласный оглушается: «дуб» произносится [дуп]."
+   },
+   {
+    "question": "Какая пара — пара согласных по звонкости-глухости?",
+    "options": [
+     "[м] — [н]",
+     "[б] — [п]",
+     "[р] — [л]",
+     "[ч'] — [щ']"
+    ],
+    "correct_index": 1,
+    "explanation": "[б] и [п] различаются только звонкостью и глухостью, поэтому образуют пару."
+   },
+   {
+    "question": "Сколько слогов в слове «библиотека»?",
+    "options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "correct_index": 2,
+    "explanation": "Сколько в слове гласных, столько и слогов: би-бли-о-те-ка — 5."
+   },
+   {
+    "question": "В каком слове ударение выделено правильно?",
+    "options": [
+     "тортЫ",
+     "звонИт",
+     "щАвель",
+     "катАлог"
+    ],
+    "correct_index": 1,
+    "explanation": "Правильно: звонИт, тОрты, щавЕль, каталОг."
+   },
+   {
+    "question": "В каком слове буква «я» обозначает два звука?",
+    "options": [
+     "яма",
+     "мяч",
+     "пятно",
+     "тётя"
+    ],
+    "correct_index": 0,
+    "explanation": "В начале слова «я» обозначает два звука [й'а]; после согласного — один звук и мягкость согласного."
+   },
+   {
+    "question": "Какими скобками обозначают транскрипцию?",
+    "options": [
+     "Круглыми ( )",
+     "Фигурными { }",
+     "Угловыми < >",
+     "Квадратными [ ]"
+    ],
+    "correct_index": 3,
+    "explanation": "Звуки и транскрипцию записывают в квадратных скобках, например [дуп]."
+   },
+   {
+    "question": "Как называется раздел науки о языке, изучающий звуки речи?",
+    "options": [
+     "Графика",
+     "Орфография",
+     "Фонетика",
+     "Морфология"
+    ],
+    "correct_index": 2,
+    "explanation": "Фонетика изучает звуки речи; графика — буквы и алфавит."
+   }
+  ]
+ },
+ {
+  "title": "Киевская Русь",
+  "language": "ru",
+  "subject": "История",
+  "grade": 6,
+  "difficulty": "Orta",
+  "time_seconds": 275,
+  "questions": [
+   {
+    "question": "В каком году, по летописи, Рюрик был призван в Новгород?",
+    "options": [
+     "882",
+     "862",
+     "988",
+     "1054"
+    ],
+    "correct_index": 1,
+    "explanation": "«Повесть временных лет» относит призвание варягов во главе с Рюриком к 862 году."
+   },
+   {
+    "question": "Какой князь в 882 году объединил Новгород и Киев?",
+    "options": [
+     "Игорь",
+     "Святослав",
+     "Рюрик",
+     "Олег"
+    ],
+    "correct_index": 3,
+    "explanation": "Князь Олег захватил Киев в 882 году и сделал его столицей объединённого государства."
+   },
+   {
+    "question": "Какую реформу провела княгиня Ольга?",
+    "options": [
+     "Установила уроки и погосты",
+     "Составила Русскую Правду",
+     "Крестила всю Русь",
+     "Основала Новгород"
+    ],
+    "correct_index": 0,
+    "explanation": "После гибели Игоря Ольга установила уроки (размер дани) и погосты (места её сбора)."
+   },
+   {
+    "question": "Какой князь крестил Русь в 988 году?",
+    "options": [
+     "Ярослав Мудрый",
+     "Святослав Игоревич",
+     "Владимир Святославич",
+     "Олег Вещий"
+    ],
+    "correct_index": 2,
+    "explanation": "Князь Владимир Святославич принял христианство из Византии в 988 году."
+   },
+   {
+    "question": "Как называется первый письменный свод законов Руси?",
+    "options": [
+     "Судебник",
+     "Соборное уложение",
+     "Повесть временных лет",
+     "Русская Правда"
+    ],
+    "correct_index": 3,
+    "explanation": "Русская Правда начала складываться при Ярославе Мудром; Судебник и Уложение появились гораздо позже."
+   },
+   {
+    "question": "При каком князе построен Софийский собор в Киеве?",
+    "options": [
+     "Ярослав Мудрый",
+     "Владимир Мономах",
+     "Олег Вещий",
+     "Игорь Старый"
+    ],
+    "correct_index": 0,
+    "explanation": "Софийский собор в Киеве возведён при Ярославе Мудром в XI веке."
+   },
+   {
+    "question": "Кто считается автором «Повести временных лет»?",
+    "options": [
+     "Митрополит Иларион",
+     "Монах Нестор",
+     "Кирилл",
+     "Мефодий"
+    ],
+    "correct_index": 1,
+    "explanation": "Летопись около 1113 года составил монах Киево-Печерского монастыря Нестор."
+   },
+   {
+    "question": "Что такое полюдье?",
+    "options": [
+     "Народное собрание горожан",
+     "Свод законов о наказаниях",
+     "Объезд князем земель для сбора дани",
+     "Военный поход на Византию"
+    ],
+    "correct_index": 2,
+    "explanation": "Полюдье — ежегодный объезд князем с дружиной подвластных земель для сбора дани."
+   },
+   {
+    "question": "Какое государство разгромил князь Святослав?",
+    "options": [
+     "Хазарский каганат",
+     "Византийскую империю",
+     "Золотую Орду",
+     "Священную Римскую империю"
+    ],
+    "correct_index": 0,
+    "explanation": "В 960-х годах Святослав разгромил Хазарский каганат; Византию он не победил, Орды ещё не было."
+   },
+   {
+    "question": "На каком съезде князья решили: «Каждый да держит отчину свою»?",
+    "options": [
+     "Новгородском",
+     "Владимирском",
+     "Галицком",
+     "Любечском"
+    ],
+    "correct_index": 3,
+    "explanation": "Это решение принял Любечский съезд князей в 1097 году."
+   },
+   {
+    "question": "Что соединял путь «из варяг в греки»?",
+    "options": [
+     "Белое и Каспийское моря",
+     "Балтийское и Чёрное моря",
+     "Балтийское и Каспийское моря",
+     "Чёрное и Азовское моря"
+    ],
+    "correct_index": 1,
+    "explanation": "Путь шёл от Балтики по рекам и Днепру к Чёрному морю и Византии."
+   }
+  ]
+ },
+ {
+  "title": "Углеводороды",
+  "language": "ru",
+  "subject": "Химия",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 320,
+  "questions": [
+   {
+    "question": "Массовая доля углерода в углеводороде 85,7%, плотность по водороду 21. Какова его формула?",
+    "options": [
+     "C₃H₈",
+     "C₂H₆",
+     "C₃H₆",
+     "C₄H₈"
+    ],
+    "correct_index": 2,
+    "explanation": "M = 21·2 = 42 г/моль; m(C) = 0,857·42 ≈ 36, то есть 3 атома C; H: 42 − 36 = 6 → C₃H₆."
+   },
+   {
+    "question": "Какой тип гибридизации у атомов углерода в молекуле этилена?",
+    "options": [
+     "sp²",
+     "sp",
+     "sp³",
+     "sp³d"
+    ],
+    "correct_index": 0,
+    "explanation": "В этилене C=C каждый атом углерода в sp²-гибридизации, угол около 120°."
+   },
+   {
+    "question": "Что образуется при гидратации ацетилена по Кучерову (соли Hg²⁺)?",
+    "options": [
+     "Этанол",
+     "Уксусная кислота",
+     "Этиленгликоль",
+     "Этаналь"
+    ],
+    "correct_index": 3,
+    "explanation": "C₂H₂ + H₂O → (Hg²⁺) неустойчивый виниловый спирт → CH₃CHO (уксусный альдегид)."
+   },
+   {
+    "question": "Какой продукт преимущественно образуется при присоединении HBr к пропену?",
+    "options": [
+     "1-бромпропан",
+     "2-бромпропан",
+     "1,2-дибромпропан",
+     "2-бромпропен"
+    ],
+    "correct_index": 1,
+    "explanation": "По правилу Марковникова водород присоединяется к более гидрогенизированному атому C, бром — к центральному."
+   },
+   {
+    "question": "Сколько структурных изомеров имеет алкан C₅H₁₂?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "correct_index": 0,
+    "explanation": "Пентан, 2-метилбутан и 2,2-диметилпропан — всего 3 изомера."
+   },
+   {
+    "question": "Какой объём кислорода (н. у.) нужен для полного сгорания 2 моль метана?",
+    "options": [
+     "44,8 л",
+     "22,4 л",
+     "89,6 л",
+     "67,2 л"
+    ],
+    "correct_index": 2,
+    "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O; n(O₂) = 2·2 = 4 моль, V = 4·22,4 = 89,6 л."
+   },
+   {
+    "question": "Какое вещество получают тримеризацией ацетилена над активированным углём при 600 °C?",
+    "options": [
+     "Циклогексан",
+     "Толуол",
+     "Гексан",
+     "Бензол"
+    ],
+    "correct_index": 3,
+    "explanation": "Реакция Зелинского: 3C₂H₂ → C₆H₆ (бензол)."
+   },
+   {
+    "question": "Какое вещество НЕ обесцвечивает бромную воду?",
+    "options": [
+     "Этилен",
+     "Этан",
+     "Ацетилен",
+     "Бутадиен-1,3"
+    ],
+    "correct_index": 1,
+    "explanation": "Этан — предельный углеводород, реакции присоединения брома для него нехарактерны; остальные непредельные."
+   }
+  ]
+ },
+ {
+  "title": "Bruchrechnung",
+  "language": "de",
+  "subject": "Mathematik",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 120,
+  "questions": [
+   {
+    "question": "Berechne: 1/4 + 2/4",
+    "options": [
+     "3/8",
+     "2/4",
+     "3/4",
+     "1/2"
+    ],
+    "correct_index": 2,
+    "explanation": "Gleiche Nenner: Zähler addieren, 1 + 2 = 3, also 3/4."
+   },
+   {
+    "question": "Berechne: 1/2 + 1/3",
+    "options": [
+     "5/6",
+     "2/5",
+     "2/6",
+     "1/6"
+    ],
+    "correct_index": 0,
+    "explanation": "Hauptnenner 6: 3/6 + 2/6 = 5/6."
+   },
+   {
+    "question": "Kürze 12/18 so weit wie möglich.",
+    "options": [
+     "6/9",
+     "4/6",
+     "3/4",
+     "2/3"
+    ],
+    "correct_index": 3,
+    "explanation": "Größter gemeinsamer Teiler ist 6: 12 : 6 = 2 und 18 : 6 = 3."
+   },
+   {
+    "question": "Berechne: 2/3 · 3/5",
+    "options": [
+     "5/8",
+     "2/5",
+     "6/8",
+     "9/10"
+    ],
+    "correct_index": 1,
+    "explanation": "Zähler mal Zähler, Nenner mal Nenner: 6/15 = 2/5."
+   },
+   {
+    "question": "Berechne: 3/4 : 1/2",
+    "options": [
+     "3/2",
+     "3/8",
+     "2/3",
+     "1/4"
+    ],
+    "correct_index": 0,
+    "explanation": "Mit dem Kehrwert multiplizieren: 3/4 · 2/1 = 6/4 = 3/2."
+   },
+   {
+    "question": "Welcher Bruch ist am größten?",
+    "options": [
+     "3/5",
+     "5/8",
+     "2/3",
+     "7/12"
+    ],
+    "correct_index": 2,
+    "explanation": "Als Dezimalzahlen: 3/5 = 0,6; 5/8 = 0,625; 7/12 ≈ 0,58; 2/3 ≈ 0,67."
+   }
+  ]
+ },
+ {
+  "title": "Die Reformation",
+  "language": "de",
+  "subject": "Geschichte",
+  "grade": 7,
+  "difficulty": "Orta",
+  "time_seconds": 400,
+  "questions": [
+   {
+    "question": "In welchem Jahr veröffentlichte Martin Luther seine Thesen?",
+    "options": [
+     "1492",
+     "1517",
+     "1521",
+     "1555"
+    ],
+    "correct_index": 1,
+    "explanation": "Am 31. Oktober 1517 veröffentlichte Luther seine Thesen – Beginn der Reformation."
+   },
+   {
+    "question": "Wie viele Thesen veröffentlichte Luther 1517?",
+    "options": [
+     "95",
+     "10",
+     "59",
+     "100"
+    ],
+    "correct_index": 0,
+    "explanation": "Luther verfasste 95 Thesen gegen den Ablasshandel."
+   },
+   {
+    "question": "In welcher Stadt veröffentlichte Luther seine Thesen?",
+    "options": [
+     "Worms",
+     "Augsburg",
+     "Wittenberg",
+     "Erfurt"
+    ],
+    "correct_index": 2,
+    "explanation": "Luther war Professor in Wittenberg und soll die Thesen an die Schlosskirche geschlagen haben."
+   },
+   {
+    "question": "Was kritisierte Luther in seinen Thesen vor allem?",
+    "options": [
+     "Die Kreuzzüge",
+     "Den Buchdruck",
+     "Die Hexenverfolgung",
+     "Den Ablasshandel"
+    ],
+    "correct_index": 3,
+    "explanation": "Luther lehnte ab, dass man sich mit Geld von Sündenstrafen freikaufen könne."
+   },
+   {
+    "question": "Welcher Mönch war als Ablassprediger besonders bekannt?",
+    "options": [
+     "Johann Tetzel",
+     "Thomas Müntzer",
+     "Jan Hus",
+     "Ulrich von Hutten"
+    ],
+    "correct_index": 0,
+    "explanation": "Johann Tetzel verkaufte Ablassbriefe – ihm wird der Spruch „Wenn das Geld im Kasten klingt …“ zugeschrieben."
+   },
+   {
+    "question": "Auf welchem Reichstag weigerte sich Luther 1521, seine Schriften zu widerrufen?",
+    "options": [
+     "Speyer",
+     "Worms",
+     "Augsburg",
+     "Nürnberg"
+    ],
+    "correct_index": 1,
+    "explanation": "Auf dem Reichstag zu Worms 1521 widerrief Luther nicht und wurde geächtet."
+   },
+   {
+    "question": "Welcher Kaiser regierte zur Zeit des Wormser Reichstags?",
+    "options": [
+     "Maximilian I.",
+     "Friedrich III.",
+     "Ferdinand II.",
+     "Karl V."
+    ],
+    "correct_index": 3,
+    "explanation": "Kaiser Karl V. verhängte 1521 mit dem Wormser Edikt die Reichsacht über Luther."
+   },
+   {
+    "question": "Wo übersetzte Luther das Neue Testament ins Deutsche?",
+    "options": [
+     "In Rom",
+     "Im Kloster Maulbronn",
+     "Auf der Wartburg",
+     "Auf der Burg Hohenzollern"
+    ],
+    "correct_index": 2,
+    "explanation": "Versteckt auf der Wartburg bei Eisenach übersetzte Luther 1521/22 das Neue Testament."
+   },
+   {
+    "question": "Welcher Kurfürst ließ Luther zu seinem Schutz auf die Wartburg bringen?",
+    "options": [
+     "Friedrich der Weise",
+     "Moritz von Sachsen",
+     "Joachim von Brandenburg",
+     "Philipp von Hessen"
+    ],
+    "correct_index": 0,
+    "explanation": "Friedrich der Weise von Sachsen ließ Luther nach Worms zum Schein entführen und schützte ihn."
+   },
+   {
+    "question": "Thomas Müntzer war ein Anführer im …",
+    "options": [
+     "Dreißigjährigen Krieg",
+     "Bauernkrieg",
+     "Schmalkaldischen Krieg",
+     "Hundertjährigen Krieg"
+    ],
+    "correct_index": 1,
+    "explanation": "Müntzer führte 1525 aufständische Bauern in Thüringen an und wurde hingerichtet."
+   },
+   {
+    "question": "Was legte der Augsburger Religionsfrieden von 1555 fest?",
+    "options": [
+     "Alle müssen katholisch sein",
+     "Der Papst wählt den Kaiser",
+     "Jeder wählt seine Religion frei",
+     "Der Landesherr bestimmt die Konfession"
+    ],
+    "correct_index": 3,
+    "explanation": "Nach dem Grundsatz „cuius regio, eius religio“ bestimmte der Landesherr die Religion seiner Untertanen."
+   },
+   {
+    "question": "Wer war der wichtigste Reformator in Zürich?",
+    "options": [
+     "Huldrych Zwingli",
+     "Johannes Calvin",
+     "Philipp Melanchthon",
+     "Martin Bucer"
+    ],
+    "correct_index": 0,
+    "explanation": "Huldrych Zwingli führte ab 1519 die Reformation in Zürich durch."
+   },
+   {
+    "question": "In welcher Stadt wirkte der Reformator Johannes Calvin?",
+    "options": [
+     "Basel",
+     "Straßburg",
+     "Genf",
+     "Bern"
+    ],
+    "correct_index": 2,
+    "explanation": "Calvin machte Genf zu einem Zentrum der reformierten Kirche."
+   },
+   {
+    "question": "Welcher enge Mitarbeiter Luthers verfasste 1530 das Augsburger Bekenntnis?",
+    "options": [
+     "Johann Eck",
+     "Erasmus von Rotterdam",
+     "Johann Tetzel",
+     "Philipp Melanchthon"
+    ],
+    "correct_index": 3,
+    "explanation": "Melanchthon formulierte die Confessio Augustana, das Grundbekenntnis der Lutheraner."
+   },
+   {
+    "question": "Welche Erfindung half besonders bei der schnellen Verbreitung von Luthers Ideen?",
+    "options": [
+     "Das Fernrohr",
+     "Der Buchdruck",
+     "Der Kompass",
+     "Die Dampfmaschine"
+    ],
+    "correct_index": 1,
+    "explanation": "Dank Gutenbergs Buchdruck wurden Luthers Schriften in großen Auflagen verbreitet."
+   },
+   {
+    "question": "Welchem Orden gehörte Luther als junger Mann an?",
+    "options": [
+     "Den Franziskanern",
+     "Den Jesuiten",
+     "Den Augustinern",
+     "Den Benediktinern"
+    ],
+    "correct_index": 2,
+    "explanation": "Luther trat 1505 in Erfurt in das Kloster der Augustiner-Eremiten ein."
+   }
+  ]
+ },
+ {
+  "title": "Quadratische Funktionen",
+  "language": "de",
+  "subject": "Mathematik",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 680,
+  "questions": [
+   {
+    "question": "Wo liegt der Scheitelpunkt von f(x) = (x − 3)² + 2?",
+    "options": [
+     "S(3|2)",
+     "S(−3|2)",
+     "S(3|−2)",
+     "S(2|3)"
+    ],
+    "correct_index": 0,
+    "explanation": "Scheitelform f(x) = (x − d)² + e hat den Scheitel S(d|e), hier S(3|2)."
+   },
+   {
+    "question": "Wo liegt der Scheitelpunkt von f(x) = x² − 6x + 5?",
+    "options": [
+     "S(−3|−4)",
+     "S(3|5)",
+     "S(3|−4)",
+     "S(6|5)"
+    ],
+    "correct_index": 2,
+    "explanation": "Quadratische Ergänzung: x² − 6x + 9 − 9 + 5 = (x − 3)² − 4."
+   },
+   {
+    "question": "Welche Nullstellen hat f(x) = x² − 5x + 6?",
+    "options": [
+     "x = −2 und x = −3",
+     "x = 2 und x = 3",
+     "x = 1 und x = 6",
+     "x = −1 und x = 6"
+    ],
+    "correct_index": 1,
+    "explanation": "x² − 5x + 6 = (x − 2)(x − 3), also x = 2 und x = 3."
+   },
+   {
+    "question": "Wie viele Nullstellen hat f(x) = x² + 2x + 5?",
+    "options": [
+     "Keine",
+     "Eine",
+     "Zwei",
+     "Unendlich viele"
+    ],
+    "correct_index": 0,
+    "explanation": "Diskriminante (p/2)² − q = 1 − 5 = −4 < 0, also keine Nullstelle."
+   },
+   {
+    "question": "Welche Aussage über f(x) = −0,5x² + 3 stimmt?",
+    "options": [
+     "Nach unten geöffnet und gestaucht",
+     "Nach unten geöffnet und gestreckt",
+     "Nach oben geöffnet und gestaucht",
+     "Nach oben geöffnet und gestreckt"
+    ],
+    "correct_index": 0,
+    "explanation": "a = −0,5: negativ heißt nach unten geöffnet, |a| < 1 heißt gestaucht."
+   },
+   {
+    "question": "Die Normalparabel wird um 2 nach links und 1 nach unten verschoben. Neue Gleichung?",
+    "options": [
+     "f(x) = (x − 2)² − 1",
+     "f(x) = (x + 2)² + 1",
+     "f(x) = (x − 1)² + 2",
+     "f(x) = (x + 2)² − 1"
+    ],
+    "correct_index": 3,
+    "explanation": "Verschiebung um 2 nach links: x + 2 in der Klammer; um 1 nach unten: − 1."
+   },
+   {
+    "question": "Welche Nullstellen hat f(x) = 2(x − 1)² − 8?",
+    "options": [
+     "x = 1 und x = 8",
+     "x = −3 und x = 1",
+     "x = −1 und x = 3",
+     "x = 2 und x = −2"
+    ],
+    "correct_index": 2,
+    "explanation": "2(x − 1)² = 8 ⇒ (x − 1)² = 4 ⇒ x − 1 = ±2 ⇒ x = 3 oder x = −1."
+   },
+   {
+    "question": "Wo schneidet f(x) = 3x² − 4x + 7 die y-Achse?",
+    "options": [
+     "(7|0)",
+     "(0|3)",
+     "(0|−4)",
+     "(0|7)"
+    ],
+    "correct_index": 3,
+    "explanation": "Für x = 0 ist f(0) = 7, also schneidet der Graph die y-Achse in (0|7)."
+   },
+   {
+    "question": "Löse mit der p-q-Formel: x² + 4x − 12 = 0",
+    "options": [
+     "x = −2 und x = 6",
+     "x = 2 und x = −6",
+     "x = 3 und x = −4",
+     "x = 4 und x = −3"
+    ],
+    "correct_index": 1,
+    "explanation": "x = −2 ± √(4 + 12) = −2 ± 4, also x = 2 oder x = −6."
+   },
+   {
+    "question": "Wo liegt der Scheitelpunkt von f(x) = (x + 1)(x − 5)?",
+    "options": [
+     "S(2|−9)",
+     "S(−2|−9)",
+     "S(2|9)",
+     "S(3|−8)"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Scheitel liegt mittig zwischen −1 und 5 bei x = 2; f(2) = 3 · (−3) = −9."
+   },
+   {
+    "question": "Für welches c hat x² + 6x + c = 0 genau eine Lösung?",
+    "options": [
+     "c = 6",
+     "c = 9",
+     "c = 3",
+     "c = 36"
+    ],
+    "correct_index": 1,
+    "explanation": "Genau eine Lösung, wenn (p/2)² − q = 0: 3² − c = 0 ⇒ c = 9."
+   },
+   {
+    "question": "Welche Gerade ist die Symmetrieachse von f(x) = x² + 8x + 1?",
+    "options": [
+     "x = −4",
+     "x = 4",
+     "x = −8",
+     "x = 1"
+    ],
+    "correct_index": 0,
+    "explanation": "Scheitel bei x = −p/2 = −8/2 = −4; dort liegt die Symmetrieachse."
+   },
+   {
+    "question": "Welchen Wertebereich hat f(x) = −(x + 1)² + 4?",
+    "options": [
+     "y ≥ 4",
+     "y ≤ −1",
+     "y ≥ −1",
+     "y ≤ 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Parabel ist nach unten geöffnet mit Scheitel S(−1|4); größter Wert ist 4."
+   },
+   {
+    "question": "Eine Parabel hat den Scheitel S(0|0) und geht durch P(2|12). Gleichung?",
+    "options": [
+     "f(x) = 6x²",
+     "f(x) = 4x²",
+     "f(x) = 3x²",
+     "f(x) = 12x²"
+    ],
+    "correct_index": 2,
+    "explanation": "Ansatz f(x) = ax²: 12 = a · 2² ⇒ a = 3."
+   },
+   {
+    "question": "Die Flughöhe eines Balls ist h(t) = −5t² + 20t (in m). Maximale Höhe?",
+    "options": [
+     "40 m",
+     "20 m",
+     "10 m",
+     "15 m"
+    ],
+    "correct_index": 1,
+    "explanation": "Scheitel bei t = −20/(2 · (−5)) = 2 s; h(2) = −20 + 40 = 20 m."
+   },
+   {
+    "question": "Bei welchen x-Werten schneiden sich f(x) = x² und g(x) = x + 2?",
+    "options": [
+     "x = 1 und x = −2",
+     "x = 0 und x = 2",
+     "x = −2 und x = 2",
+     "x = −1 und x = 2"
+    ],
+    "correct_index": 3,
+    "explanation": "x² = x + 2 ⇒ x² − x − 2 = 0 ⇒ (x − 2)(x + 1) = 0."
+   },
+   {
+    "question": "Ein Rechteck hat 20 cm Umfang. Wie groß ist seine maximale Fläche?",
+    "options": [
+     "20 cm²",
+     "24 cm²",
+     "25 cm²",
+     "100 cm²"
+    ],
+    "correct_index": 2,
+    "explanation": "A(a) = a · (10 − a) ist maximal bei a = 5 cm: A = 5 · 5 = 25 cm²."
+   }
+  ]
+ },
+ {
+  "title": "Fiziksel ve Kimyasal Değişim",
+  "language": "tr",
+  "subject": "Fen Bilimleri",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 100,
+  "questions": [
+   {
+    "question": "Aşağıdakilerden hangisi kimyasal değişimdir?",
+    "options": [
+     "Buzun erimesi",
+     "Kâğıdın yanması",
+     "Camın kırılması",
+     "Şekerin suda çözünmesi"
+    ],
+    "correct_index": 1,
+    "explanation": "Yanma sonucunda kâğıt kül, gaz ve dumana dönüşür; yeni maddeler oluştuğu için kimyasal değişimdir."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi fiziksel değişimdir?",
+    "options": [
+     "Demirin paslanması",
+     "Sütün ekşimesi",
+     "Odunun yanması",
+     "Suyun buharlaşması"
+    ],
+    "correct_index": 3,
+    "explanation": "Buharlaşmada su yalnızca hâl değiştirir, kimliği değişmez; bu fiziksel değişimdir."
+   },
+   {
+    "question": "Kimyasal değişimde aşağıdakilerden hangisi gerçekleşir?",
+    "options": [
+     "Maddenin kimliği ve yapısı değişir.",
+     "Yalnızca maddenin şekli değişir.",
+     "Yalnızca maddenin hâli değişir.",
+     "Yalnızca maddenin boyutu değişir."
+    ],
+    "correct_index": 0,
+    "explanation": "Kimyasal değişimde yeni maddeler oluşur, yani maddenin kimliği ve iç yapısı değişir."
+   },
+   {
+    "question": "Kesilen elmanın bir süre sonra kararması hangi tür değişime örnektir?",
+    "options": [
+     "Fiziksel değişim",
+     "Hâl değişimi",
+     "Kimyasal değişim",
+     "Çözünme"
+    ],
+    "correct_index": 2,
+    "explanation": "Elmanın kesik yüzeyi havadaki oksijenle tepkimeye girer ve yeni maddeler oluşur; bu kimyasal değişimdir."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi kimyasal değişimin belirtisi olabilir?",
+    "options": [
+     "Maddenin ikiye bölünmesi",
+     "Gaz çıkışı ve renk değişimi",
+     "Maddenin şeklinin değişmesi",
+     "Maddenin erimesi"
+    ],
+    "correct_index": 1,
+    "explanation": "Gaz çıkışı, renk değişimi, ısı ve ışık açığa çıkması kimyasal değişimin belirtileridir."
+   }
+  ]
+ },
+ {
+  "title": "Göktürkler ve Uygurlar",
+  "language": "tr",
+  "subject": "Tarih",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 300,
+  "questions": [
+   {
+    "question": "I. Göktürk Devleti'nin kurucusu kimdir?",
+    "options": [
+     "İlteriş Kutluk Kağan",
+     "Bilge Kağan",
+     "Bumin Kağan",
+     "Bögü Kağan"
+    ],
+    "correct_index": 2,
+    "explanation": "Bumin Kağan, 552'de Avar egemenliğine son vererek I. Göktürk Devleti'ni kurmuştur."
+   },
+   {
+    "question": "Göktürkler 552'de hangi devletin egemenliğine son vererek bağımsızlığını kazanmıştır?",
+    "options": [
+     "Avarlar (Juan-juanlar)",
+     "Akhunlar",
+     "Sasaniler",
+     "Karluklar"
+    ],
+    "correct_index": 0,
+    "explanation": "Göktürkler, bağlı oldukları Avarları (Juan-juanları) yenerek 552'de devletlerini kurdu."
+   },
+   {
+    "question": "İstemi Yabgu, Sasanilerle iş birliği yaparak hangi devleti yıkmıştır?",
+    "options": [
+     "Avarlar",
+     "Hazarlar",
+     "Kırgızlar",
+     "Akhunlar (Eftalitler)"
+    ],
+    "correct_index": 3,
+    "explanation": "Batıyı yöneten İstemi Yabgu, Sasanilerle birlikte Akhunları (Eftalitleri) yıktı."
+   },
+   {
+    "question": "I. Göktürk Devleti hangi yıl Doğu ve Batı olarak ikiye ayrılmıştır?",
+    "options": [
+     "552",
+     "582",
+     "630",
+     "682"
+    ],
+    "correct_index": 1,
+    "explanation": "Taht kavgaları ve Çin entrikaları sonucu devlet 582'de Doğu ve Batı Göktürk olarak ikiye ayrıldı."
+   },
+   {
+    "question": "639'daki Kürşad İhtilali'nin amacı neydi?",
+    "options": [
+     "Bizans'la ittifak kurmak",
+     "İpek Yolu'nu Sasanilerden almak",
+     "Türkleri Çin egemenliğinden kurtarmak",
+     "Uygur Devleti'ni yıkmak"
+    ],
+    "correct_index": 2,
+    "explanation": "Kürşad ve 40 arkadaşı, Türkleri Çin esaretinden kurtarmak için Çin sarayına baskın düzenledi."
+   },
+   {
+    "question": "Çin egemenliğine son vererek II. Göktürk (Kutluk) Devleti'ni kuran hükümdar kimdir?",
+    "options": [
+     "Bumin Kağan",
+     "İlteriş Kutluk Kağan",
+     "Mukan Kağan",
+     "Kapgan Kağan"
+    ],
+    "correct_index": 1,
+    "explanation": "İlteriş Kutluk Kağan, 682'de Çin egemenliğine son vererek II. Göktürk Devleti'ni kurdu."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi adına Orhun Yazıtları'ndan biri dikilmemiştir?",
+    "options": [
+     "Tonyukuk",
+     "Kül Tigin",
+     "Bilge Kağan",
+     "Bumin Kağan"
+    ],
+    "correct_index": 3,
+    "explanation": "Orhun Yazıtları Tonyukuk, Kül Tigin ve Bilge Kağan adına dikilmiştir; Bumin Kağan adına yazıt yoktur."
+   },
+   {
+    "question": "Orhun Yazıtları'nın Türk tarihi açısından önemi nedir?",
+    "options": [
+     "Türk adının geçtiği ilk Türkçe yazılı belgelerdir.",
+     "Uygur alfabesiyle yazılmış ilk eserlerdir.",
+     "Türklerin İslamiyet'i kabulünü anlatır.",
+     "Arap harfleriyle yazılmış ilk Türkçe eserlerdir."
+    ],
+    "correct_index": 0,
+    "explanation": "Göktürk alfabesiyle yazılan Orhun Yazıtları, Türk adının geçtiği ilk Türkçe yazılı belgelerdir."
+   },
+   {
+    "question": "744'te II. Göktürk Devleti'ni hangi boylar birleşerek yıkmıştır?",
+    "options": [
+     "Avar, Akhun ve Sasani",
+     "Kırgız, Oğuz ve Kıpçak",
+     "Uygur, Basmil ve Karluk",
+     "Çin, Bizans ve Sasani"
+    ],
+    "correct_index": 2,
+    "explanation": "Uygur, Basmil ve Karluk boyları birleşerek 744'te II. Göktürk Devleti'ne son verdi."
+   },
+   {
+    "question": "Uygur hükümdarlarından hangisi Maniheizm'i kabul etmiştir?",
+    "options": [
+     "Bögü Kağan",
+     "Kutluk Bilge Kül Kağan",
+     "Moyen Çor",
+     "Bilge Kağan"
+    ],
+    "correct_index": 0,
+    "explanation": "Bögü Kağan, Maniheizm'i kabul ederek devletin resmî dini hâline getirdi."
+   },
+   {
+    "question": "Maniheizm'in Uygurlar üzerindeki etkilerinden biri hangisidir?",
+    "options": [
+     "Göçebe yaşama geri dönmeleri",
+     "İslamiyet'i kabul etmeleri",
+     "Çin egemenliğine girmeleri",
+     "Savaşçı özelliklerinin zayıflaması"
+    ],
+    "correct_index": 3,
+    "explanation": "Et yemeyi ve savaşmayı hoş görmeyen Maniheizm, Uygurların savaşçı özelliklerini zayıflattı."
+   },
+   {
+    "question": "Uygur Devleti'ni 840'ta yıkan topluluk hangisidir?",
+    "options": [
+     "Karluklar",
+     "Kırgızlar",
+     "Oğuzlar",
+     "Çinliler"
+    ],
+    "correct_index": 1,
+    "explanation": "Uygur Devleti 840'ta Kırgızların saldırısıyla yıkıldı."
+   }
+  ]
+ },
+ {
+  "title": "Polinomlar",
+  "language": "tr",
+  "subject": "Matematik",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 600,
+  "questions": [
+   {
+    "question": "P(x) = (x² + 1)³ · (2x − 1)⁴ polinomunun derecesi kaçtır?",
+    "options": [
+     "7",
+     "12",
+     "10",
+     "24"
+    ],
+    "correct_index": 2,
+    "explanation": "(x²+1)³ polinomunun derecesi 6, (2x−1)⁴ polinomunun derecesi 4'tür; çarpımın derecesi 6 + 4 = 10."
+   },
+   {
+    "question": "P(x) = (x² − 3x + 1)⁵ + 2x polinomunun katsayılar toplamı kaçtır?",
+    "options": [
+     "1",
+     "−1",
+     "0",
+     "3"
+    ],
+    "correct_index": 0,
+    "explanation": "Katsayılar toplamı P(1)'dir: (1 − 3 + 1)⁵ + 2 = (−1)⁵ + 2 = 1."
+   },
+   {
+    "question": "P(x − 2) = x³ − 4x + 7 ise P(x) polinomunun sabit terimi kaçtır?",
+    "options": [
+     "−1",
+     "3",
+     "15",
+     "7"
+    ],
+    "correct_index": 3,
+    "explanation": "Sabit terim P(0)'dır; x − 2 = 0 için x = 2: 8 − 8 + 7 = 7."
+   },
+   {
+    "question": "P(x) = x³ − 2x² + 4x − 3 polinomunun (x − 2) ile bölümünden kalan kaçtır?",
+    "options": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ],
+    "correct_index": 1,
+    "explanation": "Kalan P(2)'dir: 8 − 8 + 8 − 3 = 5."
+   },
+   {
+    "question": "P(x) = x³ + ax² − 5x + 6 polinomu (x − 1) ile tam bölünüyorsa a kaçtır?",
+    "options": [
+     "2",
+     "−1",
+     "3",
+     "−2"
+    ],
+    "correct_index": 3,
+    "explanation": "P(1) = 0 olmalı: 1 + a − 5 + 6 = 0 ⇒ a + 2 = 0 ⇒ a = −2."
+   },
+   {
+    "question": "P(x) = x³ + ax + b polinomunun (x + 1) ile bölümünden kalan 6'dır ve P(x), (x − 2) ile tam bölünür. a + b kaçtır?",
+    "options": [
+     "−3",
+     "3",
+     "−7",
+     "7"
+    ],
+    "correct_index": 0,
+    "explanation": "P(−1) = −1 − a + b = 6 ⇒ b − a = 7; P(2) = 8 + 2a + b = 0 ⇒ 2a + b = −8. Buradan a = −5, b = 2, a + b = −3."
+   },
+   {
+    "question": "P(x)'in (x − 1) ile bölümünden kalan 3, (x + 2) ile bölümünden kalan −3'tür. P(x)'in (x − 1)(x + 2) ile bölümünden kalan nedir?",
+    "options": [
+     "x + 2",
+     "2x + 1",
+     "2x − 1",
+     "3x"
+    ],
+    "correct_index": 1,
+    "explanation": "Kalan ax + b olsun: a + b = 3 ve −2a + b = −3 ⇒ a = 2, b = 1. Kalan 2x + 1."
+   },
+   {
+    "question": "P(x) = x¹⁵ + x⁸ + x polinomunun (x² + 1) ile bölümünden kalan nedir?",
+    "options": [
+     "−1",
+     "x + 1",
+     "1",
+     "2x + 1"
+    ],
+    "correct_index": 2,
+    "explanation": "x² = −1 yazılır: x¹⁵ = x·(x²)⁷ = −x, x⁸ = (x²)⁴ = 1. Kalan: −x + 1 + x = 1."
+   },
+   {
+    "question": "(a − 2)x² + (b + 1)x + c − 3 sıfır polinomu ise a + b + c kaçtır?",
+    "options": [
+     "0",
+     "2",
+     "6",
+     "4"
+    ],
+    "correct_index": 3,
+    "explanation": "Sıfır polinomda tüm katsayılar 0'dır: a = 2, b = −1, c = 3 ⇒ a + b + c = 4."
+   },
+   {
+    "question": "P(x) = x^(12/n) + x^(n − 2) + 5 bir polinom ise n'nin alabileceği değerlerin toplamı kaçtır?",
+    "options": [
+     "27",
+     "28",
+     "25",
+     "16"
+    ],
+    "correct_index": 0,
+    "explanation": "Üsler doğal sayı olmalı: n, 12'nin böleni ve n ≥ 2 ⇒ n ∈ {2, 3, 4, 6, 12}. Toplam 27."
+   },
+   {
+    "question": "P(x) = x³ − 3x² + 5x − 1 polinomunun (x − 1) ile bölümünden elde edilen bölüm nedir?",
+    "options": [
+     "x² − 4x + 9",
+     "x² + 2x + 3",
+     "x² − 2x + 3",
+     "x² − 2x + 5"
+    ],
+    "correct_index": 2,
+    "explanation": "Bölme (Horner) ile katsayılar 1, −2, 3 bulunur ve kalan 2'dir; bölüm x² − 2x + 3."
+   },
+   {
+    "question": "P(2x + 1) = 4x² + 2x + 3 ise P(x) nedir?",
+    "options": [
+     "x² + x + 3",
+     "x² − x + 3",
+     "x² − 2x + 4",
+     "2x² − x + 3"
+    ],
+    "correct_index": 1,
+    "explanation": "x yerine (x − 1)/2 yazılır: (x − 1)² + (x − 1) + 3 = x² − x + 3."
+   },
+   {
+    "question": "P(x) = (2x − 1)⁴ polinomunda çift dereceli terimlerin katsayıları toplamı kaçtır?",
+    "options": [
+     "40",
+     "82",
+     "25",
+     "41"
+    ],
+    "correct_index": 3,
+    "explanation": "Çift dereceli terimlerin katsayıları toplamı [P(1) + P(−1)] / 2 = (1 + 81) / 2 = 41."
+   },
+   {
+    "question": "der[P(x)] = 3 ve der[P(x)·Q(x)] = 7 ise der[Q(x²) + P(x)] kaçtır?",
+    "options": [
+     "8",
+     "7",
+     "11",
+     "4"
+    ],
+    "correct_index": 0,
+    "explanation": "der[Q] = 7 − 3 = 4, der[Q(x²)] = 8. Toplamın derecesi büyük olanın derecesidir: 8."
+   },
+   {
+    "question": "P(x)'in (x² − 4) ile bölümünden kalan 3x − 1 ise P(x)'in (x + 2) ile bölümünden kalan kaçtır?",
+    "options": [
+     "5",
+     "−5",
+     "−7",
+     "7"
+    ],
+    "correct_index": 2,
+    "explanation": "x + 2, x² − 4'ü böler; bu yüzden kalan P(−2) = 3·(−2) − 1 = −7."
+   }
+  ]
+ }
+]

@@ -1,0 +1,2360 @@
+[
+ {
+  "title": "Bucaqlar və üçbucaqlar",
+  "language": "az",
+  "subject": "Həndəsə",
+  "grade": 7,
+  "difficulty": "Asan",
+  "time_seconds": 220,
+  "questions": [
+   {
+    "question": "Üçbucağın daxili bucaqlarının cəmi neçə dərəcədir?",
+    "options": [
+     "90°",
+     "360°",
+     "180°",
+     "270°"
+    ],
+    "correct_index": 2,
+    "explanation": "İstənilən üçbucağın daxili bucaqlarının cəmi 180°-dir."
+   },
+   {
+    "question": "Düz bucaq neçə dərəcədir?",
+    "options": [
+     "45°",
+     "90°",
+     "180°",
+     "120°"
+    ],
+    "correct_index": 1,
+    "explanation": "Düz bucaq 90°-yə bərabərdir."
+   },
+   {
+    "question": "Qonşu bucaqlardan biri 70°-dirsə, digəri neçə dərəcədir?",
+    "options": [
+     "110°",
+     "20°",
+     "290°",
+     "70°"
+    ],
+    "correct_index": 0,
+    "explanation": "Qonşu bucaqların cəmi 180°-dir: 180° − 70° = 110°."
+   },
+   {
+    "question": "İki düz xətt kəsişəndə alınan qarşılıqlı bucaqlardan biri 40°-dirsə, digəri neçə dərəcədir?",
+    "options": [
+     "140°",
+     "50°",
+     "80°",
+     "40°"
+    ],
+    "correct_index": 3,
+    "explanation": "Qarşılıqlı bucaqlar bərabərdir, ona görə digəri də 40°-dir."
+   },
+   {
+    "question": "Bərabəryanlı üçbucağın təpə bucağı 40°-dir. Oturacaq bucağı neçə dərəcədir?",
+    "options": [
+     "40°",
+     "70°",
+     "140°",
+     "50°"
+    ],
+    "correct_index": 1,
+    "explanation": "Oturacaq bucaqları bərabərdir: (180° − 40°) : 2 = 70°."
+   },
+   {
+    "question": "Bərabərtərəfli üçbucağın hər bir bucağı neçə dərəcədir?",
+    "options": [
+     "45°",
+     "90°",
+     "60°",
+     "30°"
+    ],
+    "correct_index": 2,
+    "explanation": "Üç bucaq bərabərdir: 180° : 3 = 60°."
+   },
+   {
+    "question": "Bütün bucaqları iti olan üçbucaq necə adlanır?",
+    "options": [
+     "İtibucaqlı",
+     "Düzbucaqlı",
+     "Korbucaqlı",
+     "Bərabəryanlı"
+    ],
+    "correct_index": 0,
+    "explanation": "Üç bucağı da 90°-dən kiçik olan üçbucaq itibucaqlı üçbucaqdır."
+   },
+   {
+    "question": "Üçbucağın iki bucağı 50° və 60°-dir. Üçüncü bucaq neçə dərəcədir?",
+    "options": [
+     "80°",
+     "60°",
+     "110°",
+     "70°"
+    ],
+    "correct_index": 3,
+    "explanation": "180° − (50° + 60°) = 70°."
+   },
+   {
+    "question": "Aşağıdakılardan hansı kor bucaqdır?",
+    "options": [
+     "45°",
+     "90°",
+     "120°",
+     "180°"
+    ],
+    "correct_index": 2,
+    "explanation": "Kor bucaq 90°-dən böyük, 180°-dən kiçikdir; 120° belədir."
+   },
+   {
+    "question": "Üçbucağın xarici bucağına qonşu olmayan daxili bucaqlar 40° və 75°-dir. Xarici bucaq neçə dərəcədir?",
+    "options": [
+     "115°",
+     "65°",
+     "140°",
+     "105°"
+    ],
+    "correct_index": 0,
+    "explanation": "Xarici bucaq ona qonşu olmayan iki daxili bucağın cəminə bərabərdir: 40° + 75° = 115°."
+   },
+   {
+    "question": "Hansı üç parça üçbucağın tərəfləri ola bilər?",
+    "options": [
+     "1 sm, 2 sm, 3 sm",
+     "3 sm, 4 sm, 5 sm",
+     "2 sm, 3 sm, 6 sm",
+     "1 sm, 1 sm, 3 sm"
+    ],
+    "correct_index": 1,
+    "explanation": "Hər tərəf digər ikisinin cəmindən kiçik olmalıdır: 5 < 3 + 4. Qalanlarda bu şərt pozulur."
+   }
+  ]
+ },
+ {
+  "title": "Qafqaz Albaniyası",
+  "language": "az",
+  "subject": "Tarix",
+  "grade": 6,
+  "difficulty": "Orta",
+  "time_seconds": 300,
+  "questions": [
+   {
+    "question": "Qafqaz Albaniyasının ilk paytaxtı hansı şəhər idi?",
+    "options": [
+     "Şamaxı",
+     "Qəbələ",
+     "Gəncə",
+     "Naxçıvan"
+    ],
+    "correct_index": 1,
+    "explanation": "Albaniyanın ilk paytaxtı Qəbələ şəhəri olmuşdur."
+   },
+   {
+    "question": "V əsrdə Albaniyanın paytaxtı Qəbələdən hansı şəhərə köçürüldü?",
+    "options": [
+     "Şəki",
+     "Dərbənd",
+     "Bərdə",
+     "Bakı"
+    ],
+    "correct_index": 2,
+    "explanation": "V əsrdə paytaxt Qəbələdən Bərdəyə (Partav) köçürüldü."
+   },
+   {
+    "question": "Albaniyada xristianlığı dövlət dini elan edən hökmdar kim idi?",
+    "options": [
+     "Cavanşir",
+     "Oroys",
+     "Vaçe II",
+     "Urnayr"
+    ],
+    "correct_index": 3,
+    "explanation": "IV əsrin əvvəllərində Urnayrın dövründə xristianlıq dövlət dini elan edildi."
+   },
+   {
+    "question": "Roma sərkərdəsi Pompeyə qarşı vuruşan alban hökmdarı kim idi?",
+    "options": [
+     "Oroys",
+     "Urnayr",
+     "Cavanşir",
+     "Vaçaqan III"
+    ],
+    "correct_index": 0,
+    "explanation": "E.ə. I əsrdə Pompeyin yürüşü zamanı albanlara Oroys başçılıq edirdi."
+   },
+   {
+    "question": "Strabonun məlumatına görə Albaniyada neçə tayfa yaşayırdı?",
+    "options": [
+     "12",
+     "40",
+     "7",
+     "26"
+    ],
+    "correct_index": 3,
+    "explanation": "Strabon yazırdı ki, albanlar 26 tayfadan ibarət idi və hər birinin öz dili vardı."
+   },
+   {
+    "question": "Alban əlifbası neçə hərfdən ibarət idi?",
+    "options": [
+     "32",
+     "52",
+     "36",
+     "28"
+    ],
+    "correct_index": 1,
+    "explanation": "Alban əlifbası 52 hərfdən ibarət olmuşdur."
+   },
+   {
+    "question": "Mehranilər sülaləsinin ən görkəmli hökmdarı kim idi?",
+    "options": [
+     "Urnayr",
+     "Oroys",
+     "Cavanşir",
+     "Vaçe II"
+    ],
+    "correct_index": 2,
+    "explanation": "VII əsrdə hakimiyyətdə olan Cavanşir Mehranilərin ən məşhur hökmdarıdır."
+   },
+   {
+    "question": "Aquen məclisini çağıran və «Aquen qanunları»nı qəbul etdirən hökmdar kimdir?",
+    "options": [
+     "Vaçaqan III",
+     "Cavanşir",
+     "Urnayr",
+     "Oroys"
+    ],
+    "correct_index": 0,
+    "explanation": "488-ci ildə III Vaçaqan Aquen məclisini çağırdı və orada qanunlar qəbul olundu."
+   },
+   {
+    "question": "«Albaniya tarixi» əsərinin müəllifi kimdir?",
+    "options": [
+     "Strabon",
+     "Herodot",
+     "Musa Kalankatlı",
+     "Ptolemey"
+    ],
+    "correct_index": 2,
+    "explanation": "Albaniyanın tarixinə dair əsas mənbə olan bu əsəri Musa Kalankatlı yazmışdır."
+   },
+   {
+    "question": "Qobustanda tapılan latın dilli daş yazı hansı dövlətin legionu ilə bağlıdır?",
+    "options": [
+     "Sasani dövləti",
+     "Roma imperiyası",
+     "Ərəb xilafəti",
+     "Bizans"
+    ],
+    "correct_index": 1,
+    "explanation": "Böyükdaş dağının ətəyindəki yazını Roma imperiyasının XII legionunun əsgərləri qoyub."
+   },
+   {
+    "question": "Alban dövrünə aid məşhur məbəd Şəki rayonunun hansı kəndindədir?",
+    "options": [
+     "Kiş",
+     "Bum",
+     "Baş Layısqı",
+     "Cunud"
+    ],
+    "correct_index": 0,
+    "explanation": "Kiş kəndindəki məbəd Qafqaz Albaniyasının ən qədim xristian abidələrindəndir."
+   },
+   {
+    "question": "VIII əsrin əvvəllərində Albaniya hansı dövlətin hakimiyyəti altına düşdü?",
+    "options": [
+     "Səlcuq dövləti",
+     "Monqol dövləti",
+     "Roma imperiyası",
+     "Ərəb xilafəti"
+    ],
+    "correct_index": 3,
+    "explanation": "VIII əsrin əvvəllərində ərəblər Albaniyanı tutdu və o, xilafətin tərkibinə qatıldı."
+   }
+  ]
+ },
+ {
+  "title": "Kvadrat köklər və onlar üzərində əməllər",
+  "language": "az",
+  "subject": "Riyaziyyat",
+  "grade": 8,
+  "difficulty": "Çətin",
+  "time_seconds": 520,
+  "questions": [
+   {
+    "question": "√50 + √18 − √8 ifadəsinin qiyməti nədir?",
+    "options": [
+     "4√2",
+     "6√2",
+     "8√2",
+     "√60"
+    ],
+    "correct_index": 1,
+    "explanation": "5√2 + 3√2 − 2√2 = 6√2."
+   },
+   {
+    "question": "(√7 − √3)(√7 + √3) hasilini tapın.",
+    "options": [
+     "4",
+     "10",
+     "2",
+     "√4"
+    ],
+    "correct_index": 0,
+    "explanation": "Kvadratlar fərqi: (√7)² − (√3)² = 7 − 3 = 4."
+   },
+   {
+    "question": "6/√3 kəsrinin məxrəcini irrasionallıqdan azad edin.",
+    "options": [
+     "3√2",
+     "6√3",
+     "√3",
+     "2√3"
+    ],
+    "correct_index": 3,
+    "explanation": "6/√3 = 6√3/3 = 2√3."
+   },
+   {
+    "question": "(2 − √3)² ifadəsini sadələşdirin.",
+    "options": [
+     "1",
+     "7 − 2√3",
+     "7 − 4√3",
+     "4 − 4√3"
+    ],
+    "correct_index": 2,
+    "explanation": "4 − 4√3 + 3 = 7 − 4√3."
+   },
+   {
+    "question": "√(0,36 · 49) neçəyə bərabərdir?",
+    "options": [
+     "4,2",
+     "0,42",
+     "42",
+     "2,4"
+    ],
+    "correct_index": 0,
+    "explanation": "√0,36 · √49 = 0,6 · 7 = 4,2."
+   },
+   {
+    "question": "Ədədlərdən ən böyüyü hansıdır?",
+    "options": [
+     "3√5",
+     "2√11",
+     "4√3",
+     "5√2"
+    ],
+    "correct_index": 3,
+    "explanation": "Kvadratlarını müqayisə edirik: 45, 44, 48, 50; ən böyüyü 5√2 = √50."
+   },
+   {
+    "question": "(√12 − √27) · √3 ifadəsinin qiyməti nədir?",
+    "options": [
+     "3",
+     "−3",
+     "−9",
+     "15"
+    ],
+    "correct_index": 1,
+    "explanation": "√36 − √81 = 6 − 9 = −3."
+   },
+   {
+    "question": "1/(√5 − 2) kəsrini sadələşdirin.",
+    "options": [
+     "√5 − 2",
+     "(√5 + 2)/3",
+     "√5 + 2",
+     "(√5 − 2)/3"
+    ],
+    "correct_index": 2,
+    "explanation": "Surət və məxrəci √5 + 2-yə vururuq: məxrəc 5 − 4 = 1 olur, nəticə √5 + 2."
+   },
+   {
+    "question": "√(x + 3) = 4 tənliyinin kökü hansıdır?",
+    "options": [
+     "13",
+     "1",
+     "19",
+     "7"
+    ],
+    "correct_index": 0,
+    "explanation": "x + 3 = 16, deməli x = 13."
+   },
+   {
+    "question": "Hansı ədəd irrasionaldır?",
+    "options": [
+     "√0,09",
+     "√0,9",
+     "√1,21",
+     "√(49/16)"
+    ],
+    "correct_index": 1,
+    "explanation": "√0,09 = 0,3; √1,21 = 1,1; √(49/16) = 7/4. 0,9 = 9/10 tam kvadrat olmadığı üçün √0,9 irrasionaldır."
+   },
+   {
+    "question": "a < 0 olarsa, √(4a²) nəyə bərabərdir?",
+    "options": [
+     "2a",
+     "4a",
+     "−4a",
+     "−2a"
+    ],
+    "correct_index": 3,
+    "explanation": "√(4a²) = 2|a|, a mənfi olduğu üçün |a| = −a və nəticə −2a."
+   },
+   {
+    "question": "√(3 + 2√2) ifadəsini sadələşdirin.",
+    "options": [
+     "√2 + √3",
+     "2 + √2",
+     "1 + √2",
+     "1 + 2√2"
+    ],
+    "correct_index": 2,
+    "explanation": "(1 + √2)² = 1 + 2√2 + 2 = 3 + 2√2, deməli kök 1 + √2-dir."
+   },
+   {
+    "question": "√87 hansı ardıcıl natural ədədlər arasındadır?",
+    "options": [
+     "8 və 9",
+     "9 və 10",
+     "10 və 11",
+     "7 və 8"
+    ],
+    "correct_index": 1,
+    "explanation": "81 < 87 < 100, deməli 9 < √87 < 10."
+   }
+  ]
+ },
+ {
+  "title": "The Water Cycle and Weather",
+  "language": "en",
+  "subject": "Geography",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 180,
+  "questions": [
+   {
+    "question": "What is it called when liquid water turns into water vapour?",
+    "options": [
+     "Condensation",
+     "Precipitation",
+     "Evaporation",
+     "Collection"
+    ],
+    "correct_index": 2,
+    "explanation": "Heat from the Sun gives water enough energy to turn into a gas; this is evaporation."
+   },
+   {
+    "question": "What forms when water vapour in the air cools and condenses?",
+    "options": [
+     "Clouds",
+     "Lakes",
+     "Glaciers",
+     "Rainbows"
+    ],
+    "correct_index": 0,
+    "explanation": "Cooling vapour condenses into tiny droplets, which group together as clouds."
+   },
+   {
+    "question": "Which of these is NOT a form of precipitation?",
+    "options": [
+     "Rain",
+     "Snow",
+     "Hail",
+     "Fog"
+    ],
+    "correct_index": 3,
+    "explanation": "Precipitation is water falling from clouds; fog is a cloud at ground level and does not fall."
+   },
+   {
+    "question": "What is the main source of energy that drives the water cycle?",
+    "options": [
+     "The Moon",
+     "The Sun",
+     "Earth's core",
+     "The wind"
+    ],
+    "correct_index": 1,
+    "explanation": "The Sun's heat evaporates water and keeps the whole cycle moving."
+   },
+   {
+    "question": "What is water vapour released from the leaves of plants called?",
+    "options": [
+     "Infiltration",
+     "Transpiration",
+     "Runoff",
+     "Sublimation"
+    ],
+    "correct_index": 1,
+    "explanation": "Plants lose water through tiny pores in their leaves; this is transpiration."
+   },
+   {
+    "question": "Which instrument measures air pressure?",
+    "options": [
+     "Thermometer",
+     "Rain gauge",
+     "Anemometer",
+     "Barometer"
+    ],
+    "correct_index": 3,
+    "explanation": "A barometer measures air pressure; falling pressure often means bad weather."
+   },
+   {
+    "question": "What is water that soaks into the ground and is stored in rocks called?",
+    "options": [
+     "Groundwater",
+     "Surface runoff",
+     "Water vapour",
+     "Sea ice"
+    ],
+    "correct_index": 0,
+    "explanation": "Water that infiltrates the soil and fills spaces in rocks is groundwater."
+   },
+   {
+    "question": "What does humidity tell us about the air?",
+    "options": [
+     "Its temperature",
+     "Its wind speed",
+     "How much water vapour it holds",
+     "Its pressure"
+    ],
+    "correct_index": 2,
+    "explanation": "Humidity is the amount of water vapour in the air."
+   },
+   {
+    "question": "Where is most of Earth's water found?",
+    "options": [
+     "Rivers and lakes",
+     "Glaciers",
+     "The atmosphere",
+     "Oceans"
+    ],
+    "correct_index": 3,
+    "explanation": "About 97% of Earth's water is salt water in the oceans."
+   }
+  ]
+ },
+ {
+  "title": "World War II: Key Events",
+  "language": "en",
+  "subject": "History",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 250,
+  "questions": [
+   {
+    "question": "Which event in September 1939 made Britain and France declare war on Germany?",
+    "options": [
+     "The invasion of France",
+     "The invasion of Poland",
+     "The attack on Pearl Harbor",
+     "The annexation of Austria"
+    ],
+    "correct_index": 1,
+    "explanation": "Germany invaded Poland on 1 September 1939; Britain and France declared war two days later."
+   },
+   {
+    "question": "What is the 1940 air battle in which the RAF defeated the Luftwaffe called?",
+    "options": [
+     "Operation Barbarossa",
+     "Battle of Midway",
+     "Battle of El Alamein",
+     "Battle of Britain"
+    ],
+    "correct_index": 3,
+    "explanation": "In the Battle of Britain (summer–autumn 1940) the RAF stopped Germany gaining control of the skies."
+   },
+   {
+    "question": "Operation Barbarossa (June 1941) was Germany's invasion of which country?",
+    "options": [
+     "Soviet Union",
+     "Poland",
+     "Norway",
+     "Greece"
+    ],
+    "correct_index": 0,
+    "explanation": "On 22 June 1941 Germany launched Operation Barbarossa against the Soviet Union."
+   },
+   {
+    "question": "On what date did Japan attack Pearl Harbor?",
+    "options": [
+     "1 September 1939",
+     "22 June 1941",
+     "7 December 1941",
+     "6 June 1944"
+    ],
+    "correct_index": 2,
+    "explanation": "Japan attacked the US base at Pearl Harbor on 7 December 1941, bringing the USA into the war."
+   },
+   {
+    "question": "In which city did the German 6th Army surrender in February 1943?",
+    "options": [
+     "Moscow",
+     "Kursk",
+     "Stalingrad",
+     "Leningrad"
+    ],
+    "correct_index": 2,
+    "explanation": "The German defeat at Stalingrad was a major turning point on the Eastern Front."
+   },
+   {
+    "question": "In which 1942 battle did the US Navy sink four Japanese aircraft carriers?",
+    "options": [
+     "Battle of Midway",
+     "Battle of the Atlantic",
+     "Battle of Jutland",
+     "Battle of Leyte Gulf"
+    ],
+    "correct_index": 0,
+    "explanation": "At Midway in June 1942 the US sank four Japanese carriers, turning the tide in the Pacific."
+   },
+   {
+    "question": "In which region of France did the D-Day landings of 6 June 1944 take place?",
+    "options": [
+     "Brittany",
+     "Provence",
+     "Alsace",
+     "Normandy"
+    ],
+    "correct_index": 3,
+    "explanation": "Allied troops landed on the beaches of Normandy on D-Day."
+   },
+   {
+    "question": "Which February 1945 conference brought Roosevelt, Churchill and Stalin together to plan post-war Europe?",
+    "options": [
+     "Potsdam Conference",
+     "Yalta Conference",
+     "Tehran Conference",
+     "Munich Conference"
+    ],
+    "correct_index": 1,
+    "explanation": "The Yalta Conference in Crimea (February 1945) planned the post-war division of Germany."
+   },
+   {
+    "question": "On which Japanese city was the first atomic bomb dropped, on 6 August 1945?",
+    "options": [
+     "Hiroshima",
+     "Nagasaki",
+     "Tokyo",
+     "Osaka"
+    ],
+    "correct_index": 0,
+    "explanation": "The USA dropped the first atomic bomb on Hiroshima; Nagasaki was hit three days later."
+   },
+   {
+    "question": "On which date is V-E Day, Victory in Europe, marked?",
+    "options": [
+     "2 September 1945",
+     "6 August 1945",
+     "8 May 1945",
+     "30 April 1945"
+    ],
+    "correct_index": 2,
+    "explanation": "Germany's unconditional surrender took effect on 8 May 1945, celebrated as V-E Day."
+   }
+  ]
+ },
+ {
+  "title": "Arithmetic and Geometric Sequences",
+  "language": "en",
+  "subject": "Mathematics",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 480,
+  "questions": [
+   {
+    "question": "An arithmetic sequence has a₁ = 7 and d = 4. What is a₂₀?",
+    "options": [
+     "79",
+     "87",
+     "83",
+     "76"
+    ],
+    "correct_index": 2,
+    "explanation": "a₂₀ = a₁ + 19d = 7 + 19·4 = 83."
+   },
+   {
+    "question": "In an arithmetic sequence a₃ = 11 and a₈ = 31. What is a₁?",
+    "options": [
+     "3",
+     "4",
+     "7",
+     "−1"
+    ],
+    "correct_index": 0,
+    "explanation": "5d = 31 − 11 = 20, so d = 4 and a₁ = 11 − 2·4 = 3."
+   },
+   {
+    "question": "What is the sum of the first 25 terms of 2, 5, 8, 11, …?",
+    "options": [
+     "925",
+     "975",
+     "1900",
+     "950"
+    ],
+    "correct_index": 3,
+    "explanation": "S₂₅ = 25/2 · (2·2 + 24·3) = 12.5 · 76 = 950."
+   },
+   {
+    "question": "A geometric sequence has a₁ = 3 and r = 2. What is a₈?",
+    "options": [
+     "768",
+     "384",
+     "192",
+     "256"
+    ],
+    "correct_index": 1,
+    "explanation": "a₈ = 3 · 2⁷ = 3 · 128 = 384."
+   },
+   {
+    "question": "In a geometric sequence a₂ = 12 and a₅ = 324. What is a₁?",
+    "options": [
+     "3",
+     "6",
+     "2",
+     "4"
+    ],
+    "correct_index": 3,
+    "explanation": "r³ = 324/12 = 27, so r = 3 and a₁ = 12/3 = 4."
+   },
+   {
+    "question": "What is the sum of the infinite series 18 + 6 + 2 + …?",
+    "options": [
+     "24",
+     "27",
+     "36",
+     "26"
+    ],
+    "correct_index": 1,
+    "explanation": "r = 1/3, so S = 18 / (1 − 1/3) = 18 / (2/3) = 27."
+   },
+   {
+    "question": "What is the sum of the first 6 terms of 5, 10, 20, …?",
+    "options": [
+     "315",
+     "320",
+     "155",
+     "635"
+    ],
+    "correct_index": 0,
+    "explanation": "S₆ = 5(2⁶ − 1)/(2 − 1) = 5 · 63 = 315."
+   },
+   {
+    "question": "How many terms does the sequence 13, 19, 25, …, 199 have?",
+    "options": [
+     "31",
+     "33",
+     "32",
+     "30"
+    ],
+    "correct_index": 2,
+    "explanation": "n = (199 − 13)/6 + 1 = 31 + 1 = 32."
+   },
+   {
+    "question": "2x + 1, 5x − 2 and 6x + 3 are consecutive terms of an arithmetic sequence. Find x.",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "2"
+    ],
+    "correct_index": 1,
+    "explanation": "2(5x − 2) = (2x + 1) + (6x + 3) gives 10x − 4 = 8x + 4, so x = 4 (terms 9, 18, 27)."
+   },
+   {
+    "question": "The positive numbers 4, x, 25 form a geometric sequence. Find x.",
+    "options": [
+     "14.5",
+     "12",
+     "21",
+     "10"
+    ],
+    "correct_index": 3,
+    "explanation": "x² = 4 · 25 = 100, so x = 10 (ratio 2.5)."
+   },
+   {
+    "question": "What is the sum of all two-digit multiples of 7?",
+    "options": [
+     "728",
+     "735",
+     "784",
+     "700"
+    ],
+    "correct_index": 0,
+    "explanation": "14, 21, …, 98 has 13 terms; sum = 13 · (14 + 98)/2 = 13 · 56 = 728."
+   },
+   {
+    "question": "An infinite geometric series has first term 10 and sum 25. What is r?",
+    "options": [
+     "0.4",
+     "2.5",
+     "0.6",
+     "1.5"
+    ],
+    "correct_index": 2,
+    "explanation": "10/(1 − r) = 25 gives 1 − r = 0.4, so r = 0.6."
+   }
+  ]
+ },
+ {
+  "title": "Les états de la matière",
+  "language": "fr",
+  "subject": "Physique-Chimie",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 120,
+  "questions": [
+   {
+    "question": "Quels sont les trois états principaux de la matière ?",
+    "options": [
+     "Solide, mou et gazeux",
+     "Liquide, vapeur et fumée",
+     "Solide, liquide et gazeux",
+     "Dur, liquide et invisible"
+    ],
+    "correct_index": 2,
+    "explanation": "La matière se présente principalement sous trois états : solide, liquide et gazeux."
+   },
+   {
+    "question": "Comment appelle-t-on le passage de l'état solide à l'état liquide ?",
+    "options": [
+     "La fusion",
+     "La solidification",
+     "La vaporisation",
+     "La liquéfaction"
+    ],
+    "correct_index": 0,
+    "explanation": "La fusion est le passage de l'état solide à l'état liquide, par exemple la glace qui fond."
+   },
+   {
+    "question": "À quelle température la glace pure fond-elle (pression normale) ?",
+    "options": [
+     "100 °C",
+     "−10 °C",
+     "4 °C",
+     "0 °C"
+    ],
+    "correct_index": 3,
+    "explanation": "Sous pression normale, l'eau pure change d'état à 0 °C : la glace fond et l'eau se solidifie."
+   },
+   {
+    "question": "Quelle propriété caractérise un liquide au repos ?",
+    "options": [
+     "Il possède une forme propre",
+     "Sa surface libre est plane et horizontale",
+     "Il occupe tout le volume disponible",
+     "Il est toujours incolore"
+    ],
+    "correct_index": 1,
+    "explanation": "Un liquide prend la forme du récipient et, au repos, sa surface libre est plane et horizontale."
+   },
+   {
+    "question": "Quel état de la matière n'a ni forme propre ni volume propre ?",
+    "options": [
+     "L'état gazeux",
+     "L'état liquide",
+     "L'état solide",
+     "L'état de poudre"
+    ],
+    "correct_index": 0,
+    "explanation": "Un gaz occupe tout l'espace disponible : il n'a ni forme ni volume propres et il est compressible."
+   },
+   {
+    "question": "Quel changement d'état forme la buée sur une vitre froide ?",
+    "options": [
+     "La solidification",
+     "La fusion",
+     "La liquéfaction",
+     "La vaporisation"
+    ],
+    "correct_index": 2,
+    "explanation": "La vapeur d'eau de l'air se refroidit au contact de la vitre et devient liquide : c'est la liquéfaction."
+   }
+  ]
+ },
+ {
+  "title": "Le siècle des Lumières",
+  "language": "fr",
+  "subject": "Histoire",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 125,
+  "questions": [
+   {
+    "question": "Quel philosophe des Lumières a écrit « Du contrat social » (1762) ?",
+    "options": [
+     "Jean-Jacques Rousseau",
+     "Voltaire",
+     "Montesquieu",
+     "Denis Diderot"
+    ],
+    "correct_index": 0,
+    "explanation": "Rousseau publie « Du contrat social » en 1762 : la souveraineté y appartient au peuple."
+   },
+   {
+    "question": "Qui a dirigé l'Encyclopédie avec Denis Diderot ?",
+    "options": [
+     "Voltaire",
+     "Montesquieu",
+     "D'Alembert",
+     "Condorcet"
+    ],
+    "correct_index": 2,
+    "explanation": "Diderot et d'Alembert dirigent l'Encyclopédie, publiée à partir de 1751, pour diffuser les savoirs."
+   },
+   {
+    "question": "Quelle idée Montesquieu défend-il pour éviter le despotisme ?",
+    "options": [
+     "La monarchie de droit divin",
+     "La séparation des pouvoirs",
+     "La suppression des parlements",
+     "L'union du trône et de l'Église"
+    ],
+    "correct_index": 1,
+    "explanation": "Dans « De l'esprit des lois » (1748), Montesquieu propose de séparer les pouvoirs législatif, exécutif et judiciaire."
+   },
+   {
+    "question": "Dans quelle affaire Voltaire défend-il un protestant injustement exécuté ?",
+    "options": [
+     "L'affaire Dreyfus",
+     "L'affaire des Poisons",
+     "L'affaire du Collier",
+     "L'affaire Calas"
+    ],
+    "correct_index": 3,
+    "explanation": "Jean Calas, protestant, est exécuté en 1762 ; Voltaire obtient sa réhabilitation et écrit le « Traité sur la tolérance »."
+   },
+   {
+    "question": "Quel « despote éclairé » a accueilli Voltaire à sa cour ?",
+    "options": [
+     "Frédéric II de Prusse",
+     "Louis XIV",
+     "Philippe II d'Espagne",
+     "Napoléon Ier"
+    ],
+    "correct_index": 0,
+    "explanation": "Frédéric II, roi de Prusse, correspond avec les philosophes et accueille Voltaire à Potsdam de 1750 à 1753."
+   }
+  ]
+ },
+ {
+  "title": "Vecteurs et translations",
+  "language": "fr",
+  "subject": "Mathématiques",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 800,
+  "questions": [
+   {
+    "question": "A(2 ; −1) et B(5 ; 3). Quelles sont les coordonnées du vecteur AB ?",
+    "options": [
+     "(3 ; 4)",
+     "(−3 ; −4)",
+     "(7 ; 2)",
+     "(3 ; 2)"
+    ],
+    "correct_index": 0,
+    "explanation": "AB a pour coordonnées (xB − xA ; yB − yA) = (5 − 2 ; 3 − (−1)) = (3 ; 4)."
+   },
+   {
+    "question": "Quelle est la norme du vecteur u(−5 ; 12) ?",
+    "options": [
+     "17",
+     "7",
+     "13",
+     "√119"
+    ],
+    "correct_index": 2,
+    "explanation": "‖u‖ = √((−5)² + 12²) = √(25 + 144) = √169 = 13."
+   },
+   {
+    "question": "La translation qui envoie A(−2 ; 1) sur B(3 ; −4) envoie C(0 ; 5) sur :",
+    "options": [
+     "(−5 ; 10)",
+     "(5 ; 0)",
+     "(1 ; 0)",
+     "(5 ; 10)"
+    ],
+    "correct_index": 1,
+    "explanation": "Le vecteur de la translation est AB(5 ; −5), donc C' = (0 + 5 ; 5 − 5) = (5 ; 0)."
+   },
+   {
+    "question": "À quoi est égal le vecteur AB − CB + CA ?",
+    "options": [
+     "Le vecteur 2AC",
+     "Le vecteur AB",
+     "Le vecteur 2CA",
+     "Le vecteur nul"
+    ],
+    "correct_index": 3,
+    "explanation": "AB − CB = AB + BC = AC (Chasles), puis AC + CA = AA = 0."
+   },
+   {
+    "question": "ABCD est un parallélogramme si et seulement si :",
+    "options": [
+     "vecteur AB = vecteur DC",
+     "vecteur AB = vecteur CD",
+     "vecteur AC = vecteur BD",
+     "vecteur AD = vecteur CB"
+    ],
+    "correct_index": 0,
+    "explanation": "ABCD est un parallélogramme (éventuellement aplati) si et seulement si AB = DC en vecteurs."
+   },
+   {
+    "question": "A(1 ; 2), B(4 ; 3), C(6 ; 7). Quel point D rend ABCD parallélogramme ?",
+    "options": [
+     "D(9 ; 8)",
+     "D(3 ; 6)",
+     "D(−1 ; −2)",
+     "D(5 ; 4)"
+    ],
+    "correct_index": 1,
+    "explanation": "AB = DC donne D = A + C − B = (1 + 6 − 4 ; 2 + 7 − 3) = (3 ; 6)."
+   },
+   {
+    "question": "A(−3 ; 5) et B(7 ; −1). Quelles sont les coordonnées du milieu de [AB] ?",
+    "options": [
+     "(5 ; −3)",
+     "(4 ; 4)",
+     "(2 ; 2)",
+     "(10 ; −6)"
+    ],
+    "correct_index": 2,
+    "explanation": "Milieu : ((−3 + 7)/2 ; (5 + (−1))/2) = (4/2 ; 4/2) = (2 ; 2)."
+   },
+   {
+    "question": "u(2 ; −3) et v(−6 ; k) sont colinéaires pour k égal à :",
+    "options": [
+     "9",
+     "−9",
+     "4",
+     "−4"
+    ],
+    "correct_index": 0,
+    "explanation": "det(u, v) = 2k − (−3)(−6) = 2k − 18 = 0, donc k = 9 (en effet v = −3u)."
+   },
+   {
+    "question": "Que vaut le déterminant de u(3 ; 5) et v(−2 ; 4) ?",
+    "options": [
+     "2",
+     "−22",
+     "14",
+     "22"
+    ],
+    "correct_index": 3,
+    "explanation": "det(u, v) = 3 × 4 − 5 × (−2) = 12 + 10 = 22."
+   },
+   {
+    "question": "A(1 ; 1), B(3 ; 5) et C(x ; 11) sont alignés pour x égal à :",
+    "options": [
+     "5",
+     "6",
+     "11",
+     "4"
+    ],
+    "correct_index": 1,
+    "explanation": "AB(2 ; 4) et AC(x − 1 ; 10) : det = 2 × 10 − 4(x − 1) = 0, donc 4x = 24 et x = 6."
+   },
+   {
+    "question": "La translation de vecteur u suivie de celle de vecteur v est la translation de vecteur :",
+    "options": [
+     "u − v",
+     "v − u",
+     "2(u + v)",
+     "u + v"
+    ],
+    "correct_index": 3,
+    "explanation": "Enchaîner deux translations revient à faire la translation de vecteur somme u + v."
+   },
+   {
+    "question": "Par une translation, l'image d'une droite d est :",
+    "options": [
+     "une droite perpendiculaire à d",
+     "une droite sécante à d",
+     "une droite parallèle à d",
+     "une droite passant par l'origine"
+    ],
+    "correct_index": 2,
+    "explanation": "Une translation transforme une droite en une droite parallèle (ou confondue si le vecteur la dirige)."
+   },
+   {
+    "question": "u(2x − 1 ; 3) et v(5 ; y + 1) sont égaux si :",
+    "options": [
+     "x = 3 et y = 2",
+     "x = 2 et y = 3",
+     "x = 3 et y = 4",
+     "x = 2 et y = 2"
+    ],
+    "correct_index": 0,
+    "explanation": "Deux vecteurs égaux ont les mêmes coordonnées : 2x − 1 = 5 donne x = 3 et y + 1 = 3 donne y = 2."
+   },
+   {
+    "question": "u(1 ; −2) et v(3 ; 4). Coordonnées de 2u − v ?",
+    "options": [
+     "(5 ; 0)",
+     "(−1 ; −8)",
+     "(−1 ; 0)",
+     "(1 ; 8)"
+    ],
+    "correct_index": 1,
+    "explanation": "2u − v = (2 × 1 − 3 ; 2 × (−2) − 4) = (−1 ; −8)."
+   },
+   {
+    "question": "ABC est un triangle et I le milieu de [BC]. AB + AC est égal à :",
+    "options": [
+     "2 AI",
+     "AI",
+     "BC",
+     "2 IA"
+    ],
+    "correct_index": 0,
+    "explanation": "AB + AC = (AI + IB) + (AI + IC) = 2AI, car IB + IC = 0 (I milieu de [BC])."
+   },
+   {
+    "question": "Si les vecteurs AB et CD sont égaux, quel quadrilatère est un parallélogramme ?",
+    "options": [
+     "ABCD",
+     "ACBD",
+     "ADBC",
+     "ABDC"
+    ],
+    "correct_index": 3,
+    "explanation": "AB = CD en vecteurs équivaut à : ABDC est un parallélogramme (éventuellement aplati)."
+   },
+   {
+    "question": "Si ‖u‖ = 4, que vaut ‖−3u‖ ?",
+    "options": [
+     "−12",
+     "7",
+     "12",
+     "1"
+    ],
+    "correct_index": 2,
+    "explanation": "‖ku‖ = |k| × ‖u‖, donc ‖−3u‖ = 3 × 4 = 12 (une norme n'est jamais négative)."
+   },
+   {
+    "question": "Le point M vérifie MA + MB = 0 (vecteurs). Le point M est :",
+    "options": [
+     "le point A",
+     "le symétrique de A par rapport à B",
+     "un point quelconque de (AB)",
+     "le milieu de [AB]"
+    ],
+    "correct_index": 3,
+    "explanation": "MA + MB = 0 signifie MA = BM : M est le milieu du segment [AB]."
+   },
+   {
+    "question": "ABCD est un parallélogramme. AB + AD est égal au vecteur :",
+    "options": [
+     "BD",
+     "DB",
+     "AC",
+     "CA"
+    ],
+    "correct_index": 2,
+    "explanation": "Règle du parallélogramme : AB + AD = AB + BC = AC, car AD = BC."
+   },
+   {
+    "question": "u(1 ; 3), v(2 ; −1), w(8 ; 3). Pour quels réels a et b a·u + b·v = w ?",
+    "options": [
+     "a = 3 et b = 2",
+     "a = 2 et b = 3",
+     "a = 4 et b = 2",
+     "a = 2 et b = −3"
+    ],
+    "correct_index": 1,
+    "explanation": "On résout a + 2b = 8 et 3a − b = 3 : a = 2, b = 3. Vérification : 2u + 3v = (2 + 6 ; 6 − 3) = (8 ; 3)."
+   }
+  ]
+ },
+ {
+  "title": "Древний Египет",
+  "language": "ru",
+  "subject": "История",
+  "grade": 5,
+  "difficulty": "Asan",
+  "time_seconds": 280,
+  "questions": [
+   {
+    "question": "Какая река была основой жизни Древнего Египта?",
+    "options": [
+     "Тигр",
+     "Нил",
+     "Евфрат",
+     "Инд"
+    ],
+    "correct_index": 1,
+    "explanation": "Египет располагался в долине Нила: река давала воду, плодородную почву и служила главной дорогой."
+   },
+   {
+    "question": "Как назывался правитель Древнего Египта?",
+    "options": [
+     "Консул",
+     "Шах",
+     "Хан",
+     "Фараон"
+    ],
+    "correct_index": 3,
+    "explanation": "Верховного правителя Египта называли фараоном и почитали как сына бога Солнца."
+   },
+   {
+    "question": "Для какого фараона построена самая большая пирамида в Гизе?",
+    "options": [
+     "Хеопса (Хуфу)",
+     "Тутанхамона",
+     "Рамсеса II",
+     "Эхнатона"
+    ],
+    "correct_index": 0,
+    "explanation": "Великая пирамида в Гизе построена для фараона Хеопса около 4,5 тысяч лет назад."
+   },
+   {
+    "question": "Как называется древнеегипетское письмо?",
+    "options": [
+     "Клинопись",
+     "Руны",
+     "Иероглифы",
+     "Кириллица"
+    ],
+    "correct_index": 2,
+    "explanation": "Египтяне писали иероглифами — знаками-рисунками; клинопись была в Междуречье."
+   },
+   {
+    "question": "Как назывался материал для письма из тростника, росшего у Нила?",
+    "options": [
+     "Пергамент",
+     "Береста",
+     "Шёлк",
+     "Папирус"
+    ],
+    "correct_index": 3,
+    "explanation": "Папирус делали из стеблей одноимённого тростника, склеивая полоски в листы и свитки."
+   },
+   {
+    "question": "Кто первым расшифровал египетские иероглифы?",
+    "options": [
+     "Говард Картер",
+     "Жан-Франсуа Шампольон",
+     "Геродот",
+     "Генрих Шлиман"
+    ],
+    "correct_index": 1,
+    "explanation": "Французский учёный Шампольон расшифровал иероглифы в 1822 году по надписи на Розеттском камне."
+   },
+   {
+    "question": "Примерно когда Верхний и Нижний Египет объединились в одно государство?",
+    "options": [
+     "Около 3000 г. до н. э.",
+     "Около 1000 г. до н. э.",
+     "Около 500 г. до н. э.",
+     "Около 100 г. н. э."
+    ],
+    "correct_index": 0,
+    "explanation": "Единое египетское государство сложилось примерно в 3000 году до нашей эры."
+   },
+   {
+    "question": "Кто был богом Солнца у древних египтян?",
+    "options": [
+     "Осирис",
+     "Анубис",
+     "Ра",
+     "Сет"
+    ],
+    "correct_index": 2,
+    "explanation": "Ра — бог Солнца, по верованиям египтян каждый день плывший по небу в ладье."
+   },
+   {
+    "question": "Какой бог считался царём и судьёй загробного мира?",
+    "options": [
+     "Ра",
+     "Осирис",
+     "Гор",
+     "Тот"
+    ],
+    "correct_index": 1,
+    "explanation": "По мифам, Осирис правил царством мёртвых и судил души умерших."
+   },
+   {
+    "question": "Как называют забальзамированное тело умершего египтянина?",
+    "options": [
+     "Статуя",
+     "Саркофаг",
+     "Сфинкс",
+     "Мумия"
+    ],
+    "correct_index": 3,
+    "explanation": "Египтяне бальзамировали тела, веря, что душе нужно сохранённое тело; так получалась мумия."
+   },
+   {
+    "question": "Чью почти не разграбленную гробницу нашли в 1922 году?",
+    "options": [
+     "Тутанхамона",
+     "Хеопса",
+     "Рамсеса II",
+     "Клеопатры"
+    ],
+    "correct_index": 0,
+    "explanation": "В 1922 году Говард Картер открыл гробницу Тутанхамона с тысячами сокровищ."
+   },
+   {
+    "question": "Как называли египтян, умевших писать и вести учёт?",
+    "options": [
+     "Жрецы",
+     "Вельможи",
+     "Писцы",
+     "Земледельцы"
+    ],
+    "correct_index": 2,
+    "explanation": "Писцы учились письму много лет, вели записи, считали урожай и налоги."
+   },
+   {
+    "question": "Что оставлял на полях разлив Нила?",
+    "options": [
+     "Плодородный ил",
+     "Морскую соль",
+     "Сухой песок",
+     "Мелкие камни"
+    ],
+    "correct_index": 0,
+    "explanation": "После ежегодного разлива на полях оставался ил, который делал почву очень плодородной."
+   },
+   {
+    "question": "Как называется статуя с телом льва и головой человека в Гизе?",
+    "options": [
+     "Обелиск",
+     "Колосс",
+     "Минотавр",
+     "Большой Сфинкс"
+    ],
+    "correct_index": 3,
+    "explanation": "Большой Сфинкс — огромная статуя льва с головой человека рядом с пирамидами Гизы."
+   }
+  ]
+ },
+ {
+  "title": "Простые механизмы: рычаг и блок",
+  "language": "ru",
+  "subject": "Физика",
+  "grade": 7,
+  "difficulty": "Orta",
+  "time_seconds": 125,
+  "questions": [
+   {
+    "question": "На рычаг действует сила 20 Н с плечом 30 см. Какую силу надо приложить с плечом 60 см для равновесия?",
+    "options": [
+     "40 Н",
+     "20 Н",
+     "10 Н",
+     "5 Н"
+    ],
+    "correct_index": 2,
+    "explanation": "Условие равновесия: F₁·l₁ = F₂·l₂, F₂ = 20·30/60 = 10 Н."
+   },
+   {
+    "question": "Что даёт неподвижный блок?",
+    "options": [
+     "Меняет направление силы, выигрыша в силе нет",
+     "Выигрыш в силе в 2 раза",
+     "Выигрыш в силе и в пути",
+     "Выигрыш в работе в 2 раза"
+    ],
+    "correct_index": 0,
+    "explanation": "Плечи сил у неподвижного блока равны радиусу, поэтому он лишь меняет направление силы."
+   },
+   {
+    "question": "Груз весом 300 Н поднимают подвижным блоком. Какую силу нужно приложить? (трение и вес блока не учитывать)",
+    "options": [
+     "300 Н",
+     "600 Н",
+     "75 Н",
+     "150 Н"
+    ],
+    "correct_index": 3,
+    "explanation": "Подвижный блок даёт выигрыш в силе в 2 раза: 300 Н : 2 = 150 Н."
+   },
+   {
+    "question": "Груз поднимают подвижным блоком на 2 м. На сколько нужно вытянуть конец верёвки?",
+    "options": [
+     "На 2 м",
+     "На 4 м",
+     "На 1 м",
+     "На 8 м"
+    ],
+    "correct_index": 1,
+    "explanation": "Золотое правило механики: выигрыш в силе в 2 раза даёт проигрыш в пути в 2 раза, 2·2 = 4 м."
+   },
+   {
+    "question": "Сила 5 Н действует на рычаг с плечом 0,4 м. Чему равен момент силы?",
+    "options": [
+     "12,5 Н·м",
+     "20 Н·м",
+     "2 Н·м",
+     "0,2 Н·м"
+    ],
+    "correct_index": 2,
+    "explanation": "Момент силы M = F·l = 5 Н · 0,4 м = 2 Н·м."
+   }
+  ]
+ },
+ {
+  "title": "Логарифмы и их свойства",
+  "language": "ru",
+  "subject": "Алгебра",
+  "grade": 11,
+  "difficulty": "Çətin",
+  "time_seconds": 440,
+  "questions": [
+   {
+    "question": "Вычислите: log₂32 + log₃(1/9)",
+    "options": [
+     "3",
+     "7",
+     "−3",
+     "4"
+    ],
+    "correct_index": 0,
+    "explanation": "log₂32 = 5, log₃(1/9) = −2, поэтому 5 + (−2) = 3."
+   },
+   {
+    "question": "Вычислите: log₆4 + log₆9",
+    "options": [
+     "log₆13",
+     "3",
+     "2",
+     "1"
+    ],
+    "correct_index": 2,
+    "explanation": "Сумма логарифмов: log₆(4·9) = log₆36 = 2."
+   },
+   {
+    "question": "Вычислите: 5^(log₅7 + 1)",
+    "options": [
+     "12",
+     "8",
+     "7",
+     "35"
+    ],
+    "correct_index": 3,
+    "explanation": "5^(log₅7 + 1) = 5^(log₅7)·5 = 7·5 = 35."
+   },
+   {
+    "question": "Решите уравнение: log₂(x + 3) + log₂(x − 3) = 4",
+    "options": [
+     "−5 и 5",
+     "5",
+     "−5",
+     "4"
+    ],
+    "correct_index": 1,
+    "explanation": "(x + 3)(x − 3) = 16, x² = 25; x = −5 не входит в ОДЗ (x > 3), значит x = 5."
+   },
+   {
+    "question": "Найдите область определения функции y = log₀,₅(4 − x²)",
+    "options": [
+     "[−2; 2]",
+     "(−2; 2)",
+     "(−∞; −2) ∪ (2; +∞)",
+     "(0; 2)"
+    ],
+    "correct_index": 1,
+    "explanation": "Нужно 4 − x² > 0, то есть x² < 4, откуда −2 < x < 2."
+   },
+   {
+    "question": "Известно, что logₐb = 3 и logₐc = 2. Найдите logₐ(b²/c).",
+    "options": [
+     "8",
+     "1",
+     "2",
+     "4"
+    ],
+    "correct_index": 3,
+    "explanation": "logₐ(b²/c) = 2·logₐb − logₐc = 2·3 − 2 = 4."
+   },
+   {
+    "question": "Вычислите: log₄8",
+    "options": [
+     "3/2",
+     "2/3",
+     "2",
+     "1/2"
+    ],
+    "correct_index": 0,
+    "explanation": "log₄8 = log₂8 / log₂4 = 3/2."
+   },
+   {
+    "question": "Какое неравенство верно?",
+    "options": [
+     "log₂0,5 > 0",
+     "lg3 > 1",
+     "log₁/₃5 > log₁/₃7",
+     "log₃2 > 1"
+    ],
+    "correct_index": 2,
+    "explanation": "При основании 1/3 < 1 логарифм убывает, поэтому log₁/₃5 > log₁/₃7; остальные неверны (log₂0,5 = −1, lg3 ≈ 0,48, log₃2 ≈ 0,63)."
+   },
+   {
+    "question": "Решите неравенство: log₂(x − 1) < 3",
+    "options": [
+     "(−∞; 9)",
+     "(9; +∞)",
+     "(1; 8)",
+     "(1; 9)"
+    ],
+    "correct_index": 3,
+    "explanation": "0 < x − 1 < 2³ = 8, откуда 1 < x < 9."
+   },
+   {
+    "question": "Вычислите: log₂3 · log₃4 · log₄8",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "24"
+    ],
+    "correct_index": 0,
+    "explanation": "По формуле перехода произведение равно log₂8 = 3."
+   },
+   {
+    "question": "Найдите сумму корней уравнения lg²x − 3·lg x + 2 = 0",
+    "options": [
+     "3",
+     "110",
+     "1000",
+     "12"
+    ],
+    "correct_index": 1,
+    "explanation": "Пусть t = lg x: t² − 3t + 2 = 0, t = 1 или t = 2, то есть x = 10 или x = 100; сумма 110."
+   }
+  ]
+ },
+ {
+  "title": "Flüsse und Gebirge Europas",
+  "language": "de",
+  "subject": "Erdkunde",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 260,
+  "questions": [
+   {
+    "question": "Welcher ist der längste Fluss Europas?",
+    "options": [
+     "Wolga",
+     "Donau",
+     "Rhein",
+     "Dnepr"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Wolga ist rund 3500 km lang und damit der längste Fluss Europas."
+   },
+   {
+    "question": "In welches Meer mündet die Donau?",
+    "options": [
+     "Nordsee",
+     "Mittelmeer",
+     "Schwarzes Meer",
+     "Ostsee"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Donau mündet in Rumänien mit einem großen Delta ins Schwarze Meer."
+   },
+   {
+    "question": "Welches Gebirge liegt an der Grenze zwischen Spanien und Frankreich?",
+    "options": [
+     "Alpen",
+     "Pyrenäen",
+     "Apennin",
+     "Karpaten"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Pyrenäen bilden die natürliche Grenze zwischen Spanien und Frankreich."
+   },
+   {
+    "question": "Wie heißt der höchste Berg der Alpen?",
+    "options": [
+     "Matterhorn",
+     "Zugspitze",
+     "Großglockner",
+     "Mont Blanc"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Mont Blanc ist mit etwa 4800 m der höchste Berg der Alpen."
+   },
+   {
+    "question": "Welcher Fluss fließt durch Paris?",
+    "options": [
+     "Seine",
+     "Loire",
+     "Rhone",
+     "Garonne"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Seine fließt mitten durch Paris und mündet in den Ärmelkanal."
+   },
+   {
+    "question": "Welches Gebirge gilt als Grenze zwischen Europa und Asien?",
+    "options": [
+     "Kaukasus",
+     "Karpaten",
+     "Ural",
+     "Balkan"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Ural zieht sich von Norden nach Süden durch Russland und trennt Europa von Asien."
+   },
+   {
+    "question": "In welches Meer mündet der Rhein?",
+    "options": [
+     "Ostsee",
+     "Nordsee",
+     "Mittelmeer",
+     "Schwarzes Meer"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Rhein mündet in den Niederlanden in die Nordsee."
+   },
+   {
+    "question": "Welcher Fluss fließt durch London?",
+    "options": [
+     "Severn",
+     "Tyne",
+     "Mersey",
+     "Themse"
+    ],
+    "correct_index": 3,
+    "explanation": "London liegt an der Themse, dem bekanntesten Fluss Englands."
+   },
+   {
+    "question": "Zu welchem Gebirge gehört die Zugspitze, Deutschlands höchster Berg?",
+    "options": [
+     "Alpen",
+     "Harz",
+     "Schwarzwald",
+     "Erzgebirge"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Zugspitze (2962 m) liegt in den Bayerischen Alpen an der Grenze zu Österreich."
+   },
+   {
+    "question": "Welches Gebirge zieht sich in einem großen Bogen durch Rumänien?",
+    "options": [
+     "Pyrenäen",
+     "Karpaten",
+     "Dinariden",
+     "Vogesen"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Karpaten verlaufen bogenförmig durch die Slowakei, die Ukraine und Rumänien."
+   },
+   {
+    "question": "Durch welche Hauptstadt fließt die Moldau?",
+    "options": [
+     "Wien",
+     "Budapest",
+     "Prag",
+     "Warschau"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Moldau ist der Fluss Tschechiens und fließt durch Prag."
+   },
+   {
+    "question": "Welcher Fluss bildet einen großen Teil der Grenze zwischen Deutschland und Polen?",
+    "options": [
+     "Elbe",
+     "Weser",
+     "Weichsel",
+     "Oder"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Oder (mit der Neiße) bildet die deutsch-polnische Grenze."
+   },
+   {
+    "question": "Welches Gebirge durchzieht Italien der Länge nach?",
+    "options": [
+     "Apennin",
+     "Alpen",
+     "Pyrenäen",
+     "Ural"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Apennin verläuft wie ein Rückgrat von Norden nach Süden durch Italien."
+   }
+  ]
+ },
+ {
+  "title": "Die Weimarer Republik",
+  "language": "de",
+  "subject": "Geschichte",
+  "grade": 9,
+  "difficulty": "Orta",
+  "time_seconds": 150,
+  "questions": [
+   {
+    "question": "Wer war der erste Reichspräsident der Weimarer Republik?",
+    "options": [
+     "Paul von Hindenburg",
+     "Friedrich Ebert",
+     "Gustav Stresemann",
+     "Philipp Scheidemann"
+    ],
+    "correct_index": 1,
+    "explanation": "Friedrich Ebert (SPD) wurde 1919 von der Nationalversammlung zum ersten Reichspräsidenten gewählt."
+   },
+   {
+    "question": "Was war bei der Wahl zur Nationalversammlung 1919 neu?",
+    "options": [
+     "Frauen durften erstmals wählen",
+     "Es gab erstmals geheime Wahlen",
+     "Nur Adlige durften wählen",
+     "Das Wahlalter lag bei 25 Jahren"
+    ],
+    "correct_index": 0,
+    "explanation": "1919 durften Frauen in Deutschland zum ersten Mal wählen und gewählt werden."
+   },
+   {
+    "question": "In welchem Jahr erreichte die Hyperinflation ihren Höhepunkt?",
+    "options": [
+     "1919",
+     "1926",
+     "1929",
+     "1923"
+    ],
+    "correct_index": 3,
+    "explanation": "1923 kostete ein Brot zeitweise Milliarden Mark; Ende 1923 wurde die Rentenmark eingeführt."
+   },
+   {
+    "question": "Welcher Artikel der Verfassung erlaubte dem Reichspräsidenten Notverordnungen?",
+    "options": [
+     "Artikel 1",
+     "Artikel 22",
+     "Artikel 48",
+     "Artikel 109"
+    ],
+    "correct_index": 2,
+    "explanation": "Artikel 48 gab dem Reichspräsidenten Notstandsrechte, die ab 1930 häufig genutzt wurden."
+   },
+   {
+    "question": "Welcher Außenminister erhielt 1926 den Friedensnobelpreis?",
+    "options": [
+     "Walther Rathenau",
+     "Gustav Stresemann",
+     "Heinrich Brüning",
+     "Matthias Erzberger"
+    ],
+    "correct_index": 1,
+    "explanation": "Stresemann erhielt den Preis für die Verständigung mit Frankreich, z. B. im Vertrag von Locarno."
+   },
+   {
+    "question": "Wer ernannte Hitler am 30. Januar 1933 zum Reichskanzler?",
+    "options": [
+     "Friedrich Ebert",
+     "Franz von Papen",
+     "Kurt von Schleicher",
+     "Paul von Hindenburg"
+    ],
+    "correct_index": 3,
+    "explanation": "Reichspräsident Hindenburg ernannte Hitler zum Reichskanzler – das Ende der Republik begann."
+   }
+  ]
+ },
+ {
+  "title": "Geschwindigkeit und Beschleunigung",
+  "language": "de",
+  "subject": "Physik",
+  "grade": 9,
+  "difficulty": "Çətin",
+  "time_seconds": 800,
+  "questions": [
+   {
+    "question": "Wie viel sind 72 km/h in m/s?",
+    "options": [
+     "20 m/s",
+     "7,2 m/s",
+     "25 m/s",
+     "259,2 m/s"
+    ],
+    "correct_index": 0,
+    "explanation": "72 km/h : 3,6 = 20 m/s."
+   },
+   {
+    "question": "Ein Auto startet aus dem Stand mit a = 2 m/s². Wie schnell ist es nach 5 s?",
+    "options": [
+     "2,5 m/s",
+     "7 m/s",
+     "10 m/s",
+     "25 m/s"
+    ],
+    "correct_index": 2,
+    "explanation": "v = a · t = 2 m/s² · 5 s = 10 m/s."
+   },
+   {
+    "question": "Ein Körper startet aus der Ruhe mit a = 4 m/s². Welchen Weg legt er in 3 s zurück?",
+    "options": [
+     "18 m",
+     "12 m",
+     "36 m",
+     "6 m"
+    ],
+    "correct_index": 0,
+    "explanation": "s = ½ · a · t² = ½ · 4 · 3² = 18 m."
+   },
+   {
+    "question": "Ein Stein fällt frei (g = 10 m/s²). Wie schnell ist er nach 2 s?",
+    "options": [
+     "5 m/s",
+     "10 m/s",
+     "20 m/s",
+     "40 m/s"
+    ],
+    "correct_index": 2,
+    "explanation": "v = g · t = 10 m/s² · 2 s = 20 m/s."
+   },
+   {
+    "question": "Wie tief fällt ein Stein in 3 s im freien Fall (g = 10 m/s²)?",
+    "options": [
+     "45 m",
+     "30 m",
+     "90 m",
+     "15 m"
+    ],
+    "correct_index": 0,
+    "explanation": "s = ½ · g · t² = ½ · 10 · 9 = 45 m."
+   },
+   {
+    "question": "Ein Auto bremst in 6 s gleichmäßig von 30 m/s auf 0. Wie groß ist der Betrag der Verzögerung?",
+    "options": [
+     "180 m/s²",
+     "5 m/s²",
+     "0,2 m/s²",
+     "6 m/s²"
+    ],
+    "correct_index": 1,
+    "explanation": "a = Δv / Δt = 30 m/s : 6 s = 5 m/s²."
+   },
+   {
+    "question": "Wie lang ist der Bremsweg bei v = 20 m/s und einer Verzögerung von 4 m/s²?",
+    "options": [
+     "80 m",
+     "25 m",
+     "100 m",
+     "50 m"
+    ],
+    "correct_index": 3,
+    "explanation": "s = v² / (2a) = 400 / 8 = 50 m."
+   },
+   {
+    "question": "Welche Einheit hat die Beschleunigung?",
+    "options": [
+     "m/s",
+     "m/s²",
+     "m²/s",
+     "km/h"
+    ],
+    "correct_index": 1,
+    "explanation": "Beschleunigung ist Geschwindigkeitsänderung pro Zeit: (m/s) / s = m/s²."
+   },
+   {
+    "question": "Ein Bus fährt 120 km in 1,5 h. Wie groß ist seine Durchschnittsgeschwindigkeit?",
+    "options": [
+     "180 km/h",
+     "60 km/h",
+     "90 km/h",
+     "80 km/h"
+    ],
+    "correct_index": 3,
+    "explanation": "v = s / t = 120 km : 1,5 h = 80 km/h."
+   },
+   {
+    "question": "Hinweg mit 60 km/h, gleich langer Rückweg mit 40 km/h. Durchschnittsgeschwindigkeit?",
+    "options": [
+     "50 km/h",
+     "45 km/h",
+     "48 km/h",
+     "52 km/h"
+    ],
+    "correct_index": 2,
+    "explanation": "Für je 120 km: 2 h + 3 h = 5 h für 240 km, also 240 : 5 = 48 km/h."
+   },
+   {
+    "question": "Was gibt die Steigung im v-t-Diagramm an?",
+    "options": [
+     "Die Beschleunigung",
+     "Den zurückgelegten Weg",
+     "Die Masse",
+     "Die Durchschnittsgeschwindigkeit"
+    ],
+    "correct_index": 0,
+    "explanation": "Steigung = Δv / Δt, und das ist genau die Beschleunigung."
+   },
+   {
+    "question": "Was entspricht der Fläche unter dem Graphen im v-t-Diagramm?",
+    "options": [
+     "Der Beschleunigung",
+     "Dem zurückgelegten Weg",
+     "Der Zeit",
+     "Der Kraft"
+    ],
+    "correct_index": 1,
+    "explanation": "Fläche = Geschwindigkeit · Zeit, also der zurückgelegte Weg."
+   },
+   {
+    "question": "Welche Form hat das s-t-Diagramm einer gleichmäßig beschleunigten Bewegung aus der Ruhe?",
+    "options": [
+     "Gerade durch den Ursprung",
+     "Waagerechte Gerade",
+     "Hyperbel",
+     "Parabel"
+    ],
+    "correct_index": 3,
+    "explanation": "Wegen s = ½ · a · t² wächst s quadratisch mit t – der Graph ist ein Parabelast."
+   },
+   {
+    "question": "Ein Radfahrer wird in 5 s von 10 m/s auf 25 m/s schneller. Wie groß ist a?",
+    "options": [
+     "5 m/s²",
+     "7 m/s²",
+     "3 m/s²",
+     "2 m/s²"
+    ],
+    "correct_index": 2,
+    "explanation": "a = (25 − 10) m/s : 5 s = 3 m/s²."
+   },
+   {
+    "question": "Ein Zug fährt 2 min lang gleichförmig mit 30 m/s. Welche Strecke legt er zurück?",
+    "options": [
+     "3,6 km",
+     "60 m",
+     "1,8 km",
+     "360 m"
+    ],
+    "correct_index": 0,
+    "explanation": "s = v · t = 30 m/s · 120 s = 3600 m = 3,6 km."
+   },
+   {
+    "question": "Ein Körper hat v₀ = 5 m/s und beschleunigt 4 s lang mit 2 m/s². Welcher Weg?",
+    "options": [
+     "28 m",
+     "20 m",
+     "36 m",
+     "16 m"
+    ],
+    "correct_index": 2,
+    "explanation": "s = v₀ · t + ½ · a · t² = 20 m + 16 m = 36 m."
+   },
+   {
+    "question": "Aus der Ruhe beschleunigt ein Auto mit 2 m/s² über 100 m. Welche Endgeschwindigkeit?",
+    "options": [
+     "10 m/s",
+     "20 m/s",
+     "200 m/s",
+     "14 m/s"
+    ],
+    "correct_index": 1,
+    "explanation": "v = √(2 · a · s) = √(2 · 2 · 100) = √400 = 20 m/s."
+   },
+   {
+    "question": "Fahrt mit 108 km/h, Reaktionszeit 1 s. Wie lang ist der Reaktionsweg?",
+    "options": [
+     "108 m",
+     "10,8 m",
+     "54 m",
+     "30 m"
+    ],
+    "correct_index": 3,
+    "explanation": "108 km/h = 30 m/s; in 1 s legt man 30 m zurück, bevor man bremst."
+   },
+   {
+    "question": "Wie ändert sich der Bremsweg, wenn sich die Geschwindigkeit verdoppelt (gleiche Verzögerung)?",
+    "options": [
+     "Er verdoppelt sich",
+     "Er vervierfacht sich",
+     "Er bleibt gleich",
+     "Er halbiert sich"
+    ],
+    "correct_index": 1,
+    "explanation": "s = v² / (2a): Doppelte Geschwindigkeit ergibt 2² = 4-fachen Bremsweg."
+   },
+   {
+    "question": "Ein Ball wird mit 20 m/s senkrecht nach oben geworfen (g = 10 m/s²). Maximale Höhe?",
+    "options": [
+     "40 m",
+     "10 m",
+     "80 m",
+     "20 m"
+    ],
+    "correct_index": 3,
+    "explanation": "h = v² / (2g) = 400 / 20 = 20 m."
+   }
+  ]
+ },
+ {
+  "title": "Türkiye'nin Coğrafi Bölgeleri",
+  "language": "tr",
+  "subject": "Sosyal Bilgiler",
+  "grade": 6,
+  "difficulty": "Asan",
+  "time_seconds": 180,
+  "questions": [
+   {
+    "question": "Türkiye kaç coğrafi bölgeye ayrılmıştır?",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "correct_index": 2,
+    "explanation": "Türkiye; Marmara, Ege, Akdeniz, Karadeniz, İç Anadolu, Doğu Anadolu ve Güneydoğu Anadolu olmak üzere 7 coğrafi bölgeye ayrılır."
+   },
+   {
+    "question": "Yüz ölçümü en büyük coğrafi bölgemiz hangisidir?",
+    "options": [
+     "Doğu Anadolu",
+     "İç Anadolu",
+     "Karadeniz",
+     "Marmara"
+    ],
+    "correct_index": 0,
+    "explanation": "Doğu Anadolu Bölgesi, Türkiye'nin yüz ölçümü en geniş bölgesidir."
+   },
+   {
+    "question": "Nüfusu en kalabalık coğrafi bölgemiz hangisidir?",
+    "options": [
+     "Ege",
+     "İç Anadolu",
+     "Akdeniz",
+     "Marmara"
+    ],
+    "correct_index": 3,
+    "explanation": "Sanayi ve ticaretin geliştiği, İstanbul'un da yer aldığı Marmara Bölgesi en kalabalık bölgedir."
+   },
+   {
+    "question": "Fındık ve çay üretimiyle öne çıkan bölge hangisidir?",
+    "options": [
+     "Ege",
+     "Karadeniz",
+     "Akdeniz",
+     "Marmara"
+    ],
+    "correct_index": 1,
+    "explanation": "Her mevsim yağışlı iklimi sayesinde Karadeniz Bölgesi fındık ve çay üretiminde ilk sıradadır."
+   },
+   {
+    "question": "Tuz Gölü hangi coğrafi bölgede yer alır?",
+    "options": [
+     "Ege",
+     "Akdeniz",
+     "İç Anadolu",
+     "Karadeniz"
+    ],
+    "correct_index": 2,
+    "explanation": "Tuz Gölü, İç Anadolu Bölgesi'nde Ankara, Konya ve Aksaray arasında yer alır."
+   },
+   {
+    "question": "Atatürk Barajı hangi coğrafi bölgededir?",
+    "options": [
+     "Güneydoğu Anadolu",
+     "Karadeniz",
+     "Marmara",
+     "Ege"
+    ],
+    "correct_index": 0,
+    "explanation": "Fırat Nehri üzerindeki Atatürk Barajı, Güneydoğu Anadolu Bölgesi'nde (Şanlıurfa-Adıyaman) yer alır."
+   },
+   {
+    "question": "Portakal, limon ve muz yetiştiriciliğiyle tanınan bölge hangisidir?",
+    "options": [
+     "Karadeniz",
+     "İç Anadolu",
+     "Doğu Anadolu",
+     "Akdeniz"
+    ],
+    "correct_index": 3,
+    "explanation": "Kışları ılık geçen Akdeniz ikliminde turunçgiller ve muz yetiştirilebilir."
+   },
+   {
+    "question": "Dağları kıyıya dik uzandığı için deniz etkisi iç kesimlere kadar sokulabilen bölge hangisidir?",
+    "options": [
+     "Karadeniz",
+     "Ege",
+     "Akdeniz",
+     "Doğu Anadolu"
+    ],
+    "correct_index": 1,
+    "explanation": "Ege'de dağlar kıyıya dik uzanır; bu yüzden deniz etkisi ovalar boyunca iç kesimlere ulaşır."
+   },
+   {
+    "question": "Türkiye'nin en yüksek dağı olan Ağrı Dağı hangi bölgededir?",
+    "options": [
+     "İç Anadolu",
+     "Karadeniz",
+     "Doğu Anadolu",
+     "Güneydoğu Anadolu"
+    ],
+    "correct_index": 2,
+    "explanation": "Ağrı Dağı (5137 m), Doğu Anadolu Bölgesi'nde yer alır."
+   }
+  ]
+ },
+ {
+  "title": "Fiilimsiler: İsim-fiil, Sıfat-fiil, Zarf-fiil",
+  "language": "tr",
+  "subject": "Türkçe",
+  "grade": 8,
+  "difficulty": "Orta",
+  "time_seconds": 300,
+  "questions": [
+   {
+    "question": "Aşağıdaki cümlelerin hangisinde isim-fiil vardır?",
+    "options": [
+     "Koşarak eve geldi.",
+     "Gülen çocuk bize baktı.",
+     "Kitap okumayı çok severim.",
+     "Eve gelince beni ara."
+    ],
+    "correct_index": 2,
+    "explanation": "\"Okumayı\" sözcüğü -ma ekiyle türemiş bir isim-fiildir; diğerlerinde zarf-fiil ya da sıfat-fiil vardır."
+   },
+   {
+    "question": "\"Okunacak kitaplar masada duruyor.\" cümlesinde \"okunacak\" sözcüğünün türü nedir?",
+    "options": [
+     "İsim-fiil",
+     "Sıfat-fiil",
+     "Zarf-fiil",
+     "Çekimli fiil"
+    ],
+    "correct_index": 1,
+    "explanation": "-acak ekiyle türeyen \"okunacak\", \"kitaplar\" ismini nitelediği için sıfat-fiildir."
+   },
+   {
+    "question": "Aşağıdakilerden hangisi zarf-fiil eki değildir?",
+    "options": [
+     "-arak",
+     "-ınca",
+     "-ıp",
+     "-an"
+    ],
+    "correct_index": 3,
+    "explanation": "-an/-en sıfat-fiil ekidir; -arak, -ınca ve -ıp ise zarf-fiil ekleridir."
+   },
+   {
+    "question": "\"Ödevini bitirmesi uzun sürdü.\" cümlesinde \"bitirmesi\" sözcüğünün türü nedir?",
+    "options": [
+     "Sıfat-fiil",
+     "Zarf-fiil",
+     "Çekimli fiil",
+     "İsim-fiil"
+    ],
+    "correct_index": 3,
+    "explanation": "\"Bitir-me-si\" sözcüğü -me ekiyle türemiştir ve iş/oluş adı bildirdiği için isim-fiildir."
+   },
+   {
+    "question": "Hangi cümlede tırnak içindeki sözcük fiilimsi değildir?",
+    "options": [
+     "Yazın en çok \"dondurma\" yerim.",
+     "\"Koşan\" atlar tozu dumana kattı.",
+     "Sabah \"kalkınca\" pencereyi açtım.",
+     "Seni \"beklemek\" beni yordu."
+    ],
+    "correct_index": 0,
+    "explanation": "\"Dondurma\" fiilimsi ekiyle türese de bir yiyeceğin adı olmuş kalıcı isimdir, fiilimsi sayılmaz."
+   },
+   {
+    "question": "\"Ders çalışırken müzik dinlemem.\" cümlesinde \"çalışırken\" sözcüğünün türü nedir?",
+    "options": [
+     "Sıfat-fiil",
+     "İsim-fiil",
+     "Zarf-fiil",
+     "Kalıcı isim"
+    ],
+    "correct_index": 2,
+    "explanation": "-ken ekiyle türeyen \"çalışırken\", eylemin zamanını bildirdiği için zarf-fiildir."
+   },
+   {
+    "question": "Aşağıdaki cümlelerin hangisinde sıfat-fiil vardır?",
+    "options": [
+     "Okula gitmek için erken kalktı.",
+     "Bahçede açan çiçekleri suladık.",
+     "Kapıyı açıp içeri girdi.",
+     "Yorulmadan çalışmayı sürdürdü."
+    ],
+    "correct_index": 1,
+    "explanation": "\"Açan\" sözcüğü -an ekiyle türemiş ve \"çiçekleri\" ismini nitelemiştir; bu yüzden sıfat-fiildir."
+   },
+   {
+    "question": "\"Gelenler salona alındı.\" cümlesindeki \"gelenler\" sözcüğü için hangisi doğrudur?",
+    "options": [
+     "Adlaşmış sıfat-fiildir.",
+     "İsim-fiildir.",
+     "Zarf-fiildir.",
+     "Çekimli fiildir."
+    ],
+    "correct_index": 0,
+    "explanation": "Nitelediği isim (\"gelen kişiler\") düşmüş ve sıfat-fiil onun yerini almıştır; bu adlaşmış sıfat-fiildir."
+   },
+   {
+    "question": "\"Kapıyı açınca koşarak giren kedi, süt içmeye başladı.\" cümlesinde kaç fiilimsi vardır?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "correct_index": 2,
+    "explanation": "Açınca (zarf-fiil), koşarak (zarf-fiil), giren (sıfat-fiil), içmeye (isim-fiil): toplam 4 fiilimsi."
+   },
+   {
+    "question": "Zarf-fiiller cümlede genellikle hangi görevi üstlenir?",
+    "options": [
+     "Bir varlığın adı olur.",
+     "Fiili zaman, durum gibi yönlerden niteler.",
+     "Bir ismi niteler ya da belirtir.",
+     "Kişi eki alarak yüklem olur."
+    ],
+    "correct_index": 1,
+    "explanation": "Zarf-fiiller cümlede zarf görevinde kullanılır ve yüklemi zaman, durum, sebep gibi yönlerden niteler."
+   },
+   {
+    "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil yoktur?",
+    "options": [
+     "Seni görünce çok sevindim.",
+     "Gülerek yanımıza geldi.",
+     "Ders bitince bahçeye çıktık.",
+     "Yazılmamış kurallara uymalıyız."
+    ],
+    "correct_index": 3,
+    "explanation": "Son cümledeki \"yazılmamış\" bir sıfat-fiildir; diğer cümlelerde -ınca, -erek gibi zarf-fiil ekleri vardır."
+   },
+   {
+    "question": "Fiilimsilerle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+     "Kip ve kişi eki alarak yüklem olurlar.",
+     "Fiil kök veya gövdelerinden türerler.",
+     "Olumsuzluk eki alabilirler.",
+     "İsim, sıfat veya zarf görevinde kullanılırlar."
+    ],
+    "correct_index": 0,
+    "explanation": "Fiilimsiler çekimli fiil gibi kip ve kişi eki almaz; bu nedenle bu yolla yüklem olamazlar."
+   }
+  ]
+ },
+ {
+  "title": "Hücre Bölünmesi: Mitoz ve Mayoz",
+  "language": "tr",
+  "subject": "Biyoloji",
+  "grade": 10,
+  "difficulty": "Çətin",
+  "time_seconds": 400,
+  "questions": [
+   {
+    "question": "2n = 46 kromozomlu bir hücrede mayoz I sonunda oluşan hücrelerin her birinde kaç kromozom bulunur?",
+    "options": [
+     "46",
+     "23",
+     "92",
+     "12"
+    ],
+    "correct_index": 1,
+    "explanation": "Mayoz I'de homolog kromozomlar ayrıldığından kromozom sayısı yarıya iner: n = 23 (kromozomlar hâlâ iki kromatitlidir)."
+   },
+   {
+    "question": "Krossing over (parça değişimi) hangi evrede gerçekleşir?",
+    "options": [
+     "Metafaz I",
+     "Anafaz II",
+     "Mitozun profazı",
+     "Profaz I"
+    ],
+    "correct_index": 3,
+    "explanation": "Profaz I'de homolog kromozomlar sinapsis yaparak tetrat oluşturur ve kardeş olmayan kromatitler arasında parça değişimi olur."
+   },
+   {
+    "question": "Homolog kromozomların zıt kutuplara çekildiği evre hangisidir?",
+    "options": [
+     "Anafaz I",
+     "Anafaz II",
+     "Telofaz I",
+     "Mitozun anafazı"
+    ],
+    "correct_index": 0,
+    "explanation": "Anafaz I'de homolog kromozomlar birbirinden ayrılır; anafaz II ve mitoz anafazında ise kardeş kromatitler ayrılır."
+   },
+   {
+    "question": "Bitki hücrelerinde sitokinez nasıl gerçekleşir?",
+    "options": [
+     "Hücre zarının boğumlanmasıyla",
+     "Sentriollerin eşlenmesiyle",
+     "Ara lamel (hücre plağı) oluşumuyla",
+     "Tomurcuk oluşturarak"
+    ],
+    "correct_index": 2,
+    "explanation": "Hücre duvarı boğumlanmaya izin vermediğinden bitki hücrelerinde ortada ara lamel oluşarak sitoplazma bölünür."
+   },
+   {
+    "question": "DNA eşlenmesi hücre döngüsünün hangi aşamasında gerçekleşir?",
+    "options": [
+     "G1 evresinde",
+     "İnterfazın S evresinde",
+     "Profazda",
+     "Metafazda"
+    ],
+    "correct_index": 1,
+    "explanation": "DNA, bölünmeden önce interfazın S (sentez) evresinde eşlenir."
+   },
+   {
+    "question": "Mayoz bölünmeyle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+     "Bir hücreden dört hücre oluşur.",
+     "Kalıtsal çeşitliliğe katkı sağlar.",
+     "Üreme ana hücrelerinde görülür.",
+     "Mayoz II'den önce DNA yeniden eşlenir."
+    ],
+    "correct_index": 3,
+    "explanation": "Mayoz I ile mayoz II arasında DNA eşlenmesi olmaz; bu yüzden kromozom sayısı yarıya iner."
+   },
+   {
+    "question": "2n = 20 kromozomlu bir hücrede profaz I sırasında kaç tetrat oluşur?",
+    "options": [
+     "5",
+     "10",
+     "20",
+     "40"
+    ],
+    "correct_index": 1,
+    "explanation": "Her homolog çift bir tetrat oluşturur; homolog çift sayısı n = 20 / 2 = 10'dur."
+   },
+   {
+    "question": "G1 evresinde DNA miktarı 2x olan bir hücre mayoz geçirirse, mayoz II sonunda oluşan her hücrede DNA miktarı ne olur?",
+    "options": [
+     "x",
+     "2x",
+     "4x",
+     "x/2"
+    ],
+    "correct_index": 0,
+    "explanation": "S evresinde 2x → 4x olur; mayoz I sonunda her hücrede 2x, mayoz II sonunda her hücrede x kalır."
+   },
+   {
+    "question": "Aşağıdaki hücrelerden hangisi olgunlaştıktan sonra mitoz bölünme geçirmez?",
+    "options": [
+     "Kök ucu meristem hücresi",
+     "Kemik iliği kök hücresi",
+     "Olgun sinir hücresi",
+     "Embriyo hücresi"
+    ],
+    "correct_index": 2,
+    "explanation": "Olgun sinir hücreleri özelleşmiş hücrelerdir ve genellikle bölünme yeteneklerini kaybetmiştir."
+   },
+   {
+    "question": "Aşağıdaki olaylardan hangisi yalnızca mayozda görülür?",
+    "options": [
+     "Homolog kromozomların sinapsis yapması",
+     "İğ ipliklerinin oluşması",
+     "Kardeş kromatitlerin ayrılması",
+     "Çekirdek zarının erimesi"
+    ],
+    "correct_index": 0,
+    "explanation": "Sinapsis (homologların eşleşmesi) yalnızca mayoz I'in profazında olur; diğerleri mitozda da görülür."
+   }
+  ]
+ }
+]
