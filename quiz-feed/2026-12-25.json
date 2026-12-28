@@ -3,70 +3,147 @@
   "title": "Hüceyrə: quruluş və orqanoidlər",
   "language": "az",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 7,
   "questions": [
    [
-    "Hüceyrənin \"enerji stansiyası\" adlanan orqanoidi hansıdır?",
+    "Hüceyrənin \"enerji stansiyası\" adlanan orqanoid hansıdır?",
     "Mitoxondri",
     "Ribosom",
-    "Qolji kompleksi",
-    "Lizosom"
+    "Lizosom",
+    "Nüvə"
    ],
    [
-    "Bitki hüceyrəsini heyvan hüceyrəsindən fərqləndirən quruluş hansıdır?",
-    "Sellülozdan ibarət hüceyrə divarı",
-    "Sitoplazma",
-    "Nüvə",
-    "Hüceyrə membranı"
-   ],
-   [
-    "Fotosintez hüceyrənin hansı orqanoidində gedir?",
+    "Fotosintez hansı orqanoiddə baş verir?",
     "Xloroplast",
+    "Mitoxondri",
     "Vakuol",
-    "Ribosom",
-    "Mitoxondri"
+    "Holci kompleksi"
    ],
    [
-    "Zülal sintezi hansı orqanoiddə baş verir?",
+    "İrsi məlumat hüceyrənin hansı hissəsində saxlanılır?",
+    "Nüvədə",
+    "Sitoplazmada",
+    "Ribosomda",
+    "Hüceyrə membranında"
+   ],
+   [
+    "Zülal sintezi hansı orqanoiddə gedir?",
     "Ribosom",
     "Lizosom",
     "Vakuol",
-    "Xloroplast"
+    "Mitoxondri"
    ],
    [
-    "Hüceyrənin irsi məlumatı (DNT) əsasən harada saxlanılır?",
-    "Nüvədə",
-    "Hüceyrə divarında",
-    "Sitoplazmada",
-    "Vakuolda"
+    "Hansı quruluş bitki hüceyrəsində var, heyvan hüceyrəsində yoxdur?",
+    "Hüceyrə divarı",
+    "Sitoplazma",
+    "Nüvə",
+    "Ribosom"
+   ],
+   [
+    "Bitki hüceyrəsinin divarı əsasən hansı maddədən ibarətdir?",
+    "Sellüloza",
+    "Xitin",
+    "Nişasta",
+    "Kollagen"
+   ],
+   [
+    "Hüceyrəni ilk dəfə mikroskopla müşahidə edib bu adı verən alim kimdir?",
+    "Robert Huk",
+    "Çarlz Darvin",
+    "Qreqor Mendel",
+    "Lui Paster"
+   ],
+   [
+    "Hüceyrə nəzəriyyəsini hansı alimlər yaratmışdır?",
+    "Şleyden və Şvann",
+    "Mendel və Morqan",
+    "Darvin və Uolles",
+    "Paster və Kox"
+   ],
+   [
+    "Hüceyrəni xarici mühitdən ayıran və maddələrin keçidini tənzimləyən hansıdır?",
+    "Plazmatik membran",
+    "Nüvəcik",
+    "Sentriol",
+    "Vakuol"
+   ],
+   [
+    "Bitki hüceyrəsində hüceyrə şirəsi ilə dolu böyük boşluq necə adlanır?",
+    "Vakuol",
+    "Lizosom",
+    "Ribosom",
+    "Nüvə"
+   ],
+   [
+    "Hüceyrəyə daxil olan qida hissəciklərini həzm edən orqanoid hansıdır?",
+    "Lizosom",
+    "Ribosom",
+    "Xloroplast",
+    "Sentriol"
    ],
    [
     "Bakteriya hüceyrəsinin əsas xüsusiyyəti hansıdır?",
     "Formalaşmış nüvəsi yoxdur",
-    "Həmişə xloroplastı olur",
-    "Çoxhüceyrəlidir",
-    "Çoxlu mitoxondrisi var"
+    "Çoxlu nüvəsi var",
+    "Xloroplastı çoxdur",
+    "Hüceyrə divarı olmur"
    ],
    [
-    "Mikroskopla mantarı müşahidə edib \"hüceyrə\" adını ilk işlədən alim kimdir?",
-    "Robert Huk",
-    "Çarlz Darvin",
-    "Lui Paster",
-    "Qreqor Mendel"
+    "Xloroplastlara yaşıl rəng verən maddə hansıdır?",
+    "Xlorofil",
+    "Karotin",
+    "Hemoqlobin",
+    "Melanin"
    ],
    [
-    "Yetkin bitki hüceyrəsində hüceyrə şirəsi ilə dolu iri boşluq necə adlanır?",
-    "Mərkəzi vakuol",
+    "Hüceyrəni öyrənmək üçün istifadə olunan əsas cihaz hansıdır?",
+    "Mikroskop",
+    "Teleskop",
+    "Barometr",
+    "Termometr"
+   ],
+   [
+    "Nüvənin daxilində ribosomların hissələrinin yarandığı quruluş hansıdır?",
+    "Nüvəcik",
+    "Xromosom",
+    "Sentriol",
+    "Vakuol"
+   ],
+   [
+    "Heyvan hüceyrəsində bölünmədə iştirak edən, ali bitkilərdə olmayan quruluş hansıdır?",
+    "Hüceyrə mərkəzi",
+    "Xloroplast",
+    "Hüceyrə divarı",
+    "Böyük vakuol"
+   ],
+   [
+    "Hüceyrədə maddələri daşıyan membran kanallar sistemi necə adlanır?",
+    "Endoplazmatik şəbəkə",
     "Lizosom",
     "Nüvəcik",
-    "Ribosom"
+    "Hüceyrə divarı"
    ],
    [
-    "Maddələrin hüceyrəyə daxil və xaric olmasını tənzimləyən quruluş hansıdır?",
-    "Hüceyrə membranı",
-    "Nüvə",
-    "Xloroplast",
-    "Ribosom"
+    "Holci kompleksinin əsas funksiyası nədir?",
+    "Maddələrin toplanıb qablaşdırılması",
+    "Fotosintez",
+    "İrsi məlumatın saxlanması",
+    "Hüceyrənin hərəkəti"
+   ],
+   [
+    "Orqanoidlərin yerləşdiyi yarımmaye daxili mühit necə adlanır?",
+    "Sitoplazma",
+    "Nüvə şirəsi",
+    "Hüceyrə şirəsi",
+    "Membran"
+   ],
+   [
+    "Hansı orqanizm yalnız bir hüceyrədən ibarətdir?",
+    "Amöb",
+    "Hidra",
+    "Papaqlı göbələk",
+    "Mamır"
    ]
   ]
  },
@@ -77,67 +154,67 @@
   "total_min": 4,
   "questions": [
    [
-    "Azərbaycan Xalq Cümhuriyyətinin istiqlaliyyəti hansı tarixdə elan olundu?",
+    "Azərbaycan Xalq Cümhuriyyəti nə vaxt elan edildi?",
     "28 may 1918",
     "18 oktyabr 1991",
     "15 iyun 1918",
-    "28 aprel 1920"
+    "20 yanvar 1990"
    ],
    [
     "İstiqlal Bəyannaməsi hansı şəhərdə qəbul edildi?",
-    "Tiflis",
-    "Bakı",
-    "Gəncə",
-    "Şuşa"
+    "Tiflisdə",
+    "Bakıda",
+    "Gəncədə",
+    "Şuşada"
    ],
    [
-    "İstiqlalı elan edən Milli Şuranın sədri kim idi?",
+    "Azərbaycan Milli Şurasının sədri kim idi?",
     "Məhəmməd Əmin Rəsulzadə",
     "Fətəli xan Xoyski",
     "Nəsib bəy Yusifbəyli",
     "Əlimərdan bəy Topçubaşov"
    ],
    [
-    "AXC-nin ilk hökumətinin başçısı kim idi?",
+    "AXC-nin ilk hökumətinə kim başçılıq etmişdir?",
     "Fətəli xan Xoyski",
-    "Nəriman Nərimanov",
     "Nəsib bəy Yusifbəyli",
-    "Səməd bəy Mehmandarov"
+    "Həsən bəy Ağayev",
+    "Məmməd Yusif Cəfərov"
    ],
    [
-    "Bakı azad edilənə qədər hökumət hansı şəhərdə yerləşirdi?",
-    "Gəncə",
-    "Naxçıvan",
-    "Şamaxı",
-    "Lənkəran"
+    "Bakı Qafqaz İslam Ordusu tərəfindən nə vaxt azad edildi?",
+    "15 sentyabr 1918",
+    "28 may 1918",
+    "27 aprel 1920",
+    "9 noyabr 1918"
    ],
    [
-    "Bakı Dövlət Universiteti neçənci ildə təsis edildi?",
-    "1919",
-    "1918",
-    "1920",
-    "1921"
+    "AXC bayrağında rənglər yuxarıdan aşağı hansı ardıcıllıqla düzülüb?",
+    "Mavi, qırmızı, yaşıl",
+    "Yaşıl, qırmızı, mavi",
+    "Qırmızı, mavi, yaşıl",
+    "Mavi, yaşıl, qırmızı"
    ],
    [
-    "AXC Parlamentinin sədri seçilmiş və Paris Sülh Konfransında nümayəndə heyətinə başçılıq etmiş şəxs kimdir?",
-    "Əlimərdan bəy Topçubaşov",
-    "Üzeyir Hacıbəyli",
-    "Ceyhun Hacıbəyli",
-    "Xudadat bəy Rəfibəyli"
-   ],
-   [
-    "AXC hansı sahədə Şərqdə ilk dövlətlərdən biri sayılır?",
-    "Qadınlara seçki hüququnun verilməsi",
-    "Dəmir yolunun çəkilməsi",
-    "Neft hasilatının başlanması",
-    "Kitab çapının başlanması"
-   ],
-   [
-    "AXC-nin süqutu hansı tarixdə baş verdi?",
-    "28 aprel 1920",
+    "AXC parlamenti nə vaxt fəaliyyətə başladı?",
     "7 dekabr 1918",
-    "9 noyabr 1918",
-    "28 may 1919"
+    "28 may 1919",
+    "1 sentyabr 1919",
+    "15 sentyabr 1918"
+   ],
+   [
+    "1919-cu ildə AXC parlamentinin qərarı ilə hansı ali məktəb təsis edildi?",
+    "Bakı Dövlət Universiteti",
+    "Azərbaycan Texniki Universiteti",
+    "Neft Akademiyası",
+    "Tibb Universiteti"
+   ],
+   [
+    "AXC hansı ordunun işğalı nəticəsində süqut etdi?",
+    "XI Qırmızı Ordu",
+    "Qafqaz İslam Ordusu",
+    "Britaniya qoşunları",
+    "Daşnak qoşunları"
    ]
   ]
  },
@@ -145,77 +222,119 @@
   "title": "Om qanunu və elektrik dövrəsi",
   "language": "az",
   "level": "çətin",
-  "total_min": 7,
+  "total_min": 11,
   "questions": [
    [
-    "Müqaviməti 20 Om olan keçiricidən 0,5 A cərəyan keçir. Keçiricinin uclarındakı gərginlik nə qədərdir?",
-    "10 V",
-    "40 V",
-    "20,5 V",
-    "0,025 V"
+    "Rezistora 12 V gərginlik verildikdə ondan 0,4 A cərəyan axır. Müqaviməti nədir?",
+    "30 Ω",
+    "4,8 Ω",
+    "12,4 Ω",
+    "3 Ω"
    ],
    [
-    "12 V gərginlikdə keçiricidən 3 A cərəyan keçir. Onun müqaviməti nə qədərdir?",
-    "4 Om",
-    "36 Om",
-    "9 Om",
-    "0,25 Om"
+    "6 Ω və 3 Ω rezistorlar paralel qoşulub. Ümumi müqavimət nədir?",
+    "2 Ω",
+    "9 Ω",
+    "4,5 Ω",
+    "0,5 Ω"
    ],
    [
-    "4 Om və 6 Om-luq rezistorlar ardıcıl birləşdirilib. Ümumi müqavimət nədir?",
-    "10 Om",
-    "2,4 Om",
-    "24 Om",
-    "1,5 Om"
+    "Hər biri 12 Ω olan üç rezistor paralel qoşulub. Ümumi müqavimət nədir?",
+    "4 Ω",
+    "36 Ω",
+    "12 Ω",
+    "6 Ω"
    ],
    [
-    "6 Om və 3 Om-luq rezistorlar paralel birləşdirilib. Ümumi müqavimət nədir?",
-    "2 Om",
-    "9 Om",
-    "4,5 Om",
-    "18 Om"
-   ],
-   [
-    "220 V şəbəkəyə qoşulmuş lampadan 0,5 A cərəyan keçir. Lampanın gücü nə qədərdir?",
-    "110 Vt",
-    "440 Vt",
-    "220,5 Vt",
-    "0,44 Vt"
-   ],
-   [
-    "Material və kəsik sahəsi dəyişmədən keçiricinin uzunluğu 2 dəfə artırılsa, müqaviməti necə dəyişər?",
-    "2 dəfə artar",
-    "2 dəfə azalar",
+    "Naqilin uzunluğunu 2 dəfə artırıb en kəsiyini 2 dəfə azaltsaq, müqaviməti necə dəyişər?",
     "4 dəfə artar",
-    "Dəyişməz"
-   ],
-   [
-    "Uzunluq dəyişmədən keçiricinin kəsik sahəsi 2 dəfə artırılsa, müqaviməti necə dəyişər?",
-    "2 dəfə azalar",
     "Dəyişməz",
     "2 dəfə artar",
     "4 dəfə azalar"
    ],
    [
-    "Hər biri 9 Om olan üç eyni rezistor paralel birləşdirilib. Ümumi müqavimət nədir?",
-    "3 Om",
-    "27 Om",
-    "9 Om",
-    "1/3 Om"
+    "Uzunluğu 100 m, en kəsiyi 0,5 mm² olan mis naqilin müqaviməti? (ρ = 0,017 Ω·mm²/m)",
+    "3,4 Ω",
+    "0,85 Ω",
+    "34 Ω",
+    "1,7 Ω"
    ],
    [
-    "12 V mənbəyə 2 Om və 4 Om-luq rezistorlar ardıcıl qoşulub. 4 Om-luq rezistordakı gərginlik nə qədərdir?",
+    "4 Ω və 8 Ω rezistorlar ardıcıl qoşulub 24 V mənbəyə birləşdirilib. 4 Ω-dakı gərginlik nədir?",
     "8 V",
-    "4 V",
-    "6 V",
-    "12 V"
+    "16 V",
+    "12 V",
+    "6 V"
    ],
    [
-    "Gücü 1 kVt olan elektrik çaydanı 30 dəqiqə işləyir. Sərf olunan enerji nə qədərdir?",
+    "10 Ω və 15 Ω rezistorlar paralel qoşulub 30 V mənbəyə birləşdirilib. Ümumi cərəyan nədir?",
+    "5 A",
+    "1,2 A",
+    "2 A",
+    "3 A"
+   ],
+   [
+    "Ampermetr dövrəyə necə qoşulur?",
+    "İstehlakçıya ardıcıl",
+    "İstehlakçıya paralel",
+    "Mənbəyə paralel",
+    "İstənilən qaydada"
+   ],
+   [
+    "İdeal voltmetrin daxili müqaviməti necə olmalıdır?",
+    "Çox böyük",
+    "Sıfıra bərabər",
+    "Çox kiçik",
+    "Ampermetrinki qədər"
+   ],
+   [
+    "Naqilin en kəsiyindən 4 s-də 2 Kl yük keçir. Cərəyan şiddəti nədir?",
+    "0,5 A",
+    "8 A",
+    "2 A",
+    "6 A"
+   ],
+   [
+    "220 V gərginlikdə lampadan 0,5 A cərəyan keçir. Lampanın gücü nədir?",
+    "110 Vt",
+    "440 Vt",
+    "220,5 Vt",
+    "55 Vt"
+   ],
+   [
+    "100 Vt gücündə lampa 5 saat yanır. Sərf olunan enerji nə qədərdir?",
     "0,5 kVt·saat",
-    "30 kVt·saat",
-    "2 kVt·saat",
-    "0,03 kVt·saat"
+    "500 kVt·saat",
+    "20 kVt·saat",
+    "5 kVt·saat"
+   ],
+   [
+    "5 Ω müqavimətli naqildən 2 A cərəyan 10 s keçir. Ayrılan istilik miqdarı nədir?",
+    "200 C",
+    "100 C",
+    "400 C",
+    "50 C"
+   ],
+   [
+    "12 V mənbəyə 2 Ω rezistor və ona ardıcıl paralel qoşulmuş 6 Ω ilə 3 Ω qoşulub. 3 Ω-dan keçən cərəyan?",
+    "2 A",
+    "3 A",
+    "1 A",
+    "4 A"
+   ],
+   [
+    "Metal naqil qızdırıldıqda onun müqaviməti necə dəyişir?",
+    "Artır",
+    "Azalır",
+    "Dəyişmir",
+    "Sıfır olur"
+   ],
+   [
+    "220 V üçün 60 Vt və 100 Vt-lıq iki lampadan hansının müqaviməti böyükdür?",
+    "60 Vt-lıq lampanın",
+    "100 Vt-lıq lampanın",
+    "Hər ikisinin eynidir",
+    "Müqayisə etmək olmaz"
    ]
   ]
  },
@@ -223,77 +342,112 @@
   "title": "Acids, Bases and the pH Scale",
   "language": "en",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 7,
   "questions": [
    [
-    "A solution has a pH of 3. How is it classified?",
-    "Acidic",
-    "Strongly basic",
+    "A solution has a pH of exactly 7 at 25 °C. It is:",
     "Neutral",
-    "Weakly basic"
+    "Strongly acidic",
+    "Weakly acidic",
+    "Alkaline"
    ],
    [
-    "What is the pH of pure water at 25 °C?",
-    "7",
-    "0",
-    "14",
-    "1"
+    "A solution has a pH of 3. What does this tell you?",
+    "It is acidic",
+    "It is neutral",
+    "It is alkaline",
+    "It is a salt"
    ],
    [
-    "What does an acid react with a base to form?",
+    "Which ions do acids release when they dissolve in water?",
+    "H⁺ ions",
+    "OH⁻ ions",
+    "Na⁺ ions",
+    "Cl⁻ ions"
+   ],
+   [
+    "Which ions do alkalis release in water?",
+    "OH⁻ ions",
+    "H⁺ ions",
+    "O²⁻ ions",
+    "CO₃²⁻ ions"
+   ],
+   [
+    "What are the products when an acid neutralises an alkali?",
     "A salt and water",
-    "Hydrogen and oxygen",
-    "Only carbon dioxide",
-    "A metal and water"
-   ],
-   [
-    "Which gas is produced when zinc reacts with dilute hydrochloric acid?",
-    "Hydrogen",
-    "Oxygen",
-    "Carbon dioxide",
-    "Chlorine"
-   ],
-   [
-    "What colour does universal indicator turn in a strong alkali such as pH 13?",
-    "Purple",
-    "Red",
-    "Green",
-    "Yellow"
-   ],
-   [
-    "Which ion makes a water solution acidic?",
-    "H⁺",
-    "OH⁻",
-    "Na⁺",
-    "Cl⁻"
-   ],
-   [
-    "A solution of pH 2 has how many times more H⁺ ions than a solution of pH 4?",
-    "100",
-    "2",
-    "20",
-    "1000"
+    "A salt and hydrogen",
+    "Water and carbon dioxide",
+    "A base and oxygen"
    ],
    [
     "Which salt forms when hydrochloric acid reacts with sodium hydroxide?",
     "Sodium chloride",
     "Sodium sulfate",
     "Sodium nitrate",
-    "Calcium chloride"
+    "Sodium carbonate"
    ],
    [
-    "An acid reacts with a metal carbonate. Besides a salt and water, what else is produced?",
+    "What colour does universal indicator turn in a strong acid?",
+    "Red",
+    "Green",
+    "Purple",
+    "Blue"
+   ],
+   [
+    "What colour does red litmus paper turn in an alkali?",
+    "Blue",
+    "Red",
+    "Yellow",
+    "Colourless"
+   ],
+   [
+    "Which gas is produced when zinc reacts with hydrochloric acid?",
+    "Hydrogen",
+    "Oxygen",
+    "Chlorine",
+    "Carbon dioxide"
+   ],
+   [
+    "Which gas is produced when an acid reacts with calcium carbonate?",
     "Carbon dioxide",
     "Hydrogen",
     "Oxygen",
-    "Ammonia"
+    "Nitrogen"
    ],
    [
-    "Which of these household substances is a base?",
-    "Baking soda solution",
-    "Vinegar",
+    "Which of these is a strong acid?",
+    "Sulfuric acid",
+    "Ethanoic acid",
+    "Citric acid",
+    "Carbonic acid"
+   ],
+   [
+    "How many times more H⁺ ions does a pH 3 solution have than a pH 5 solution?",
+    "100 times",
+    "2 times",
+    "10 times",
+    "1000 times"
+   ],
+   [
+    "Salts made from sulfuric acid are called:",
+    "Sulfates",
+    "Chlorides",
+    "Nitrates",
+    "Carbonates"
+   ],
+   [
+    "Which household substance is strongly alkaline?",
+    "Oven cleaner",
     "Lemon juice",
+    "Vinegar",
     "Cola"
+   ],
+   [
+    "Which ionic equation shows neutralisation?",
+    "H⁺ + OH⁻ → H₂O",
+    "Na⁺ + Cl⁻ → NaCl",
+    "2H⁺ → H₂",
+    "H₂O → H⁺ + OH⁻"
    ]
   ]
  },
@@ -301,70 +455,49 @@
   "title": "Plate Tectonics and Earth's Layers",
   "language": "en",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 2,
   "questions": [
    [
-    "What is the outermost solid layer of the Earth called?",
+    "What is the thin, rocky outer layer of the Earth called?",
     "Crust",
     "Mantle",
     "Outer core",
     "Inner core"
    ],
    [
-    "Which layer of the Earth is liquid?",
+    "Which layer of the Earth lies between the crust and the core?",
+    "Mantle",
+    "Lithosphere",
+    "Inner core",
+    "Atmosphere"
+   ],
+   [
+    "Which layer of the Earth is made of liquid metal?",
     "Outer core",
     "Inner core",
     "Crust",
-    "Lithosphere"
+    "Mantle"
    ],
    [
-    "What was the supercontinent that began breaking apart about 200 million years ago?",
+    "What do we call a boundary where two plates move apart?",
+    "Divergent boundary",
+    "Convergent boundary",
+    "Transform boundary",
+    "Collision zone"
+   ],
+   [
+    "What was the name of the supercontinent that existed about 300 million years ago?",
     "Pangaea",
     "Atlantis",
-    "Laurentia",
-    "Zealandia"
+    "Rodinia",
+    "Eurasia"
    ],
    [
-    "Which scientist proposed the theory of continental drift in 1912?",
-    "Alfred Wegener",
-    "Isaac Newton",
-    "Charles Darwin",
-    "Galileo Galilei"
-   ],
-   [
-    "How did the Himalayas form?",
+    "How were the Himalaya mountains formed?",
     "Two plates collided",
-    "Two plates moved apart",
-    "A volcano erupted for centuries",
-    "Glaciers piled up rock"
-   ],
-   [
-    "The San Andreas Fault in California is an example of which kind of plate boundary?",
-    "Transform",
-    "Divergent",
-    "Convergent",
-    "Hotspot"
-   ],
-   [
-    "At what type of boundary does the Mid-Atlantic Ridge form?",
-    "Divergent",
-    "Convergent",
-    "Transform",
-    "There is no boundary there"
-   ],
-   [
-    "What is the belt of volcanoes and earthquakes around the Pacific Ocean called?",
-    "The Ring of Fire",
-    "The Great Rift",
-    "The Coral Triangle",
-    "The Roaring Forties"
-   ],
-   [
-    "Which instrument records earthquakes?",
-    "Seismograph",
-    "Barometer",
-    "Anemometer",
-    "Thermometer"
+    "A volcano erupted",
+    "Plates moved apart",
+    "Rivers deposited rock"
    ]
   ]
  },
@@ -372,77 +505,42 @@
   "title": "Solving Quadratic Equations",
   "language": "en",
   "level": "çətin",
-  "total_min": 7,
+  "total_min": 4,
   "questions": [
    [
-    "Solve x² − 5x + 6 = 0.",
-    "x = 2 and x = 3",
-    "x = −2 and x = −3",
-    "x = 1 and x = 6",
-    "x = −1 and x = 6"
+    "Solve 2x² − 7x + 3 = 0.",
+    "x = 3 or x = 1/2",
+    "x = −3 or x = −1/2",
+    "x = 3 or x = −1/2",
+    "x = 1 or x = 3/2"
    ],
    [
-    "What is the discriminant of 2x² + 3x − 2?",
-    "25",
-    "−7",
-    "7",
-    "13"
+    "For which values of k does x² + kx + 9 = 0 have exactly one (repeated) root?",
+    "k = ±6",
+    "k = ±3",
+    "k = 9",
+    "k = ±18"
    ],
    [
-    "How many real roots does x² + 4x + 5 = 0 have?",
-    "None",
-    "Two",
-    "One",
-    "Infinitely many"
+    "Solve x² − 4x − 1 = 0.",
+    "x = 2 ± √5",
+    "x = 2 ± √3",
+    "x = −2 ± √5",
+    "x = 4 ± √5"
    ],
    [
-    "What is the sum of the roots of 3x² − 12x + 7 = 0?",
-    "4",
-    "−4",
-    "7/3",
-    "12"
+    "α and β are the roots of x² − 6x + 4 = 0. What is α² + β²?",
+    "28",
+    "36",
+    "44",
+    "32"
    ],
    [
-    "For which positive k does x² + kx + 9 = 0 have exactly one real root?",
-    "6",
-    "3",
-    "9",
-    "18"
-   ],
-   [
-    "What is the vertex of the parabola y = x² − 6x + 5?",
-    "(3, −4)",
-    "(−3, 4)",
-    "(6, 5)",
-    "(3, 4)"
-   ],
-   [
-    "What is the product of the roots of x² − 7x + 10 = 0?",
-    "10",
-    "−7",
-    "7",
-    "−10"
-   ],
-   [
-    "A rectangle's length is 3 cm more than its width and its area is 40 cm². What is the width?",
-    "5 cm",
-    "8 cm",
-    "4 cm",
-    "10 cm"
-   ],
-   [
-    "Solve 2x² = 8x.",
-    "x = 0 and x = 4",
-    "x = 4 only",
-    "x = ±2",
-    "x = 0 and x = −4"
-   ],
-   [
-    "Which equation has roots 2 and −5?",
-    "x² + 3x − 10 = 0",
-    "x² − 3x − 10 = 0",
-    "x² + 7x + 10 = 0",
-    "x² − 7x − 10 = 0"
+    "Find all real solutions of x⁴ − 13x² + 36 = 0.",
+    "x = ±2 and x = ±3",
+    "x = 4 and x = 9 only",
+    "x = ±4 and x = ±9",
+    "x = 2 and x = 3 only"
    ]
   ]
  },
@@ -450,13 +548,13 @@
   "title": "Périmètres et aires",
   "language": "fr",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 5,
   "questions": [
    [
     "Quel est le périmètre d'un carré de 7 cm de côté ?",
     "28 cm",
-    "14 cm",
     "49 cm",
+    "14 cm",
     "21 cm"
    ],
    [
@@ -464,56 +562,98 @@
     "40 cm²",
     "26 cm²",
     "13 cm²",
-    "80 cm²"
+    "45 cm²"
    ],
    [
-    "Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?",
-    "30 cm²",
-    "60 cm²",
-    "16 cm²",
-    "36 cm²"
+    "Quel est le périmètre d'un rectangle de 9 m sur 4 m ?",
+    "26 m",
+    "36 m",
+    "13 m",
+    "22 m"
    ],
    [
-    "Quel est le périmètre d'un rectangle de 12 m sur 4 m ?",
-    "32 m",
-    "16 m",
-    "48 m",
-    "24 m"
+    "Quelle est l'aire d'un carré de 6 cm de côté ?",
+    "36 cm²",
+    "24 cm²",
+    "12 cm²",
+    "30 cm²"
+   ],
+   [
+    "Les côtés de l'angle droit d'un triangle rectangle mesurent 6 cm et 4 cm. Quelle est son aire ?",
+    "12 cm²",
+    "24 cm²",
+    "10 cm²",
+    "20 cm²"
+   ],
+   [
+    "Quelle formule donne le périmètre d'un cercle de rayon r ?",
+    "2 × π × r",
+    "π × r × r",
+    "2 × r",
+    "π + 2 × r"
+   ],
+   [
+    "Quel est le périmètre d'un cercle de 10 cm de diamètre ? (π ≈ 3,14)",
+    "31,4 cm",
+    "78,5 cm",
+    "62,8 cm",
+    "15,7 cm"
+   ],
+   [
+    "Quelle est l'aire d'un disque de 10 cm de rayon ? (π ≈ 3,14)",
+    "314 cm²",
+    "62,8 cm²",
+    "31,4 cm²",
+    "628 cm²"
    ],
    [
     "Combien y a-t-il de cm² dans 1 m² ?",
     "10 000",
     "100",
     "1 000",
-    "1 000 000"
+    "100 000"
    ],
    [
-    "Un carré a une aire de 36 cm². Quel est son périmètre ?",
-    "24 cm",
-    "36 cm",
+    "Combien de centimètres y a-t-il dans 3,5 m ?",
+    "350 cm",
+    "35 cm",
+    "3 500 cm",
+    "0,35 cm"
+   ],
+   [
+    "Un rectangle a une aire de 24 cm² et une largeur de 3 cm. Quelle est sa longueur ?",
+    "8 cm",
+    "21 cm",
+    "6 cm",
+    "12 cm"
+   ],
+   [
+    "Un carré a un périmètre de 36 cm. Combien mesure son côté ?",
+    "9 cm",
+    "6 cm",
     "12 cm",
     "18 cm"
    ],
    [
-    "Quelle est la longueur d'un cercle de rayon 5 cm (π ≈ 3,14) ?",
-    "31,4 cm",
-    "15,7 cm",
-    "78,5 cm",
-    "10 cm"
+    "Quelle unité convient pour mesurer une aire ?",
+    "Le mètre carré (m²)",
+    "Le mètre (m)",
+    "Le mètre cube (m³)",
+    "Le litre (L)"
    ],
    [
-    "Quelle est l'aire d'un disque de rayon 10 cm (π ≈ 3,14) ?",
-    "314 cm²",
-    "62,8 cm²",
-    "31,4 cm²",
-    "3 140 cm²"
+    "Un triangle a des côtés de 5 cm, 7 cm et 8 cm. Quel est son périmètre ?",
+    "20 cm",
+    "18 cm",
+    "22 cm",
+    "40 cm"
    ],
    [
-    "Un rectangle a une aire de 48 cm² et une largeur de 6 cm. Quelle est sa longueur ?",
-    "8 cm",
-    "12 cm",
-    "42 cm",
-    "54 cm"
+    "Un jardin rectangulaire mesure 12 m sur 10 m. Quelle longueur de clôture faut-il pour en faire le tour ?",
+    "44 m",
+    "120 m",
+    "22 m",
+    "34 m"
    ]
   ]
  },
@@ -528,70 +668,77 @@
     "Jean de La Fontaine",
     "Charles Perrault",
     "Molière",
-    "Victor Hugo"
+    "Jean Racine"
    ],
    [
-    "Quelle leçon principale donne « La Cigale et la Fourmi » ?",
-    "Il faut prévoir l'avenir",
-    "Il faut être courageux à la guerre",
-    "Il faut obéir à ses parents",
-    "Il faut se venger"
-   ],
-   [
-    "Dans quelle pièce de Molière Harpagon est-il le personnage principal ?",
-    "L'Avare",
-    "Le Malade imaginaire",
-    "Le Tartuffe",
-    "Les Fourberies de Scapin"
-   ],
-   [
-    "Molière est le nom de scène de quel auteur ?",
-    "Jean-Baptiste Poquelin",
-    "Jean Racine",
-    "Pierre Corneille",
-    "François-Marie Arouet"
-   ],
-   [
-    "Sous quel roi Molière connut-il ses plus grands succès à la cour ?",
-    "Louis XIV",
-    "Louis XIII",
-    "Louis XV",
-    "Henri IV"
-   ],
-   [
-    "Sur quoi porte la règle des trois unités du théâtre classique ?",
-    "L'action, le temps et le lieu",
-    "Les acteurs, le décor et les costumes",
-    "Le prologue, le nœud et le dénouement",
-    "Le vers, la rime et la strophe"
-   ],
-   [
-    "De quel auteur grec La Fontaine s'inspire-t-il souvent ?",
+    "Quel auteur de l'Antiquité grecque a inspiré de nombreuses fables de La Fontaine ?",
     "Ésope",
     "Homère",
-    "Platon",
+    "Virgile",
     "Sophocle"
    ],
    [
-    "Qui est l'auteur de la tragi-comédie « Le Cid » (1637) ?",
-    "Pierre Corneille",
-    "Jean Racine",
-    "Molière",
-    "Nicolas Boileau"
+    "Complétez la morale : « Rien ne sert de courir ; il faut… »",
+    "partir à point",
+    "savoir attendre",
+    "aller doucement",
+    "arriver premier"
    ],
    [
-    "« Phèdre » (1677) est une tragédie de quel auteur ?",
-    "Jean Racine",
-    "Molière",
-    "Pierre Corneille",
-    "Jean de La Fontaine"
-   ],
-   [
-    "Quelle fable a pour morale « La raison du plus fort est toujours la meilleure » ?",
+    "Dans quelle fable lit-on « La raison du plus fort est toujours la meilleure » ?",
     "Le Loup et l'Agneau",
-    "Le Lièvre et la Tortue",
-    "Le Rat de ville et le Rat des champs",
+    "Le Lion et le Rat",
+    "La Cigale et la Fourmi",
     "Le Chêne et le Roseau"
+   ],
+   [
+    "Quel est le vrai nom de Molière ?",
+    "Jean-Baptiste Poquelin",
+    "Jean-Baptiste Lully",
+    "François-Marie Arouet",
+    "Jean-Pierre Lemoine"
+   ],
+   [
+    "Dans quelle comédie de Molière Harpagon est-il le personnage principal ?",
+    "L'Avare",
+    "Le Malade imaginaire",
+    "Tartuffe",
+    "Les Fourberies de Scapin"
+   ],
+   [
+    "Quelle règle du théâtre classique limite l'action à une journée (24 heures) ?",
+    "L'unité de temps",
+    "L'unité de lieu",
+    "L'unité d'action",
+    "La bienséance"
+   ],
+   [
+    "Combien d'actes compte en général une tragédie classique ?",
+    "Cinq",
+    "Deux",
+    "Trois",
+    "Sept"
+   ],
+   [
+    "Quel vers est utilisé dans les grandes pièces classiques en vers ?",
+    "L'alexandrin",
+    "L'octosyllabe",
+    "Le décasyllabe",
+    "L'hexasyllabe"
+   ],
+   [
+    "Lequel de ces auteurs est un grand tragédien du XVIIᵉ siècle ?",
+    "Jean Racine",
+    "Victor Hugo",
+    "Émile Zola",
+    "Guy de Maupassant"
+   ],
+   [
+    "Que demande la règle de la bienséance au théâtre classique ?",
+    "Ne pas montrer sur scène ce qui choque",
+    "Limiter le nombre de personnages",
+    "Écrire uniquement en prose",
+    "Faire rire le public à chaque scène"
    ]
   ]
  },
@@ -599,77 +746,105 @@
   "title": "ADN, chromosomes et hérédité",
   "language": "fr",
   "level": "çətin",
-  "total_min": 7,
+  "total_min": 10,
   "questions": [
    [
     "Combien de chromosomes contient une cellule humaine non reproductrice ?",
     "46",
     "23",
     "44",
-    "92"
+    "48"
    ],
    [
-    "Quelle est la paire de chromosomes sexuels d'un homme ?",
+    "Combien de chromosomes contient un gamète humain (ovule ou spermatozoïde) ?",
+    "23",
+    "46",
+    "22",
+    "12"
+   ],
+   [
+    "Quels chromosomes sexuels possède habituellement un homme ?",
     "XY",
     "XX",
     "YY",
-    "X0"
+    "Un seul X"
    ],
    [
-    "Combien de chromosomes contient un gamète humain ?",
-    "23 chromosomes",
-    "46 chromosomes",
-    "23 paires",
-    "92 chromosomes"
+    "Où se trouve principalement l'ADN dans une cellule animale ?",
+    "Dans le noyau",
+    "Dans la membrane plasmique",
+    "Dans la vacuole",
+    "Dans la paroi"
    ],
    [
-    "Comment appelle-t-on la portion d'ADN qui porte l'information d'un caractère ?",
-    "Un gène",
-    "Un noyau",
-    "Un ribosome",
-    "Un cytoplasme"
+    "Qu'est-ce qu'un gène ?",
+    "Une portion d'ADN qui code un caractère",
+    "Un chromosome entier",
+    "Une cellule reproductrice",
+    "Une protéine du noyau"
    ],
    [
     "Comment appelle-t-on les différentes versions d'un même gène ?",
     "Des allèles",
     "Des chromatides",
-    "Des gamètes",
-    "Des caryotypes"
+    "Des caryotypes",
+    "Des nucléotides"
    ],
    [
-    "Que se passe-t-il pour chaque chromosome avant une mitose ?",
-    "Il se duplique en deux chromatides identiques",
-    "Il perd la moitié de son ADN",
-    "Il se transforme en protéine",
-    "Il quitte le noyau définitivement"
+    "Quelles sont les quatre bases azotées de l'ADN ?",
+    "A, T, C, G",
+    "A, U, C, G",
+    "A, T, G, U",
+    "A, B, C, D"
    ],
    [
-    "Quelle est la probabilité qu'un enfant soit une fille ?",
-    "50 %",
-    "25 %",
-    "75 %",
-    "100 %"
+    "Quelle anomalie du caryotype caractérise la trisomie 21 ?",
+    "Trois chromosomes 21 au lieu de deux",
+    "Un seul chromosome 21",
+    "21 chromosomes au total",
+    "Trois chromosomes sexuels"
    ],
    [
-    "Un parent Aa a un enfant avec un parent aa (A dominant). Quelle proportion d'enfants montrera le caractère récessif ?",
-    "50 %",
-    "0 %",
-    "25 %",
-    "75 %"
+    "Que produit la mitose d'une cellule mère ?",
+    "Deux cellules filles identiques",
+    "Quatre cellules différentes",
+    "Deux cellules à 23 chromosomes",
+    "Une seule cellule plus grosse"
    ],
    [
-    "Quelle forme a la molécule d'ADN ?",
-    "Une double hélice",
-    "Un anneau simple",
-    "Une feuille plate",
-    "Une sphère"
+    "Quel type de division cellulaire produit les gamètes ?",
+    "La méiose",
+    "La mitose",
+    "La fécondation",
+    "La photosynthèse"
    ],
    [
-    "Deux parents Aa ont des enfants (A dominant). Quelle proportion d'enfants montrera le caractère récessif ?",
-    "25 %",
-    "50 %",
-    "75 %",
-    "0 %"
+    "Avant une mitose, chaque chromosome est dupliqué. Il est alors formé de :",
+    "deux chromatides",
+    "quatre chromatides",
+    "une seule chromatide",
+    "deux noyaux"
+   ],
+   [
+    "Que rétablit la fécondation dans la cellule-œuf ?",
+    "Le nombre de 46 chromosomes",
+    "Le nombre de 23 chromosomes",
+    "Le nombre de 92 chromosomes",
+    "Le nombre de 69 chromosomes"
+   ],
+   [
+    "L'allèle A est dominant sur l'allèle a. Quel caractère présente un individu de génotype Aa ?",
+    "Celui de l'allèle A",
+    "Celui de l'allèle a",
+    "Un caractère intermédiaire",
+    "Aucun des deux caractères"
+   ],
+   [
+    "Deux parents de génotype Aa ont un enfant. Quelle est la probabilité qu'il soit aa ?",
+    "1/4",
+    "1/2",
+    "3/4",
+    "0"
    ]
   ]
  },
@@ -677,77 +852,133 @@
   "title": "Пётр I и его реформы",
   "language": "ru",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 8,
   "questions": [
+   [
+    "В какие годы правил Пётр I?",
+    "1682–1725",
+    "1689–1730",
+    "1672–1725",
+    "1696–1741"
+   ],
    [
     "В каком году был основан Санкт-Петербург?",
     "1703",
-    "1689",
-    "1721",
+    "1700",
+    "1709",
     "1712"
    ],
    [
-    "Какую войну Россия вела со Швецией в 1700–1721 годах?",
-    "Северную войну",
-    "Ливонскую войну",
-    "Семилетнюю войну",
-    "Крымскую войну"
+    "В каком году произошла Полтавская битва?",
+    "1709",
+    "1700",
+    "1714",
+    "1721"
    ],
    [
-    "Какое сражение 1709 года стало переломным в войне со Швецией?",
-    "Полтавская битва",
-    "Бородинское сражение",
-    "Куликовская битва",
-    "Ледовое побоище"
+    "Каким миром завершилась Северная война?",
+    "Ништадтским",
+    "Прутским",
+    "Андрусовским",
+    "Столбовским"
    ],
    [
-    "Какой документ 1722 года установил систему чинов на государственной службе?",
-    "Табель о рангах",
-    "Соборное уложение",
-    "Русская правда",
-    "Манифест о вольности дворянства"
+    "С каким государством Россия вела Северную войну?",
+    "со Швецией",
+    "с Османской империей",
+    "с Речью Посполитой",
+    "с Пруссией"
    ],
    [
-    "Какой высший орган управления был создан в 1711 году вместо Боярской думы?",
+    "Какой орган Пётр I создал в 1711 году вместо Боярской думы?",
     "Сенат",
     "Синод",
     "Земский собор",
-    "Государственная дума"
+    "Верховный тайный совет"
    ],
    [
-    "Что заменили коллегии при Петре I?",
-    "Приказы",
-    "Губернии",
-    "Министерства",
-    "Земства"
+    "Что пришло на смену системе приказов?",
+    "коллегии",
+    "губернии",
+    "министерства",
+    "магистраты"
    ],
    [
-    "Какой орган стал управлять церковью после упразднения патриаршества?",
-    "Святейший синод",
+    "Какой орган стал управлять церковью вместо патриарха?",
+    "Синод",
     "Сенат",
-    "Верховный тайный совет",
-    "Земский собор"
+    "Тайная канцелярия",
+    "Преображенский приказ"
    ],
    [
-    "Какой титул принял Пётр I в 1721 году?",
-    "Император",
-    "Царь всея Руси",
-    "Великий князь",
-    "Король"
+    "Сколько классов было в Табели о рангах 1722 года?",
+    "14",
+    "12",
+    "10",
+    "16"
    ],
    [
-    "Как называлась первая печатная газета России, начатая при Петре I?",
+    "Что устанавливал указ о единонаследии 1714 года?",
+    "имение передаётся одному наследнику",
+    "сыновья делят имение поровну",
+    "дворяне освобождаются от службы",
+    "крестьяне получают землю"
+   ],
+   [
+    "Как комплектовалась армия при Петре I?",
+    "рекрутскими наборами",
+    "дворянским ополчением",
+    "только наёмниками",
+    "всеобщей воинской повинностью"
+   ],
+   [
+    "Какой налог Пётр I ввёл вместо подворного?",
+    "подушную подать",
+    "соляной налог",
+    "оброк",
+    "десятину"
+   ],
+   [
+    "Как называлась поездка Петра в Европу в 1697–1698 годах?",
+    "Великое посольство",
+    "Азовский поход",
+    "Прутский поход",
+    "Персидский поход"
+   ],
+   [
+    "Как называлась первая печатная газета в России?",
     "«Ведомости»",
-    "«Известия»",
-    "«Правда»",
-    "«Колокол»"
+    "«Куранты»",
+    "«Северная пчела»",
+    "«Московский телеграф»"
    ],
    [
-    "С 1700 года Новый год в России стали отмечать:",
-    "1 января",
-    "1 сентября",
-    "1 марта",
-    "14 января"
+    "С какого года введено летоисчисление от Рождества Христова?",
+    "1700",
+    "1696",
+    "1703",
+    "1725"
+   ],
+   [
+    "На что была разделена страна по реформе 1708 года?",
+    "на губернии",
+    "на наместничества",
+    "на военные округа",
+    "на земства"
+   ],
+   [
+    "Какая морская победа стала первой крупной победой русского флота?",
+    "Гангутская",
+    "Чесменская",
+    "Синопская",
+    "Наваринская"
+   ],
+   [
+    "В каком году Пётр I принял титул императора?",
+    "1721",
+    "1709",
+    "1714",
+    "1725"
    ]
   ]
  },
@@ -755,77 +986,105 @@
   "title": "Плотность и давление",
   "language": "ru",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 6,
   "questions": [
    [
-    "Какая формула выражает плотность вещества?",
+    "По какой формуле вычисляют плотность вещества?",
     "ρ = m / V",
     "ρ = m · V",
     "ρ = V / m",
-    "ρ = F / S"
+    "ρ = m · g"
    ],
    [
-    "Какова масса 2 м³ вещества плотностью 800 кг/м³?",
-    "1600 кг",
-    "400 кг",
-    "802 кг",
-    "0,0025 кг"
+    "В каких единицах в СИ измеряют давление?",
+    "в паскалях",
+    "в ньютонах",
+    "в джоулях",
+    "в ваттах"
    ],
    [
-    "Какова единица давления в СИ?",
-    "Паскаль",
-    "Ньютон",
-    "Джоуль",
-    "Ватт"
+    "Брусок массой 540 г имеет объём 200 см³. Какова его плотность?",
+    "2,7 г/см³",
+    "1,08 г/см³",
+    "0,37 г/см³",
+    "27 г/см³"
    ],
    [
-    "Сила 600 Н действует на площадь 0,3 м². Каково давление?",
-    "2000 Па",
-    "180 Па",
-    "200 Па",
-    "600,3 Па"
+    "Какова масса 3 л воды?",
+    "3 кг",
+    "0,3 кг",
+    "30 кг",
+    "300 кг"
+   ],
+   [
+    "Сила 600 Н действует на площадь 0,2 м². Каково давление?",
+    "3000 Па",
+    "120 Па",
+    "600 Па",
+    "30 000 Па"
+   ],
+   [
+    "Как изменится давление, если площадь опоры уменьшить в 2 раза, а силу оставить прежней?",
+    "увеличится в 2 раза",
+    "уменьшится в 2 раза",
+    "не изменится",
+    "увеличится в 4 раза"
    ],
    [
     "Почему острым ножом резать легче, чем тупым?",
-    "Меньше площадь, значит больше давление",
-    "Острый нож тяжелее",
-    "Меньше сила тяжести",
-    "У острого ножа больше плотность"
+    "меньше площадь — больше давление",
+    "у острого ножа больше масса",
+    "давление на предмет уменьшается",
+    "увеличивается площадь лезвия"
    ],
    [
-    "Каково давление воды на глубине 10 м (ρ = 1000 кг/м³, g = 10 Н/кг), без учёта атмосферы?",
-    "100 000 Па",
-    "10 000 Па",
-    "1000 Па",
-    "1 000 000 Па"
+    "Каково давление воды на глубине 10 м? (g = 10 Н/кг, атмосферу не учитывать)",
+    "100 кПа",
+    "10 кПа",
+    "1000 кПа",
+    "1 кПа"
    ],
    [
-    "Тело тонет в воде, если его плотность:",
-    "больше плотности воды",
-    "меньше плотности воды",
-    "равна нулю",
-    "равна плотности воздуха"
+    "Что утверждает закон Паскаля о давлении в жидкости или газе?",
+    "оно передаётся во все стороны одинаково",
+    "оно действует только вниз",
+    "оно зависит от формы сосуда",
+    "оно убывает с глубиной"
    ],
    [
-    "Чему примерно равно нормальное атмосферное давление?",
+    "Каково нормальное атмосферное давление?",
     "760 мм рт. ст.",
-    "100 мм рт. ст.",
     "1000 мм рт. ст.",
-    "76 мм рт. ст."
+    "100 мм рт. ст.",
+    "560 мм рт. ст."
    ],
    [
-    "Кубик со стороной 0,1 м имеет массу 2,7 кг. Какова его плотность?",
-    "2700 кг/м³",
-    "270 кг/м³",
-    "27 кг/м³",
-    "27 000 кг/м³"
+    "Когда сплошное тело всплывает в воде?",
+    "его плотность меньше плотности воды",
+    "его плотность больше плотности воды",
+    "его масса больше 1 кг",
+    "его объём больше 1 л"
    ],
    [
-    "Согласно закону Паскаля, давление в жидкости или газе передаётся:",
-    "одинаково во всех направлениях",
-    "только вниз",
-    "только вверх",
-    "только по направлению движения"
+    "Как располагается однородная жидкость в сообщающихся сосудах?",
+    "на одном уровне",
+    "выше в широком сосуде",
+    "выше в узком сосуде",
+    "ниже в высоком сосуде"
+   ],
+   [
+    "Стальная деталь массой 3,9 кг. Плотность стали 7800 кг/м³. Каков её объём?",
+    "500 см³",
+    "50 см³",
+    "5000 см³",
+    "0,5 см³"
+   ],
+   [
+    "Мальчик массой 45 кг стоит на лыжах площадью 0,3 м². Какое давление он оказывает? (g = 10 Н/кг)",
+    "1500 Па",
+    "150 Па",
+    "15 000 Па",
+    "135 Па"
    ]
   ]
  },
@@ -833,70 +1092,77 @@
   "title": "Строение растений",
   "language": "ru",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 4,
   "questions": [
    [
-    "Какой орган поглощает из почвы воду с минеральными солями?",
-    "Корень",
-    "Лист",
-    "Цветок",
-    "Плод"
+    "Какой орган растения всасывает воду из почвы?",
+    "корень",
+    "лист",
+    "стебель",
+    "цветок"
    ],
    [
-    "Где в основном расположены устьица?",
-    "В кожице листа",
-    "В корневом чехлике",
-    "В семени",
-    "В древесине"
+    "Где у растения в основном идёт фотосинтез?",
+    "в листьях",
+    "в корнях",
+    "в цветках",
+    "в семенах"
    ],
    [
-    "Какой пигмент придаёт растениям зелёный цвет?",
-    "Хлорофилл",
-    "Гемоглобин",
-    "Каротин",
-    "Меланин"
+    "Какое вещество придаёт листьям зелёный цвет?",
+    "хлорофилл",
+    "гемоглобин",
+    "каротин",
+    "меланин"
    ],
    [
-    "Какой газ растения выделяют при фотосинтезе?",
-    "Кислород",
-    "Углекислый газ",
-    "Азот",
-    "Водород"
+    "Для чего листу нужны устьица?",
+    "для газообмена и испарения воды",
+    "для всасывания солей",
+    "для запасания крахмала",
+    "для опыления цветков"
    ],
    [
     "Из какой части цветка развивается плод?",
-    "Из завязи пестика",
-    "Из тычинки",
-    "Из лепестка",
-    "Из чашелистика"
+    "из завязи пестика",
+    "из тычинки",
+    "из лепестков",
+    "из чашелистиков"
    ],
    [
-    "Чем является картофелина с точки зрения ботаники?",
-    "Клубнем",
-    "Корнеплодом",
-    "Луковицей",
-    "Корневищем"
+    "В какой части цветка образуется пыльца?",
+    "в тычинке",
+    "в пестике",
+    "в чашелистике",
+    "в цветоложе"
    ],
    [
-    "Что можно определить по годичным кольцам на срезе ствола?",
-    "Возраст дерева",
-    "Высоту дерева",
-    "Цвет плодов",
-    "Глубину корней"
+    "У какого растения стержневая корневая система?",
+    "одуванчик",
+    "пшеница",
+    "лук",
+    "кукуруза"
    ],
    [
-    "По какой ткани вода с солями поднимается от корня к листьям?",
-    "Сосуды древесины",
-    "Ситовидные трубки",
-    "Пробка",
-    "Луб"
+    "Что передвигается по сосудам древесины?",
+    "вода с минеральными солями",
+    "органические вещества из листьев",
+    "кислород и углекислый газ",
+    "крахмальные зёрна"
    ],
    [
-    "Какая корневая система у пшеницы?",
-    "Мочковатая",
-    "Стержневая",
-    "Воздушная",
-    "Её нет"
+    "Клубень картофеля — это видоизменённый…",
+    "побег",
+    "корень",
+    "лист",
+    "плод"
+   ],
+   [
+    "По чему на спиле дерева можно узнать его возраст?",
+    "по годичным кольцам",
+    "по толщине коры",
+    "по числу ветвей",
+    "по длине корней"
    ]
   ]
  },
@@ -904,77 +1170,126 @@
   "title": "Licht und Optik",
   "language": "de",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 8,
   "questions": [
+   [
+    "Wie breitet sich Licht in einem einheitlichen Stoff aus?",
+    "Geradlinig",
+    "Kreisförmig",
+    "Im Zickzack",
+    "Spiralförmig"
+   ],
    [
     "Wie groß ist die Lichtgeschwindigkeit im Vakuum ungefähr?",
     "300 000 km/s",
-    "300 km/s",
-    "3 000 km/h",
-    "340 m/s"
+    "300 000 km/h",
+    "30 000 km/s",
+    "3 000 000 km/s"
    ],
    [
-    "Was besagt das Reflexionsgesetz?",
-    "Einfallswinkel und Reflexionswinkel sind gleich groß",
-    "Der Einfallswinkel ist doppelt so groß wie der Reflexionswinkel",
-    "Der Reflexionswinkel beträgt immer 90°",
-    "Beide Winkel ergeben zusammen immer 45°"
+    "Ein Lichtstrahl trifft mit einem Einfallswinkel von 35° auf einen ebenen Spiegel. Wie groß ist der Reflexionswinkel?",
+    "35°",
+    "55°",
+    "70°",
+    "145°"
    ],
    [
-    "Ein Lichtstrahl trifft unter 30° zur Spiegeloberfläche auf. Wie groß ist der Reflexionswinkel (zum Lot gemessen)?",
+    "Ein Lichtstrahl trifft unter 30° zur Spiegeloberfläche auf. Wie groß ist der Einfallswinkel?",
     "60°",
     "30°",
     "90°",
     "120°"
    ],
    [
-    "Wie wird ein Lichtstrahl beim Übergang von Luft in Wasser gebrochen?",
+    "Wie nennt man das Abknicken eines Lichtstrahls beim Übergang von Luft in Wasser?",
+    "Brechung",
+    "Reflexion",
+    "Streuung",
+    "Absorption"
+   ],
+   [
+    "Ein Lichtstrahl geht schräg von Luft in Glas über. Wie wird er gebrochen?",
     "Zum Lot hin",
     "Vom Lot weg",
     "Gar nicht",
     "Er wird vollständig reflektiert"
    ],
    [
-    "Was passiert mit weißem Licht in einem Glasprisma?",
-    "Es wird in die Spektralfarben zerlegt",
-    "Es wird schwarz",
-    "Es wird nur heller",
-    "Es wird zu Infrarotstrahlung"
+    "Totalreflexion kann nur auftreten, wenn Licht …",
+    "vom optisch dichteren in den dünneren Stoff übergeht",
+    "vom optisch dünneren in den dichteren Stoff übergeht",
+    "senkrecht auf eine Grenzfläche trifft",
+    "auf einen ebenen Spiegel trifft"
    ],
    [
-    "Welche Linse verwendet man zur Korrektur von Weitsichtigkeit?",
-    "Sammellinse",
-    "Zerstreuungslinse",
-    "Planparallele Glasplatte",
-    "Prisma"
+    "Wo wird die Totalreflexion technisch genutzt?",
+    "Glasfaserkabel",
+    "Glühlampe",
+    "Lupe",
+    "Lochkamera"
    ],
    [
-    "Warum entstehen Schatten?",
-    "Weil sich Licht geradlinig ausbreitet",
-    "Weil Licht eine große Masse hat",
-    "Weil Licht eine Schallwelle ist",
-    "Weil Licht sich um Gegenstände krümmt"
+    "Wie heißt der Punkt, in dem sich achsenparallele Strahlen hinter einer Sammellinse treffen?",
+    "Brennpunkt",
+    "Mittelpunkt",
+    "Scheitelpunkt",
+    "Lotfußpunkt"
    ],
    [
-    "Welche Farbe sieht man bei einem roten Gegenstand, der nur mit grünem Licht beleuchtet wird?",
-    "Schwarz",
+    "Welche Eigenschaft hat eine Sammellinse?",
+    "Sie ist in der Mitte dicker als am Rand.",
+    "Sie ist am Rand dicker als in der Mitte.",
+    "Sie ist überall gleich dick.",
+    "Sie lässt kein Licht hindurch."
+   ],
+   [
+    "Welche Brechkraft hat eine Sammellinse mit der Brennweite 0,5 m?",
+    "2 dpt",
+    "0,5 dpt",
+    "5 dpt",
+    "50 dpt"
+   ],
+   [
+    "Welche Brillengläser braucht ein kurzsichtiger Mensch?",
+    "Zerstreuungslinsen",
+    "Sammellinsen",
+    "Prismen",
+    "Getönte Gläser"
+   ],
+   [
+    "Was entsteht, wenn weißes Licht durch ein Glasprisma fällt?",
+    "Ein farbiges Spektrum",
+    "Nur rotes Licht",
+    "Ein heller Punkt",
+    "Nur weißes Licht"
+   ],
+   [
+    "Welche Farbe des sichtbaren Lichts wird in einem Prisma am stärksten gebrochen?",
+    "Violett",
     "Rot",
-    "Grün",
-    "Gelb"
+    "Gelb",
+    "Grün"
    ],
    [
-    "Welche Eigenschaften hat das Bild in einem ebenen Spiegel?",
-    "Virtuell und gleich groß",
-    "Reell und umgekehrt",
-    "Vergrößert und reell",
-    "Verkleinert und umgekehrt"
+    "Ein Körper wird von zwei Lampen beleuchtet. Wie heißt der Bereich dahinter, den nur eine der Lampen erreicht?",
+    "Halbschatten",
+    "Kernschatten",
+    "Schlagschatten",
+    "Vollschatten"
    ],
    [
-    "Wie lange braucht das Sonnenlicht ungefähr bis zur Erde?",
-    "8 Minuten",
-    "8 Sekunden",
-    "8 Stunden",
-    "8 Tage"
+    "Wann entsteht eine Mondfinsternis?",
+    "Die Erde steht zwischen Sonne und Mond.",
+    "Der Mond steht zwischen Sonne und Erde.",
+    "Die Sonne steht zwischen Erde und Mond.",
+    "Der Mond steht im ersten Viertel."
+   ],
+   [
+    "Eine Person steht 2 m vor einem ebenen Spiegel. Wie weit ist ihr Spiegelbild von ihr entfernt?",
+    "4 m",
+    "2 m",
+    "1 m",
+    "8 m"
    ]
   ]
  },
@@ -982,77 +1297,56 @@
   "title": "Wortarten und Satzglieder",
   "language": "de",
   "level": "asan",
-  "total_min": 4,
+  "total_min": 3,
   "questions": [
    [
-    "Welche Wortart ist „groß“ im Satz „Das Haus ist groß.“?",
+    "Welche Wortart ist „alte“ im Satz „Die alte Katze schläft.“?",
     "Adjektiv",
     "Nomen",
     "Verb",
-    "Präposition"
+    "Artikel"
    ],
    [
-    "Welches Wort ist ein Nomen?",
-    "Freundschaft",
-    "laufen",
-    "schön",
-    "unter"
+    "Mit welcher Frage ermittelt man eine Adverbialbestimmung der Zeit?",
+    "Wann?",
+    "Wo?",
+    "Wie?",
+    "Warum?"
    ],
    [
-    "Was ist das Subjekt in „Am Morgen trinkt meine Schwester Tee.“?",
-    "meine Schwester",
-    "Am Morgen",
-    "trinkt",
-    "Tee"
+    "Welches Wort ist eine Präposition?",
+    "auf",
+    "Haus",
+    "grün",
+    "singen"
    ],
    [
-    "Was ist das Prädikat in „Die Kinder spielen im Garten.“?",
-    "spielen",
-    "Die Kinder",
-    "im Garten",
-    "Garten"
+    "Welches Satzglied erfragt man mit „Wer oder was?“?",
+    "Subjekt",
+    "Akkusativobjekt",
+    "Dativobjekt",
+    "Prädikat"
    ],
    [
-    "Was ist das Akkusativobjekt in „Der Lehrer erklärt den Schülern die Aufgabe.“?",
-    "die Aufgabe",
-    "Der Lehrer",
-    "erklärt",
-    "den Schülern"
+    "Was ist das Akkusativobjekt im Satz „Lena liest ein spannendes Buch.“?",
+    "ein spannendes Buch",
+    "Lena",
+    "liest",
+    "spannendes"
    ],
    [
-    "Was ist das Dativobjekt im selben Satz „Der Lehrer erklärt den Schülern die Aufgabe.“?",
-    "den Schülern",
-    "Der Lehrer",
-    "die Aufgabe",
-    "erklärt"
-   ],
-   [
-    "Zu welcher Wortart gehört „mit“?",
-    "Präposition",
-    "Konjunktion",
-    "Artikel",
-    "Pronomen"
+    "„Der Lehrer hilft dem Schüler.“ Welches Satzglied ist „dem Schüler“?",
+    "Dativobjekt",
+    "Subjekt",
+    "Akkusativobjekt",
+    "Prädikat"
    ],
    [
     "Welches Wort ist ein Pronomen?",
-    "sie",
-    "Tisch",
-    "grün",
-    "weil"
-   ],
-   [
-    "Mit welcher Frage ermittelt man das Subjekt?",
-    "Wer oder was?",
-    "Wen oder was?",
-    "Wem?",
-    "Wessen?"
-   ],
-   [
-    "Zu welcher Wortart gehören „und“, „aber“ und „weil“?",
-    "Konjunktionen",
-    "Adverbien",
-    "Präpositionen",
-    "Artikel"
+    "wir",
+    "Baum",
+    "rennen",
+    "leise"
    ]
   ]
  },
@@ -1060,77 +1354,63 @@
   "title": "Wahrscheinlichkeitsrechnung",
   "language": "de",
   "level": "çətin",
-  "total_min": 7,
+  "total_min": 6,
   "questions": [
    [
-    "Ein Würfel wird geworfen. Wie groß ist die Wahrscheinlichkeit für eine Augenzahl größer als 4?",
-    "1/3",
-    "1/2",
+    "Zwei faire Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 8?",
+    "5/36",
     "1/6",
-    "2/3"
+    "1/9",
+    "2/9"
    ],
    [
-    "Zwei Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit für zweimal Kopf?",
-    "1/4",
+    "Eine faire Münze wird dreimal geworfen. Wie groß ist P(mindestens einmal Kopf)?",
+    "7/8",
+    "3/8",
     "1/2",
-    "1/3",
     "3/4"
    ],
    [
-    "Zwei Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?",
-    "1/6",
-    "1/12",
-    "7/36",
-    "1/36"
+    "Eine Urne enthält 3 rote und 2 blaue Kugeln. Man zieht zweimal ohne Zurücklegen. Wie groß ist P(beide rot)?",
+    "3/10",
+    "9/25",
+    "2/5",
+    "3/5"
    ],
    [
-    "In einer Urne liegen 3 rote und 5 blaue Kugeln. Man zieht zwei ohne Zurücklegen. Wie groß ist P(beide rot)?",
-    "3/28",
-    "9/64",
-    "3/8",
-    "1/4"
+    "A und B sind unabhängig mit P(A) = 0,4 und P(B) = 0,5. Wie groß ist P(A ∪ B)?",
+    "0,7",
+    "0,9",
+    "0,2",
+    "0,45"
    ],
    [
-    "Eine Münze wird dreimal geworfen. Wie groß ist P(mindestens einmal Zahl)?",
-    "7/8",
-    "1/8",
-    "3/8",
-    "1/2"
+    "Ein fairer Würfel wird fünfmal geworfen. Wie groß ist P(genau zwei Sechsen)?",
+    "≈ 16,1 %",
+    "≈ 1,6 %",
+    "≈ 40,2 %",
+    "≈ 33,3 %"
    ],
    [
-    "Zwei Würfel werden geworfen. Wie groß ist P(mindestens eine Sechs)?",
-    "11/36",
-    "1/3",
-    "1/6",
-    "5/36"
+    "Ein Spiel kostet 2 € Einsatz. Mit Wahrscheinlichkeit 0,15 zahlt es 10 € aus, sonst nichts. Wie groß ist der Erwartungswert des Gewinns pro Spiel?",
+    "−0,50 €",
+    "1,50 €",
+    "0,50 €",
+    "−0,30 €"
    ],
    [
-    "Wie viele Möglichkeiten gibt es, bei 5 Läufern die Plätze 1 bis 3 zu vergeben?",
-    "60",
-    "10",
-    "15",
-    "125"
+    "1 % einer Bevölkerung ist krank. Ein Test erkennt 90 % der Kranken, ist aber bei 10 % der Gesunden falsch positiv. Wie groß ist P(krank | positiv)?",
+    "≈ 8,3 %",
+    "≈ 90 %",
+    "≈ 50 %",
+    "≈ 1 %"
    ],
    [
-    "Auf wie viele Arten kann man aus 6 Personen 2 auswählen (Reihenfolge egal)?",
-    "15",
-    "12",
-    "30",
-    "36"
-   ],
-   [
-    "Bei einem Glücksrad gewinnt man mit 0,2. Es wird zweimal gedreht. Wie groß ist P(genau ein Gewinn)?",
-    "0,32",
-    "0,04",
-    "0,16",
-    "0,4"
-   ],
-   [
-    "Was ist der Erwartungswert der Augenzahl beim Wurf eines fairen Würfels?",
-    "3,5",
-    "3",
-    "4",
-    "6"
+    "Aus 10 Personen werden ein Vorsitz, eine Stellvertretung und eine Kasse gewählt (je eine Person). Wie viele Möglichkeiten gibt es?",
+    "720",
+    "120",
+    "1000",
+    "30"
    ]
   ]
  },
@@ -1141,74 +1421,81 @@
   "total_min": 5,
   "questions": [
    [
-    "Osmanlı Beyliği'nin kurucusu kimdir?",
-    "Osman Bey",
-    "Orhan Bey",
-    "Ertuğrul Gazi",
-    "I. Murad"
-   ],
-   [
-    "Yaya ve müsellem adıyla ilk düzenli ordu hangi hükümdar döneminde kuruldu?",
-    "Orhan Bey",
-    "Osman Bey",
-    "I. Murad",
-    "Yıldırım Bayezid"
-   ],
-   [
-    "Osmanlılar ile Bizans arasındaki ilk savaş hangisidir?",
+    "Osmanlı Beyliği ile Bizans arasında yapılan ilk savaş hangisidir?",
     "Koyunhisar (Bafeus) Savaşı",
-    "Malazgirt Savaşı",
-    "Kosova Savaşı",
+    "Sırpsındığı Savaşı",
+    "Maltepe (Pelekanon) Savaşı",
+    "Çirmen Savaşı"
+   ],
+   [
+    "Orhan Bey döneminde yapılan ve Bizans'ın Anadolu'daki etkisini büyük ölçüde sona erdiren savaş hangisidir?",
+    "Maltepe (Pelekanon) Savaşı",
+    "Koyunhisar Savaşı",
+    "I. Kosova Savaşı",
     "Niğbolu Savaşı"
    ],
    [
-    "Bursa hangi yıl fethedildi?",
-    "1326",
-    "1299",
-    "1354",
-    "1453"
+    "Osmanlı Devleti'nin topraklarına kattığı ilk Türk beyliği hangisidir?",
+    "Karesi Beyliği",
+    "Germiyanoğulları",
+    "Hamitoğulları",
+    "Candaroğulları"
    ],
    [
-    "Osmanlıların Rumeli'de ele geçirdiği ilk toprak parçası neresidir?",
+    "Osmanlılar Rumeli'ye ilk kez hangi kaleyi alarak geçmiştir?",
     "Çimpe Kalesi",
-    "Edirne",
-    "Selanik",
-    "Sofya"
+    "Gelibolu Kalesi",
+    "Edirne Kalesi",
+    "Filibe Kalesi"
    ],
    [
-    "Devşirme sistemi ve Yeniçeri Ocağı hangi padişah döneminde kuruldu?",
-    "I. Murad",
+    "Osmanlı Devleti ile Haçlılar arasındaki ilk savaş hangisidir?",
+    "Sırpsındığı Savaşı",
+    "Niğbolu Savaşı",
+    "Varna Savaşı",
+    "I. Kosova Savaşı"
+   ],
+   [
+    "Yeniçeri Ocağı hangi padişah döneminde kurulmuştur?",
+    "I. Murat",
     "Orhan Bey",
-    "II. Murad",
-    "Fatih Sultan Mehmet"
-   ],
-   [
-    "1389'daki I. Kosova Savaşı sonrasında şehit edilen padişah kimdir?",
-    "I. Murad",
-    "Osman Bey",
     "Yıldırım Bayezid",
     "Çelebi Mehmet"
    ],
    [
-    "1402 Ankara Savaşı'nda Yıldırım Bayezid kime yenildi?",
-    "Timur",
-    "Haçlı ordusuna",
-    "Karamanoğullarına",
-    "Bizans'a"
-   ],
-   [
-    "Ankara Savaşı'ndan sonra şehzadelerin taht mücadelesine verilen ad nedir?",
+    "1402 Ankara Savaşı'nın ardından şehzadeler arasında yaşanan taht kavgaları dönemine ne ad verilir?",
     "Fetret Devri",
     "Lale Devri",
-    "Tanzimat Dönemi",
-    "Duraklama Dönemi"
+    "Duraklama Dönemi",
+    "Islahat Devri"
    ],
    [
-    "Fetret Devri'ni sona erdirerek birliği yeniden sağlayan padişah kimdir?",
+    "Fetret Devri'ni sona erdirerek devlet birliğini yeniden sağlayan padişah kimdir?",
     "Çelebi Mehmet",
     "Musa Çelebi",
-    "II. Murad",
+    "II. Murat",
     "Süleyman Çelebi"
+   ],
+   [
+    "İstanbul'u kuşatan ilk Osmanlı padişahı kimdir?",
+    "Yıldırım Bayezid",
+    "I. Murat",
+    "II. Murat",
+    "Orhan Bey"
+   ],
+   [
+    "II. Murat döneminde 1444'te Macarlarla imzalanan antlaşma hangisidir?",
+    "Edirne-Segedin Antlaşması",
+    "Amasya Antlaşması",
+    "Karlofça Antlaşması",
+    "Zitvatorok Antlaşması"
+   ],
+   [
+    "Savaş meydanında şehit düşen ilk Osmanlı padişahı kimdir?",
+    "I. Murat",
+    "Yıldırım Bayezid",
+    "Osman Bey",
+    "II. Murat"
    ]
   ]
  },
@@ -1216,70 +1503,49 @@
   "title": "Türkiye'de İklim Tipleri",
   "language": "tr",
   "level": "orta",
-  "total_min": 4,
+  "total_min": 3,
   "questions": [
    [
-    "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim hangisidir?",
+    "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim tipi hangisidir?",
     "Akdeniz iklimi",
     "Karadeniz iklimi",
     "Karasal iklim",
-    "Tundra iklimi"
+    "Marmara iklimi"
    ],
    [
-    "Her mevsim yağışlı iklim Türkiye'nin hangi kesiminde görülür?",
-    "Karadeniz kıyıları",
-    "İç Anadolu",
-    "Güneydoğu Anadolu",
-    "Ege'nin iç kesimleri"
-   ],
-   [
-    "Akdeniz ikliminin doğal bitki örtüsü hangisidir?",
+    "Her mevsim yağışlı olan Karadeniz ikliminin doğal bitki örtüsü hangisidir?",
+    "Orman",
     "Maki",
     "Bozkır",
-    "Tundra",
-    "Tayga"
+    "Garig"
    ],
    [
-    "Karasal iklimin doğal bitki örtüsü hangisidir?",
-    "Bozkır",
-    "Maki",
-    "Tropikal yağmur ormanı",
-    "Tundra"
-   ],
-   [
-    "Türkiye'de en az yağış alan yerlerden biri hangisidir?",
-    "Tuz Gölü çevresi",
-    "Rize",
-    "Antalya",
-    "Muğla"
-   ],
-   [
-    "Türkiye'de yıllık yağışı en fazla olan il hangisidir?",
-    "Rize",
-    "Konya",
-    "Iğdır",
-    "Aksaray"
-   ],
-   [
-    "Doğu Anadolu'da kışların çok soğuk geçmesinin temel nedeni nedir?",
-    "Yükseltinin fazla olması",
-    "Denize yakın olması",
-    "Ekvatora yakın olması",
-    "Geniş ormanlarla kaplı olması"
-   ],
-   [
-    "Akdeniz ikliminde yağışlar en çok hangi mevsimde düşer?",
-    "Kış",
+    "İç Anadolu'da görülen karasal iklimde yağışlar en çok hangi mevsimde düşer?",
+    "İlkbahar",
     "Yaz",
-    "Sonbahar başı",
-    "İlkbahar sonu"
+    "Sonbahar",
+    "Kış"
    ],
    [
-    "Kuzey Yarım Küre'de güneye bakan yamaçlar neden daha sıcaktır?",
-    "Güneş ışınlarını daha dik açıyla alır",
-    "Hiç rüzgar almaz",
-    "Denize daha yakındır",
-    "Bitki örtüsü daha seyrektir"
+    "Akdeniz, Karadeniz ve karasal iklim arasında geçiş özelliği gösteren iklim hangisidir?",
+    "Marmara iklimi",
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim"
+   ],
+   [
+    "Türkiye'de yıllık sıcaklık farkının en fazla olduğu iklim tipi hangisidir?",
+    "Karasal iklim",
+    "Karadeniz iklimi",
+    "Akdeniz iklimi",
+    "Marmara iklimi"
+   ],
+   [
+    "Doğu Karadeniz kıyılarının Türkiye'de en çok yağış alan yer olmasının temel nedeni nedir?",
+    "Nemli hava kütlelerinin kıyıya paralel dağlara çarparak yükselmesi",
+    "Ekvatora diğer bölgelerden daha yakın olması",
+    "Kıyı kesimlerinde yükseltinin çok az olması",
+    "Karasallık etkisinin çok güçlü olması"
    ]
   ]
  },
@@ -1287,70 +1553,98 @@
   "title": "Oran ve Orantı",
   "language": "tr",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 5,
   "questions": [
    [
-    "12'nin 18'e oranının en sade hali nedir?",
+    "12'nin 18'e oranının en sade biçimi hangisidir?",
     "2/3",
     "3/2",
     "4/9",
-    "1/6"
-   ],
-   [
-    "3 kalem 12 TL ise 7 kalem kaç TL'dir?",
-    "28 TL",
-    "21 TL",
-    "36 TL",
-    "84 TL"
-   ],
-   [
-    "4 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
-    "3",
-    "12",
-    "6",
-    "2"
+    "3/4"
    ],
    [
     "a/b = 3/5 ve a = 12 ise b kaçtır?",
     "20",
     "15",
     "25",
-    "7,2"
+    "18"
    ],
    [
-    "Ölçeği 1:100 000 olan haritada 3 cm, gerçekte kaç km'dir?",
-    "3 km",
-    "300 m",
-    "30 km",
-    "300 km"
+    "3 kalem 15 TL ise aynı kalemlerden 7 tanesi kaç TL'dir?",
+    "35 TL",
+    "30 TL",
+    "40 TL",
+    "21 TL"
    ],
    [
-    "Saatte 60 km hızla giden bir araç 2,5 saatte kaç km yol alır?",
-    "150 km",
-    "62,5 km",
-    "120 km",
-    "180 km"
+    "4 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
+    "3",
+    "12",
+    "2",
+    "4"
    ],
    [
-    "Bir sınıfta kızların sayısının erkeklerin sayısına oranı 3/4'tür. Sınıfta 28 öğrenci varsa kaç kız vardır?",
+    "3/4 = x/20 orantısında x kaçtır?",
+    "15",
     "12",
     "16",
-    "21",
-    "7"
+    "18"
    ],
    [
-    "x/6 = 10/15 ise x kaçtır?",
+    "Bir sınıfta kızların sayısının erkeklerin sayısına oranı 4/5'tir. Sınıf mevcudu 36 ise kaç kız vardır?",
+    "16",
+    "20",
+    "18",
+    "12"
+   ],
+   [
+    "Aşağıdaki çokluklardan hangisi doğru orantılıdır?",
+    "Sabit hızla giden aracın aldığı yol ile geçen süre",
+    "Bir işi yapan işçi sayısı ile işin bitme süresi",
+    "Sabit bir yolda aracın hızı ile yolculuk süresi",
+    "Pastayı paylaşan kişi sayısı ile kişi başı pay"
+   ],
+   [
+    "x ile y ters orantılıdır. x = 6 iken y = 10 ise x = 15 iken y kaçtır?",
     "4",
-    "9",
     "25",
-    "2,5"
+    "6",
+    "9"
    ],
    [
-    "Aşağıdakilerden hangisi doğru orantıya örnektir?",
-    "Alınan ekmek sayısı ile ödenen para",
-    "Aracın hızı ile yolu alma süresi",
-    "İşçi sayısı ile işi bitirme süresi",
-    "Musluk sayısı ile havuzun dolma süresi"
+    "x ile y doğru orantılıdır. x = 4 iken y = 10 ise x = 10 iken y kaçtır?",
+    "25",
+    "16",
+    "4",
+    "20"
+   ],
+   [
+    "Bir tarifte 3 su bardağı una 2 yumurta konuyor. 9 su bardağı un kullanılırsa kaç yumurta gerekir?",
+    "6",
+    "4",
+    "5",
+    "8"
+   ],
+   [
+    "Aşağıdaki pirinç paketlerinden hangisinin kilogram fiyatı en ucuzdur?",
+    "5 kg – 60 TL",
+    "2 kg – 30 TL",
+    "3 kg – 42 TL",
+    "4 kg – 52 TL"
+   ],
+   [
+    "a : b = 2 : 3 ve b : c = 3 : 4 ise a : c oranı nedir?",
+    "1 : 2",
+    "2 : 3",
+    "3 : 4",
+    "2 : 1"
+   ],
+   [
+    "Saatte 60 km hızla giden bir araç bir yolu 4 saatte alıyor. Saatte 80 km hızla bu yol kaç saatte alınır?",
+    "3",
+    "5",
+    "2",
+    "3,5"
    ]
   ]
  }

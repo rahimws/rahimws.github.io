@@ -3,28 +3,14 @@
   "title": "Faizlər: hesablamalar və məsələlər",
   "language": "az",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 7,
   "questions": [
    [
-    "200-ün 15%-i neçədir?",
-    "30",
-    "20",
-    "35",
-    "15"
-   ],
-   [
-    "0,4 onluq kəsri faizlə necə yazılır?",
-    "40%",
-    "4%",
-    "0,4%",
-    "400%"
-   ],
-   [
-    "Məhsulun qiyməti 80 manatdır. 25% endirimdən sonra neçə manat olar?",
-    "60 manat",
-    "55 manat",
-    "65 manat",
-    "20 manat"
+    "120-nin 15%-i neçədir?",
+    "18",
+    "12",
+    "15",
+    "24"
    ],
    [
     "Hansı ədədin 20%-i 14-dür?",
@@ -34,39 +20,95 @@
     "84"
    ],
    [
-    "Sinifdə 25 şagird var, onlardan 10-u qızdır. Qızlar sinfin neçə faizini təşkil edir?",
-    "40%",
-    "10%",
-    "25%",
-    "60%"
-   ],
-   [
-    "3/4 kəsri neçə faizdir?",
+    "45 ədədi 60-ın neçə faizidir?",
     "75%",
-    "34%",
-    "43%",
+    "60%",
+    "65%",
     "70%"
    ],
    [
-    "Qiymət 50 manat idi və 10% artdı. Yeni qiymət neçədir?",
-    "55 manat",
+    "3/5 kəsri neçə faizə bərabərdir?",
+    "60%",
+    "35%",
+    "53%",
+    "30%"
+   ],
+   [
+    "0,07 onluq kəsri faizlə necə yazılır?",
+    "7%",
+    "0,7%",
+    "70%",
+    "0,07%"
+   ],
+   [
+    "200 manatlıq malın qiyməti 10% endirildi. Yeni qiymət nə qədərdir?",
+    "180 manat",
+    "190 manat",
+    "170 manat",
+    "100 manat"
+   ],
+   [
+    "50 manatlıq malın qiyməti 20% artdı. Yeni qiymət nə qədərdir?",
     "60 manat",
-    "51 manat",
-    "500 manat"
+    "70 manat",
+    "55 manat",
+    "52 manat"
    ],
    [
-    "120 manatlıq məhsul əvvəl 10% bahalaşdı, sonra 10% ucuzlaşdı. Son qiymət neçədir?",
-    "118,8 manat",
-    "120 manat",
-    "121,2 manat",
-    "108 manat"
+    "Sinifdə 25 şagird var, onların 40%-i qızdır. Sinifdə neçə oğlan var?",
+    "15",
+    "10",
+    "12",
+    "20"
    ],
    [
-    "1000 manat illik 8% sadə faizlə banka qoyuldu. 2 il sonra hesabda nə qədər pul olar?",
-    "1160 manat",
-    "1080 manat",
-    "1166,4 manat",
-    "1800 manat"
+    "Şagird kitabın 30%-ni oxudu, bu 36 səhifədir. Kitab neçə səhifədir?",
+    "120",
+    "108",
+    "150",
+    "90"
+   ],
+   [
+    "Qiymət 80 manatdan 100 manata qalxdı. Qiymət neçə faiz artdı?",
+    "25%",
+    "20%",
+    "80%",
+    "125%"
+   ],
+   [
+    "Banka illik 8% ilə 500 manat qoyuldu. 1 ildən sonra hesabda nə qədər pul olar?",
+    "540 manat",
+    "580 manat",
+    "508 manat",
+    "548 manat"
+   ],
+   [
+    "Ədəd əvvəlcə 10% artırıldı, sonra alınan ədəd 10% azaldıldı. Nəticə necə dəyişdi?",
+    "1% azaldı",
+    "Dəyişmədi",
+    "1% artdı",
+    "10% azaldı"
+   ],
+   [
+    "250-nin 4%-i neçədir?",
+    "10",
+    "25",
+    "40",
+    "6,25"
+   ],
+   [
+    "2 kq duz məhlulunun 5%-i duzdur. Məhlulda neçə qram duz var?",
+    "100 q",
+    "50 q",
+    "10 q",
+    "200 q"
+   ],
+   [
+    "İşin 1-ci gün 35%-i, 2-ci gün 40%-i görüldü. 3-cü gün qalan neçə faiz görüldü?",
+    "25%",
+    "15%",
+    "20%",
+    "30%"
    ]
   ]
  },
@@ -74,7 +116,7 @@
   "title": "Azərbaycanın təbiəti",
   "language": "az",
   "level": "asan",
-  "total_min": 4,
+  "total_min": 5,
   "questions": [
    [
     "Azərbaycanın ən yüksək zirvəsi hansıdır?",
@@ -84,53 +126,46 @@
     "Kəpəz"
    ],
    [
-    "Qafqazın ən uzun çayı hansıdır?",
+    "Azərbaycan ərazisindən axan ən uzun çay hansıdır?",
     "Kür",
     "Araz",
     "Samur",
     "Tərtər"
    ],
    [
-    "Azərbaycan hansı su hövzəsinin sahilində yerləşir?",
+    "Azərbaycanın ən böyük gölü hansıdır?",
+    "Sarısu gölü",
+    "Göygöl",
+    "Ağgöl",
+    "Batabat gölü"
+   ],
+   [
+    "Azərbaycan hansı dənizin sahilində yerləşir?",
     "Xəzər dənizi",
     "Qara dəniz",
-    "Aral dənizi",
-    "Van gölü"
-   ],
-   [
-    "Bakı şəhəri hansı yarımadada yerləşir?",
-    "Abşeron yarımadası",
-    "Krım yarımadası",
-    "Apennin yarımadası",
-    "Kola yarımadası"
-   ],
-   [
-    "Kür və Araz çayları hansı rayonun ərazisində birləşir?",
-    "Sabirabad",
-    "Mingəçevir",
-    "Gəncə",
-    "Şirvan"
-   ],
-   [
-    "Göygöl necə yaranmışdır?",
-    "Zəlzələ zamanı dağ uçqununun çayın qarşısını kəsməsi ilə",
-    "Vulkan kraterində",
-    "Buzlaq əriməsindən",
-    "Süni şəkildə qazılaraq"
-   ],
-   [
-    "Rütubətli subtropik iqlimi sayəsində çay və sitrus meyvələri becərilən bölgə hansıdır?",
-    "Lənkəran-Astara",
-    "Quba-Xaçmaz",
-    "Naxçıvan",
-    "Abşeron"
+    "Aralıq dənizi",
+    "Azov dənizi"
    ],
    [
     "Azərbaycanın ən böyük su anbarı hansıdır?",
     "Mingəçevir",
     "Şəmkir",
     "Ceyranbatan",
-    "Varvara"
+    "Sərsəng"
+   ],
+   [
+    "Azərbaycanın ən böyük ovalığı hansıdır?",
+    "Kür-Araz ovalığı",
+    "Lənkəran ovalığı",
+    "Samur-Dəvəçi ovalığı",
+    "Qarabağ düzü"
+   ],
+   [
+    "Talış dağları Azərbaycanın hansı hissəsində yerləşir?",
+    "Cənub-şərqdə",
+    "Şimalda",
+    "Qərbdə",
+    "Mərkəzdə"
    ],
    [
     "Azərbaycan hansı təbiət obyektlərinin sayına görə dünyada öndə gedir?",
@@ -138,6 +173,48 @@
     "Geyzerlər",
     "Buzlaqlar",
     "Mərcan rifləri"
+   ],
+   [
+    "Göygöl hansı dağın uçması nəticəsində yaranmışdır?",
+    "Kəpəz",
+    "Şahdağ",
+    "Babadağ",
+    "Murovdağ"
+   ],
+   [
+    "Dünyadakı 11 iqlim tipindən neçəsi Azərbaycanda var?",
+    "9",
+    "5",
+    "7",
+    "11"
+   ],
+   [
+    "Lənkəran ovalığının iqlimi hansıdır?",
+    "Rütubətli subtropik",
+    "Quru subtropik",
+    "Soyuq dağ iqlimi",
+    "Mülayim-isti quru"
+   ],
+   [
+    "Talış dağlarında bitən relikt və endemik ağac hansıdır?",
+    "Dəmirağac",
+    "Şam",
+    "Ardıc",
+    "Qovaq"
+   ],
+   [
+    "Bakı şəhəri hansı yarımadada yerləşir?",
+    "Abşeron",
+    "Sara",
+    "Qobustan",
+    "Lənkəran"
+   ],
+   [
+    "Naxçıvan Muxtar Respublikasının ən yüksək zirvəsi hansıdır?",
+    "Qapıcıq",
+    "Bazardüzü",
+    "Şahdağ",
+    "Tufandağ"
    ]
   ]
  },
@@ -145,70 +222,147 @@
   "title": "Azərbaycan ədəbiyyatının klassikləri",
   "language": "az",
   "level": "orta",
-  "total_min": 4,
+  "total_min": 9,
   "questions": [
    [
-    "Beş poemadan ibarət \"Xəmsə\"nin müəllifi kimdir?",
+    "\"Xəmsə\"nin müəllifi kimdir?",
     "Nizami Gəncəvi",
     "Məhəmməd Füzuli",
     "İmadəddin Nəsimi",
     "Şah İsmayıl Xətai"
    ],
    [
+    "\"Leyli və Məcnun\" poemasını 1536-cı ildə ana dilində yazan şair kimdir?",
+    "Məhəmməd Füzuli",
+    "Nizami Gəncəvi",
+    "Xaqani Şirvani",
+    "Molla Pənah Vaqif"
+   ],
+   [
     "Hansı əsər Nizaminin \"Xəmsə\"sinə daxil deyil?",
-    "Bəngü-Badə",
-    "Yeddi gözəl",
-    "Xosrov və Şirin",
-    "Sirlər xəzinəsi"
+    "\"Dəhnamə\"",
+    "\"Sirlər xəzinəsi\"",
+    "\"Yeddi gözəl\"",
+    "\"İsgəndərnamə\""
    ],
    [
-    "1906-cı ildə Tiflisdə \"Molla Nəsrəddin\" jurnalının əsasını kim qoymuşdur?",
-    "Cəlil Məmmədquluzadə",
-    "Mirzə Ələkbər Sabir",
-    "Üzeyir Hacıbəyli",
-    "Hüseyn Cavid"
+    "\"Dəhnamə\" poemasının müəllifi kimdir?",
+    "Şah İsmayıl Xətai",
+    "Qazi Bürhanəddin",
+    "İmadəddin Nəsimi",
+    "Məhəmməd Füzuli"
    ],
    [
-    "\"Hophopnamə\" kimin şeirlərindən ibarətdir?",
-    "Mirzə Ələkbər Sabir",
-    "Abbas Səhhət",
-    "Məhəmməd Hadi",
-    "Səməd Vurğun"
+    "Hürufilik təriqətinin nümayəndəsi olan, Hələbdə edam edilən şair kimdir?",
+    "İmadəddin Nəsimi",
+    "Xaqani Şirvani",
+    "Molla Pənah Vaqif",
+    "Məhəmməd Füzuli"
    ],
    [
-    "1908-ci ildə Füzulinin poeması əsasında Şərqin ilk operası olan \"Leyli və Məcnun\"u kim yazmışdır?",
-    "Üzeyir Hacıbəyli",
-    "Müslüm Maqomayev",
-    "Qara Qarayev",
-    "Fikrət Əmirov"
+    "\"Kitabi-Dədə Qorqud\"da Oğuzun bəylər bəyi kimdir?",
+    "Salur Qazan",
+    "Bamsı Beyrək",
+    "Dəli Domrul",
+    "Basat"
    ],
    [
-    "Azərbaycan dramaturgiyasının banisi kim hesab olunur?",
+    "Qarabağ xanı İbrahimxəlil xanın vəziri olmuş şair kimdir?",
+    "Molla Pənah Vaqif",
+    "Molla Vəli Vidadi",
+    "Qasım bəy Zakir",
+    "Xurşidbanu Natəvan"
+   ],
+   [
+    "Azərbaycan dramaturgiyasının banisi kimdir?",
     "Mirzə Fətəli Axundzadə",
     "Nəcəf bəy Vəzirov",
     "Əbdürrəhim bəy Haqverdiyev",
-    "Nəriman Nərimanov"
+    "Cəlil Məmmədquluzadə"
    ],
    [
-    "\"Vaqif\" dramının müəllifi kimdir?",
-    "Səməd Vurğun",
+    "\"Ölülər\" komediyasının müəllifi kimdir?",
+    "Cəlil Məmmədquluzadə",
+    "Üzeyir Hacıbəyli",
     "Hüseyn Cavid",
-    "Rəsul Rza",
-    "Süleyman Rüstəm"
+    "Səməd Vurğun"
    ],
    [
-    "\"Kitabi-Dədə Qorqud\" hansı janra aiddir?",
-    "Dastan (epos)",
+    "\"Molla Nəsrəddin\" jurnalı neçənci ildə nəşrə başladı?",
+    "1906",
+    "1875",
+    "1891",
+    "1918"
+   ],
+   [
+    "\"Əkinçi\" qəzetinin naşiri kim olmuşdur?",
+    "Həsən bəy Zərdabi",
+    "Cəlil Məmmədquluzadə",
+    "Mirzə Ələkbər Sabir",
+    "Üzeyir Hacıbəyli"
+   ],
+   [
+    "\"Hophopnamə\" kimin əsərlərinin toplusudur?",
+    "Mirzə Ələkbər Sabir",
+    "Abbas Səhhət",
+    "Seyid Əzim Şirvani",
+    "Məhəmməd Hadi"
+   ],
+   [
+    "\"Xan qızı\" adı ilə tanınan şairə kimdir?",
+    "Xurşidbanu Natəvan",
+    "Məhsəti Gəncəvi",
+    "Heyran xanım",
+    "Aşıq Pəri"
+   ],
+   [
+    "Məhsəti Gəncəvi daha çox hansı janrda yazmışdır?",
+    "Rübai",
     "Qəzəl",
-    "Komediya",
-    "Roman"
+    "Qoşma",
+    "Məsnəvi"
    ],
    [
-    "\"Şeyx Sənan\" faciəsini kim yazmışdır?",
+    "\"Şeyx Sənan\" faciəsinin müəllifi kimdir?",
     "Hüseyn Cavid",
     "Cəfər Cabbarlı",
     "Səməd Vurğun",
-    "Mir Cəlal"
+    "Nəcəf bəy Vəzirov"
+   ],
+   [
+    "\"Vaqif\" mənzum dramının müəllifi kimdir?",
+    "Səməd Vurğun",
+    "Hüseyn Cavid",
+    "Mikayıl Müşfiq",
+    "Rəsul Rza"
+   ],
+   [
+    "\"Sevil\" pyesinin müəllifi kimdir?",
+    "Cəfər Cabbarlı",
+    "Hüseyn Cavid",
+    "Əbdürrəhim bəy Haqverdiyev",
+    "Səməd Vurğun"
+   ],
+   [
+    "\"Heydərbabaya salam\" poemasının müəllifi kimdir?",
+    "Məhəmmədhüseyn Şəhriyar",
+    "Səməd Vurğun",
+    "Bəxtiyar Vahabzadə",
+    "Rəsul Rza"
+   ],
+   [
+    "Füzuli ömrünü əsasən harada keçirmişdir?",
+    "İraqda (Kərbəla, Bağdad)",
+    "Təbrizdə",
+    "Şamaxıda",
+    "Gəncədə"
+   ],
+   [
+    "\"Töhfətül-İraqeyn\" poemasının müəllifi kimdir?",
+    "Xaqani Şirvani",
+    "Nizami Gəncəvi",
+    "Məhsəti Gəncəvi",
+    "Fələki Şirvani"
    ]
   ]
  },
@@ -216,77 +370,98 @@
   "title": "Forces and Newton's Laws",
   "language": "en",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 6,
   "questions": [
    [
     "What is the SI unit of force?",
-    "newton",
-    "joule",
-    "watt",
-    "pascal"
+    "Newton",
+    "Joule",
+    "Watt",
+    "Pascal"
    ],
    [
-    "Newton's first law is also known as the law of…",
-    "inertia",
-    "acceleration",
-    "gravitation",
-    "reflection"
-   ],
-   [
-    "A 2 kg trolley accelerates at 3 m/s². What resultant force acts on it?",
-    "6 N",
-    "5 N",
-    "1.5 N",
-    "9 N"
-   ],
-   [
-    "A resultant force of 10 N acts on a 5 kg box. What is its acceleration?",
-    "2 m/s²",
-    "50 m/s²",
-    "0.5 m/s²",
-    "15 m/s²"
-   ],
-   [
-    "What is the weight of a 4 kg object on Earth (g = 10 N/kg)?",
-    "40 N",
-    "4 N",
-    "14 N",
-    "0.4 N"
-   ],
-   [
-    "A rocket pushes hot gas downward and moves upward. Which law explains this?",
-    "Newton's third law",
+    "Which law says an object keeps its velocity unless a resultant force acts on it?",
     "Newton's first law",
     "Newton's second law",
-    "Conservation of mass"
+    "Newton's third law",
+    "Law of gravitation"
    ],
    [
-    "Which force opposes the motion of surfaces sliding over each other?",
-    "Friction",
-    "Tension",
-    "Upthrust",
-    "Magnetism"
+    "A resultant force acts on a 5 kg box, giving it an acceleration of 3 m/s². What is the force?",
+    "15 N",
+    "8 N",
+    "1.7 N",
+    "2 N"
    ],
    [
-    "How does an object's mass on the Moon compare with its mass on Earth?",
-    "It stays the same",
-    "It is about six times smaller",
-    "It becomes zero",
-    "It is about six times larger"
+    "A 20 N resultant force acts on a 4 kg trolley. What is its acceleration?",
+    "5 m/s²",
+    "80 m/s²",
+    "16 m/s²",
+    "0.2 m/s²"
    ],
    [
-    "Two forces act on a box: 8 N to the right and 3 N to the left. What is the resultant force?",
-    "5 N to the right",
-    "11 N to the right",
-    "5 N to the left",
-    "24 N to the right"
+    "You push a wall with a force of 50 N. What force does the wall exert on you?",
+    "50 N, opposite direction",
+    "0 N",
+    "25 N, opposite direction",
+    "50 N, same direction"
    ],
    [
-    "The forces on a moving car are balanced. What happens to the car?",
-    "It moves at constant velocity",
-    "It speeds up",
-    "It slows down",
-    "It stops immediately"
+    "What is the weight of a 10 kg mass on Earth? (g = 10 N/kg)",
+    "100 N",
+    "1 N",
+    "10 N",
+    "1000 N"
+   ],
+   [
+    "A 12 N force pulls a box right and a 5 N force pulls it left. What is the resultant force?",
+    "7 N to the right",
+    "17 N to the right",
+    "7 N to the left",
+    "12 N to the right"
+   ],
+   [
+    "In which direction does friction act on a sliding object?",
+    "Opposite to its motion",
+    "In the direction of motion",
+    "Straight upwards",
+    "Towards the ground only"
+   ],
+   [
+    "A car travels at a constant velocity on a straight road. What is the resultant force on it?",
+    "Zero",
+    "Equal to its weight",
+    "Equal to the engine force",
+    "Increasing steadily"
+   ],
+   [
+    "An astronaut goes from Earth to the Moon. What happens to their mass and weight?",
+    "Mass same, weight decreases",
+    "Both decrease",
+    "Mass decreases, weight same",
+    "Both stay the same"
+   ],
+   [
+    "Which of these has the greatest inertia?",
+    "A loaded lorry",
+    "A bicycle",
+    "A football",
+    "A small car"
+   ],
+   [
+    "A skydiver falls at a constant (terminal) speed. Which statement is true?",
+    "Air resistance equals weight",
+    "Air resistance is zero",
+    "Weight is greater than air resistance",
+    "Air resistance is greater than weight"
+   ],
+   [
+    "Which law best explains why a rocket moves upwards when it pushes exhaust gases down?",
+    "Newton's third law",
+    "Newton's first law",
+    "Hooke's law",
+    "Law of conservation of mass"
    ]
   ]
  },
@@ -294,21 +469,70 @@
   "title": "Human Body Systems",
   "language": "en",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 4,
   "questions": [
    [
     "Which organ pumps blood around the body?",
     "Heart",
-    "Lungs",
     "Liver",
-    "Kidneys"
+    "Lungs",
+    "Stomach"
    ],
    [
-    "Where does gas exchange take place in the lungs?",
-    "In the alveoli",
-    "In the stomach",
-    "In the small intestine",
-    "In the bladder"
+    "The lungs are part of which body system?",
+    "Respiratory system",
+    "Digestive system",
+    "Nervous system",
+    "Skeletal system"
+   ],
+   [
+    "Which gas does the body need from the air we breathe in?",
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hydrogen"
+   ],
+   [
+    "Where are most nutrients from food absorbed into the blood?",
+    "Small intestine",
+    "Large intestine",
+    "Mouth",
+    "Oesophagus"
+   ],
+   [
+    "About how many bones are in an adult human skeleton?",
+    "206",
+    "106",
+    "156",
+    "306"
+   ],
+   [
+    "The brain, spinal cord and nerves make up which system?",
+    "Nervous system",
+    "Muscular system",
+    "Circulatory system",
+    "Excretory system"
+   ],
+   [
+    "Which blood vessels carry blood away from the heart?",
+    "Arteries",
+    "Veins",
+    "Capillaries",
+    "Valves"
+   ],
+   [
+    "The kidneys belong to which body system?",
+    "Excretory system",
+    "Digestive system",
+    "Respiratory system",
+    "Nervous system"
+   ],
+   [
+    "Which system works with the skeleton to move the body?",
+    "Muscular system",
+    "Immune system",
+    "Digestive system",
+    "Respiratory system"
    ],
    [
     "What is the largest organ of the human body?",
@@ -316,41 +540,6 @@
     "Liver",
     "Brain",
     "Heart"
-   ],
-   [
-    "How many bones does an adult human skeleton usually have?",
-    "206",
-    "106",
-    "306",
-    "412"
-   ],
-   [
-    "The brain and spinal cord belong to which system?",
-    "Nervous system",
-    "Digestive system",
-    "Circulatory system",
-    "Respiratory system"
-   ],
-   [
-    "Where are most nutrients from food absorbed?",
-    "Small intestine",
-    "Large intestine",
-    "Oesophagus",
-    "Mouth"
-   ],
-   [
-    "What is the main job of the kidneys?",
-    "To filter the blood and make urine",
-    "To produce saliva",
-    "To digest proteins",
-    "To store oxygen"
-   ],
-   [
-    "What do red blood cells carry around the body?",
-    "Oxygen",
-    "Bile",
-    "Urea",
-    "Saliva"
    ]
   ]
  },
@@ -358,70 +547,49 @@
   "title": "Ancient Rome",
   "language": "en",
   "level": "orta",
-  "total_min": 4,
+  "total_min": 3,
   "questions": [
    [
-    "According to legend, who founded Rome?",
-    "Romulus and Remus",
-    "Caesar and Pompey",
-    "Castor and Pollux",
-    "Hannibal and Hasdrubal"
-   ],
-   [
-    "What is the traditional date of the founding of Rome?",
+    "According to tradition, in which year was Rome founded?",
     "753 BC",
-    "1066 BC",
     "509 BC",
-    "44 BC"
+    "44 BC",
+    "476 BC"
    ],
    [
-    "Which Carthaginian general crossed the Alps with elephants to attack Rome?",
-    "Hannibal",
-    "Spartacus",
-    "Vercingetorix",
-    "Attila"
+    "In which year was Julius Caesar assassinated?",
+    "44 BC",
+    "27 BC",
+    "753 BC",
+    "AD 79"
    ],
    [
-    "Who was the first Roman emperor?",
+    "Who became the first Roman emperor?",
     "Augustus",
     "Julius Caesar",
     "Nero",
     "Constantine"
    ],
    [
-    "In which year was Julius Caesar assassinated?",
-    "44 BC",
-    "27 BC",
-    "AD 79",
-    "AD 476"
+    "What was the council of leading citizens that advised Roman leaders called?",
+    "The Senate",
+    "The Forum",
+    "The Colosseum",
+    "The Legion"
    ],
    [
-    "Which volcano buried Pompeii in AD 79?",
-    "Vesuvius",
-    "Etna",
-    "Stromboli",
-    "Olympus"
-   ],
-   [
-    "What language did the ancient Romans speak?",
-    "Latin",
-    "Greek",
-    "Etruscan",
-    "Aramaic"
+    "Which volcano buried the Roman town of Pompeii in AD 79?",
+    "Mount Vesuvius",
+    "Mount Etna",
+    "Mount Olympus",
+    "Stromboli"
    ],
    [
     "In which year did the Western Roman Empire fall?",
     "AD 476",
-    "AD 330",
-    "AD 800",
+    "AD 79",
+    "AD 313",
     "AD 1453"
-   ],
-   [
-    "Which huge amphitheatre in Rome hosted gladiator fights?",
-    "Colosseum",
-    "Pantheon",
-    "Parthenon",
-    "Acropolis"
    ]
   ]
  },
@@ -429,8 +597,29 @@
   "title": "Les fractions",
   "language": "fr",
   "level": "asan",
-  "total_min": 4,
+  "total_min": 5,
   "questions": [
+   [
+    "Quelle fraction est égale à 1/2 ?",
+    "3/6",
+    "2/3",
+    "3/5",
+    "4/7"
+   ],
+   [
+    "Quelle est la forme irréductible de 12/18 ?",
+    "2/3",
+    "3/4",
+    "3/2",
+    "5/6"
+   ],
+   [
+    "Combien font 2/7 + 3/7 ?",
+    "5/7",
+    "5/14",
+    "6/7",
+    "1/7"
+   ],
    [
     "Combien font 1/2 + 1/4 ?",
     "3/4",
@@ -439,53 +628,74 @@
     "2/4"
    ],
    [
-    "Quelle est la forme simplifiée de 12/18 ?",
+    "Combien font 5/6 − 1/3 ?",
+    "1/2",
     "2/3",
-    "3/4",
-    "6/8",
+    "4/3",
     "4/9"
    ],
    [
-    "Combien font les 3/5 de 40 ?",
-    "24",
+    "Combien valent les 3/4 de 20 ?",
     "15",
-    "20",
-    "30"
+    "12",
+    "16",
+    "5"
    ],
    [
-    "Quelle fraction est la plus grande ?",
+    "Quelle est la plus grande de ces fractions ?",
     "2/3",
     "3/5",
-    "1/2",
-    "5/8"
+    "4/7",
+    "5/9"
    ],
    [
-    "Combien font 2/3 × 3/4 ?",
-    "1/2",
-    "5/7",
-    "6/7",
-    "8/9"
+    "Quelle est l'écriture décimale de 7/4 ?",
+    "1,75",
+    "1,74",
+    "7,4",
+    "1,4"
    ],
    [
-    "Quelle fraction irréductible est égale à 0,75 ?",
-    "3/4",
-    "7/5",
-    "75/10",
-    "1/4"
-   ],
-   [
-    "Combien font 5/6 − 1/3 ?",
-    "1/2",
-    "4/3",
-    "2/3",
-    "1/6"
-   ],
-   [
-    "Diviser par 2/5 revient à multiplier par…",
-    "5/2",
+    "Quelle fraction est égale à 0,25 ?",
+    "1/4",
     "2/5",
-    "−2/5",
-    "1/5"
+    "1/25",
+    "25/10"
+   ],
+   [
+    "Dans une classe de 24 élèves, 3/8 portent des lunettes. Combien d'élèves cela fait-il ?",
+    "9",
+    "8",
+    "6",
+    "12"
+   ],
+   [
+    "Quel nombre manque : 3/5 = …/20 ?",
+    "12",
+    "15",
+    "8",
+    "10"
+   ],
+   [
+    "Une pizza est coupée en 8 parts égales. Léo en mange 3. Quelle fraction de la pizza reste-t-il ?",
+    "5/8",
+    "3/8",
+    "3/5",
+    "1/8"
+   ],
+   [
+    "Laquelle de ces fractions est supérieure à 1 ?",
+    "9/7",
+    "7/9",
+    "6/11",
+    "4/5"
+   ],
+   [
+    "Combien font 2 × 3/5 ?",
+    "6/5",
+    "6/10",
+    "5/6",
+    "2/5"
    ]
   ]
  },
@@ -493,70 +703,49 @@
   "title": "La Révolution française",
   "language": "fr",
   "level": "orta",
-  "total_min": 4,
+  "total_min": 3,
   "questions": [
    [
-    "À quelle date a eu lieu la prise de la Bastille ?",
-    "14 juillet 1789",
-    "4 juillet 1776",
-    "21 janvier 1793",
-    "18 juin 1815"
-   ],
-   [
-    "Quel texte est adopté le 26 août 1789 ?",
-    "La Déclaration des droits de l'homme et du citoyen",
-    "Le Code civil",
-    "L'édit de Nantes",
-    "La Constitution de 1958"
-   ],
-   [
-    "Qui était roi de France au début de la Révolution ?",
-    "Louis XVI",
-    "Louis XIV",
-    "Louis XV",
-    "Charles X"
-   ],
-   [
-    "Quelle assemblée Louis XVI convoque-t-il en mai 1789 ?",
-    "Les États généraux",
-    "Le Sénat",
-    "La Commune de Paris",
-    "Le Directoire"
-   ],
-   [
-    "À quel ordre appartenaient les paysans et les bourgeois ?",
-    "Le tiers état",
-    "Le clergé",
-    "La noblesse",
-    "L'armée"
-   ],
-   [
-    "Quand la République est-elle proclamée en France ?",
-    "Septembre 1792",
-    "Juillet 1789",
-    "Mai 1804",
-    "Juin 1791"
-   ],
-   [
-    "Comment appelle-t-on la période de 1793-1794 marquée par Robespierre et de nombreuses exécutions ?",
-    "La Terreur",
-    "La Restauration",
-    "La Belle Époque",
-    "Les Cent-Jours"
-   ],
-   [
-    "En quelle année Louis XVI est-il exécuté ?",
-    "1793",
+    "En quelle année la Première République est-elle proclamée en France ?",
+    "1792",
     "1789",
     "1791",
-    "1799"
+    "1793"
    ],
    [
-    "En quelle année Napoléon Bonaparte prend-il le pouvoir par le coup d'État du 18 Brumaire ?",
-    "1799",
-    "1795",
-    "1804",
-    "1815"
+    "Que se passe-t-il à Paris le 14 juillet 1789 ?",
+    "La prise de la Bastille",
+    "L'exécution de Louis XVI",
+    "Le serment du Jeu de paume",
+    "La fuite à Varennes"
+   ],
+   [
+    "Quel texte l'Assemblée constituante adopte-t-elle le 26 août 1789 ?",
+    "La Déclaration des droits de l'homme et du citoyen",
+    "La Constitution de la Ve République",
+    "Le Code civil des Français",
+    "Le Concordat avec l'Église catholique"
+   ],
+   [
+    "Que votent les députés lors de la nuit du 4 août 1789 ?",
+    "L'abolition des privilèges",
+    "La fin de la monarchie",
+    "Le suffrage universel masculin",
+    "La déclaration de guerre à l'Autriche"
+   ],
+   [
+    "En juin 1791, Louis XVI tente de fuir la France. Où est-il arrêté ?",
+    "À Varennes",
+    "À Valmy",
+    "À Versailles",
+    "À Vincennes"
+   ],
+   [
+    "Comment appelle-t-on la période 1793-1794 dominée par le Comité de salut public ?",
+    "La Terreur",
+    "Le Directoire",
+    "Le Consulat",
+    "La Restauration"
    ]
   ]
  },
@@ -564,70 +753,63 @@
   "title": "Atomes et tableau périodique",
   "language": "fr",
   "level": "çətin",
-  "total_min": 5,
+  "total_min": 6,
   "questions": [
    [
-    "Que représente le numéro atomique Z ?",
-    "Le nombre de protons",
-    "Le nombre de neutrons",
-    "Le nombre de nucléons",
-    "La masse de l'atome en grammes"
+    "Combien de neutrons contient le noyau de l'atome de soufre ³²₁₆S ?",
+    "16",
+    "32",
+    "48",
+    "8"
    ],
    [
-    "Combien de neutrons contient le noyau de carbone 12 (Z = 6) ?",
-    "6",
-    "12",
-    "18",
-    "0"
+    "Quelle est la configuration électronique de l'atome de chlore (Z = 17) ?",
+    "1s² 2s² 2p⁶ 3s² 3p⁵",
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s¹ 3p⁶",
+    "1s² 2s² 2p⁵ 3s² 3p⁶"
    ],
    [
-    "Quelle est la configuration électronique du sodium (Z = 11) ?",
-    "1s² 2s² 2p⁶ 3s¹",
-    "1s² 2s² 2p⁷",
-    "1s² 2s² 2p⁶ 3p¹",
-    "1s² 2s⁸ 3s¹"
+    "Quel ion monoatomique stable forme le magnésium (Z = 12) ?",
+    "Mg²⁺",
+    "Mg⁺",
+    "Mg²⁻",
+    "Mg³⁺"
+   ],
+   [
+    "Les éléments d'une même colonne du tableau périodique ont le même nombre…",
+    "d'électrons de valence",
+    "de protons",
+    "de neutrons",
+    "de couches électroniques"
    ],
    [
     "Dans quelle colonne du tableau périodique se trouvent les gaz nobles ?",
-    "18",
-    "1",
-    "2",
-    "17"
+    "La 18ᵉ colonne",
+    "La 1ʳᵉ colonne",
+    "La 2ᵉ colonne",
+    "La 17ᵉ colonne"
    ],
    [
-    "Quel ion forme le chlore (Z = 17) ?",
-    "Cl⁻",
-    "Cl⁺",
-    "Cl²⁺",
-    "Cl³⁻"
+    "Masse d'un nucléon ≈ 1,67 × 10⁻²⁷ kg. Quelle est la masse approchée d'un atome de ¹²C ?",
+    "2,0 × 10⁻²⁶ kg",
+    "2,0 × 10⁻²⁷ kg",
+    "1,67 × 10⁻²⁶ kg",
+    "2,0 × 10⁻²³ kg"
    ],
    [
-    "Deux isotopes d'un même élément ont…",
-    "le même nombre de protons mais pas de neutrons",
-    "le même nombre de neutrons mais pas de protons",
-    "le même nombre de nucléons mais pas d'électrons",
-    "la même masse mais pas la même charge"
+    "Le rayon d'un atome est environ combien de fois plus grand que celui de son noyau ?",
+    "100 000 fois",
+    "10 fois",
+    "1 000 fois",
+    "10 000 000 fois"
    ],
    [
-    "Combien d'électrons possède l'ion Mg²⁺ (Z = 12) ?",
-    "10",
-    "12",
-    "14",
-    "2"
-   ],
-   [
-    "Quel élément appartient à la famille des métaux alcalins ?",
-    "Potassium",
-    "Calcium",
-    "Fluor",
-    "Néon"
-   ],
-   [
-    "Combien d'électrons de valence possède l'oxygène (Z = 8) ?",
-    "6",
-    "2",
-    "4",
-    "8"
+    "Lequel de ces éléments appartient à la famille des halogènes ?",
+    "Le brome",
+    "Le sodium",
+    "L'argon",
+    "Le calcium"
    ]
   ]
  },
@@ -635,35 +817,14 @@
   "title": "Русская классика XIX века",
   "language": "ru",
   "level": "orta",
-  "total_min": 4,
+  "total_min": 8,
   "questions": [
    [
     "Кто автор романа в стихах «Евгений Онегин»?",
     "А. С. Пушкин",
     "М. Ю. Лермонтов",
-    "Н. В. Гоголь",
-    "Ф. И. Тютчев"
-   ],
-   [
-    "Кто написал роман «Герой нашего времени»?",
-    "М. Ю. Лермонтов",
-    "И. С. Тургенев",
-    "И. А. Гончаров",
-    "Ф. М. Достоевский"
-   ],
-   [
-    "Кто автор поэмы «Мёртвые души»?",
-    "Н. В. Гоголь",
-    "Н. А. Некрасов",
-    "А. Н. Островский",
-    "А. П. Чехов"
-   ],
-   [
-    "Как зовут главного героя романа «Герой нашего времени»?",
-    "Печорин",
-    "Онегин",
-    "Чацкий",
-    "Обломов"
+    "А. С. Грибоедов",
+    "Н. В. Гоголь"
    ],
    [
     "Кто написал комедию «Горе от ума»?",
@@ -673,32 +834,109 @@
     "Н. В. Гоголь"
    ],
    [
-    "Что скупал Чичиков в «Мёртвых душах»?",
-    "Умерших крепостных крестьян, числившихся живыми по документам",
-    "Старинные книги",
-    "Земли у казны",
-    "Породистых лошадей"
+    "Кто главный герой романа «Герой нашего времени»?",
+    "Печорин",
+    "Онегин",
+    "Чацкий",
+    "Базаров"
    ],
    [
-    "Кто главный герой романа Достоевского «Преступление и наказание»?",
-    "Родион Раскольников",
-    "Андрей Болконский",
-    "Евгений Базаров",
+    "Как сам Гоголь определил жанр «Мёртвых душ»?",
+    "поэма",
+    "роман",
+    "повесть",
+    "комедия"
+   ],
+   [
+    "Что скупает Чичиков у помещиков в «Мёртвых душах»?",
+    "умерших крестьян",
+    "земли и леса",
+    "старинные иконы",
+    "долговые расписки"
+   ],
+   [
+    "Из какого города едет Хлестаков в комедии «Ревизор»?",
+    "из Петербурга",
+    "из Москвы",
+    "из Казани",
+    "из Киева"
+   ],
+   [
+    "Кто автор романтической поэмы «Мцыри»?",
+    "М. Ю. Лермонтов",
+    "А. С. Пушкин",
+    "В. А. Жуковский",
+    "Н. А. Некрасов"
+   ],
+   [
+    "Каких взглядов придерживается Базаров в «Отцах и детях»?",
+    "нигилист",
+    "славянофил",
+    "монархист",
+    "декабрист"
+   ],
+   [
+    "Кто из героев «Преступления и наказания» убивает старуху-процентщицу?",
+    "Раскольников",
+    "Свидригайлов",
+    "Разумихин",
+    "Лужин"
+   ],
+   [
+    "Какое сражение 1812 года подробно описано в «Войне и мире»?",
+    "Бородинское",
+    "Полтавское",
+    "Чесменское",
+    "Аустерлицкое"
+   ],
+   [
+    "Как зовут главную героиню драмы Островского «Гроза»?",
+    "Катерина",
+    "Лариса",
+    "Татьяна",
+    "Соня"
+   ],
+   [
+    "Какое восстание изображено в «Капитанской дочке»?",
+    "Емельяна Пугачёва",
+    "Степана Разина",
+    "Кондратия Булавина",
+    "Ивана Болотникова"
+   ],
+   [
+    "Кто главный герой повести Гоголя «Шинель»?",
+    "Акакий Башмачкин",
+    "Самсон Вырин",
+    "Максим Максимыч",
     "Илья Обломов"
    ],
    [
-    "Кто написал роман «Отцы и дети» с героем-нигилистом Базаровым?",
+    "Кто написал роман «Обломов»?",
+    "И. А. Гончаров",
     "И. С. Тургенев",
-    "Л. Н. Толстой",
-    "Н. Г. Чернышевский",
-    "Н. С. Лесков"
+    "Н. С. Лесков",
+    "М. Е. Салтыков-Щедрин"
    ],
    [
-    "Кого Онегин убил на дуэли?",
+    "Кто автор поэмы «Кому на Руси жить хорошо»?",
+    "Н. А. Некрасов",
+    "Ф. И. Тютчев",
+    "А. А. Фет",
+    "А. В. Кольцов"
+   ],
+   [
+    "Кого Онегин убивает на дуэли?",
     "Ленского",
     "Грушницкого",
-    "Швабрина",
-    "Дантеса"
+    "Зарецкого",
+    "Гремина"
+   ],
+   [
+    "Кто автор сказа «Левша»?",
+    "Н. С. Лесков",
+    "Н. В. Гоголь",
+    "П. П. Бажов",
+    "А. П. Чехов"
    ]
   ]
  },
@@ -709,7 +947,7 @@
   "total_min": 3,
   "questions": [
    [
-    "Какой материк самый большой?",
+    "Какой материк самый большой по площади?",
     "Евразия",
     "Африка",
     "Северная Америка",
@@ -723,53 +961,39 @@
     "Северный Ледовитый"
    ],
    [
-    "Какая самая длинная река Африки?",
-    "Нил",
-    "Конго",
-    "Нигер",
-    "Замбези"
+    "Сколько материков на Земле?",
+    "6",
+    "5",
+    "7",
+    "4"
    ],
    [
-    "На каком материке находится пустыня Сахара?",
+    "Какой материк самый жаркий?",
     "Африка",
     "Австралия",
     "Южная Америка",
     "Евразия"
    ],
    [
-    "Какая вершина самая высокая в мире?",
-    "Джомолунгма (Эверест)",
-    "Эльбрус",
-    "Килиманджаро",
-    "Аконкагуа"
+    "Какой океан самый маленький?",
+    "Северный Ледовитый",
+    "Индийский",
+    "Атлантический",
+    "Тихий"
    ],
    [
-    "Какой материк самый холодный?",
+    "Какой материк почти целиком покрыт ледяным щитом?",
     "Антарктида",
-    "Евразия",
-    "Северная Америка",
-    "Австралия"
-   ],
-   [
-    "По какому материку течёт река Амазонка?",
-    "Южная Америка",
-    "Африка",
-    "Северная Америка",
-    "Австралия"
-   ],
-   [
-    "Какой материк самый маленький?",
     "Австралия",
-    "Антарктида",
     "Южная Америка",
     "Африка"
    ],
    [
-    "В каком океане находится Марианский жёлоб — самое глубокое место Земли?",
-    "В Тихом",
-    "В Атлантическом",
-    "В Индийском",
-    "В Северном Ледовитом"
+    "Какой населённый материк самый засушливый?",
+    "Австралия",
+    "Африка",
+    "Евразия",
+    "Южная Америка"
    ]
   ]
  },
@@ -777,70 +1001,112 @@
   "title": "Системы счисления",
   "language": "ru",
   "level": "çətin",
-  "total_min": 5,
+  "total_min": 10,
   "questions": [
    [
-    "Переведите число 1011₂ в десятичную систему.",
-    "11",
-    "9",
-    "13",
-    "10"
+    "Переведите 101101₂ в десятичную систему.",
+    "45",
+    "43",
+    "53",
+    "41"
    ],
    [
-    "Как записывается число 25₁₀ в двоичной системе?",
-    "11001",
-    "10101",
-    "11011",
-    "10011"
+    "Как записать 100₁₀ в двоичной системе?",
+    "1100100₂",
+    "1010100₂",
+    "1100010₂",
+    "1001100₂"
    ],
    [
-    "Сколько различных значений можно закодировать с помощью 8 бит?",
-    "256",
-    "8",
-    "128",
-    "255"
-   ],
-   [
-    "Переведите число 1F₁₆ в десятичную систему.",
+    "Чему равно 1F₁₆ в десятичной системе?",
     "31",
     "15",
-    "16",
-    "25"
+    "25",
+    "32"
    ],
    [
-    "Переведите число 17₈ в десятичную систему.",
-    "15",
-    "17",
-    "13",
-    "9"
+    "Чему равно 157₈ в десятичной системе?",
+    "111",
+    "103",
+    "119",
+    "157"
    ],
    [
-    "Вычислите сумму 1011₂ + 0110₂.",
-    "10001₂",
-    "11101₂",
-    "10111₂",
-    "11001₂"
+    "Как записать 255₁₀ в шестнадцатеричной системе?",
+    "FF",
+    "EF",
+    "FE",
+    "1FF"
    ],
    [
-    "Какой цифры нет в восьмеричной системе счисления?",
-    "8",
-    "0",
-    "7",
+    "Найдите сумму 10110₂ + 1011₂.",
+    "100001₂",
+    "11111₂",
+    "100011₂",
+    "101001₂"
+   ],
+   [
+    "Сколько единиц в двоичной записи числа 200?",
+    "3",
+    "2",
+    "4",
     "5"
    ],
    [
-    "Переведите число 101101₂ в шестнадцатеричную систему.",
-    "2D",
-    "5A",
-    "B4",
-    "2B"
+    "В какой системе счисления 23ₓ = 17₁₀?",
+    "7",
+    "8",
+    "6",
+    "9"
    ],
    [
-    "Сколько единиц в двоичной записи числа 63?",
-    "6",
-    "5",
-    "7",
-    "8"
+    "Найдите произведение 1101₂ · 101₂.",
+    "1000001₂",
+    "111001₂",
+    "1000011₂",
+    "110101₂"
+   ],
+   [
+    "Как записать 345₈ в двоичной системе?",
+    "11100101₂",
+    "11010101₂",
+    "11100110₂",
+    "10110101₂"
+   ],
+   [
+    "Как записать A7₁₆ в двоичной системе?",
+    "10100111₂",
+    "10110111₂",
+    "10101110₂",
+    "11100111₂"
+   ],
+   [
+    "Сколько разных целых чисел можно закодировать 5 двоичными разрядами?",
+    "32",
+    "16",
+    "31",
+    "25"
+   ],
+   [
+    "Какое из чисел наибольшее?",
+    "34₈",
+    "11011₂",
+    "1B₁₆",
+    "26₁₀"
+   ],
+   [
+    "Как записать число 1024₁₀ в шестнадцатеричной системе?",
+    "400₁₆",
+    "3FF₁₆",
+    "1000₁₆",
+    "200₁₆"
+   ],
+   [
+    "Найдите разность 110010₂ − 1111₂.",
+    "100011₂",
+    "100001₂",
+    "101011₂",
+    "11101₂"
    ]
   ]
  },
@@ -848,70 +1114,70 @@
   "title": "Der Satz des Pythagoras",
   "language": "de",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 4,
   "questions": [
    [
-    "Wie lautet der Satz des Pythagoras (c ist die Hypotenuse)?",
+    "Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 8 cm. Wie lang ist die Hypotenuse?",
+    "10 cm",
+    "12 cm",
+    "14 cm",
+    "9 cm"
+   ],
+   [
+    "Welche Gleichung beschreibt den Satz des Pythagoras, wenn c die Hypotenuse ist?",
     "a² + b² = c²",
     "a + b = c",
-    "a² − b² = c",
+    "a² − b² = c²",
     "2a + 2b = c²"
    ],
    [
-    "Die Katheten eines rechtwinkligen Dreiecks sind 3 cm und 4 cm lang. Wie lang ist die Hypotenuse?",
-    "5 cm",
-    "7 cm",
-    "6 cm",
-    "12 cm"
-   ],
-   [
-    "Die Katheten sind 6 cm und 8 cm lang. Wie lang ist die Hypotenuse?",
-    "10 cm",
-    "14 cm",
-    "12 cm",
-    "48 cm"
-   ],
-   [
-    "Die Hypotenuse ist 13 cm, eine Kathete 5 cm lang. Wie lang ist die andere Kathete?",
+    "Die Hypotenuse ist 13 cm lang, eine Kathete 5 cm. Wie lang ist die andere Kathete?",
     "12 cm",
     "8 cm",
-    "18 cm",
+    "11 cm",
     "√194 cm"
    ],
    [
-    "Für welche Dreiecke gilt der Satz des Pythagoras?",
-    "Rechtwinklige Dreiecke",
-    "Gleichseitige Dreiecke",
-    "Stumpfwinklige Dreiecke",
-    "Jedes Dreieck"
+    "Welches Zahlentripel ist ein pythagoreisches Tripel?",
+    "8, 15, 17",
+    "6, 9, 12",
+    "5, 11, 13",
+    "7, 10, 13"
    ],
    [
-    "Wie lang ist die Diagonale eines Quadrats mit der Seitenlänge 1 m?",
-    "√2 m (≈ 1,41 m)",
-    "1 m",
-    "2 m",
-    "√3 m"
+    "Wie lang ist die Diagonale eines Quadrats mit der Seitenlänge 5 cm?",
+    "5√2 cm",
+    "10 cm",
+    "7,5 cm",
+    "25 cm"
    ],
    [
-    "Ist ein Dreieck mit den Seiten 7 cm, 24 cm und 25 cm rechtwinklig?",
-    "Ja, denn 7² + 24² = 25²",
-    "Nein, denn 7 + 24 ≠ 25",
-    "Nein, 25 cm ist zu lang",
-    "Das kann man nicht berechnen"
+    "Welche Aussage über ein Dreieck mit den Seiten 7 cm, 24 cm und 25 cm stimmt?",
+    "Es ist rechtwinklig.",
+    "Es ist stumpfwinklig.",
+    "Es ist spitzwinklig.",
+    "Es ist gleichschenklig."
    ],
    [
-    "Eine 5 m lange Leiter lehnt an einer Wand. Ihr Fuß steht 3 m von der Wand entfernt. In welcher Höhe berührt sie die Wand?",
+    "Eine 5 m lange Leiter lehnt an einer Wand, ihr Fuß steht 3 m von der Wand entfernt. In welcher Höhe berührt sie die Wand?",
     "4 m",
     "2 m",
-    "5,8 m",
-    "8 m"
+    "4,5 m",
+    "3,5 m"
    ],
    [
-    "Wie lang ist die Diagonale eines Rechtecks mit 9 cm und 12 cm Seitenlänge?",
-    "15 cm",
-    "21 cm",
-    "13 cm",
-    "108 cm"
+    "Wie lang ist die Raumdiagonale eines Würfels mit der Kantenlänge 2 cm?",
+    "2√3 cm",
+    "2√2 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   [
+    "Wie hoch ist ein gleichseitiges Dreieck mit der Seitenlänge 6 cm?",
+    "3√3 cm",
+    "3 cm",
+    "3√2 cm",
+    "6√3 cm"
    ]
   ]
  },
@@ -919,70 +1185,77 @@
   "title": "Deutschland von 1945 bis 1990",
   "language": "de",
   "level": "orta",
-  "total_min": 3,
+  "total_min": 5,
   "questions": [
    [
-    "Wann endete der Zweite Weltkrieg in Europa?",
+    "An welchem Tag trat die bedingungslose Kapitulation der Wehrmacht in Kraft?",
     "8. Mai 1945",
-    "1. September 1939",
-    "9. November 1989",
+    "30. April 1945",
+    "2. September 1945",
+    "17. Juli 1945"
+   ],
+   [
+    "Auf welcher Konferenz im Sommer 1945 berieten die USA, die UdSSR und Großbritannien über Deutschlands Zukunft?",
+    "Potsdamer Konferenz",
+    "Konferenz von Jalta",
+    "Konferenz von Teheran",
+    "Wiener Kongress"
+   ],
+   [
+    "Wie reagierten die Westmächte auf die sowjetische Blockade West-Berlins 1948/49?",
+    "Mit der Luftbrücke",
+    "Mit einer Bodenoffensive",
+    "Mit dem Abzug ihrer Truppen",
+    "Mit einer Seeblockade"
+   ],
+   [
+    "Wann wurde das Grundgesetz der Bundesrepublik Deutschland verkündet?",
+    "23. Mai 1949",
+    "7. Oktober 1949",
+    "17. Juni 1953",
     "3. Oktober 1990"
    ],
    [
-    "In welchem Jahr wurden die Bundesrepublik Deutschland und die DDR gegründet?",
-    "1949",
-    "1945",
-    "1953",
-    "1961"
+    "Wer war der erste Bundeskanzler der Bundesrepublik Deutschland?",
+    "Konrad Adenauer",
+    "Ludwig Erhard",
+    "Willy Brandt",
+    "Theodor Heuss"
    ],
    [
-    "In welchem Jahr wurde die Berliner Mauer gebaut?",
+    "Was schlugen sowjetische Truppen am 17. Juni 1953 in der DDR nieder?",
+    "Einen Volksaufstand",
+    "Den Prager Frühling",
+    "Die Montagsdemonstrationen",
+    "Einen Studentenstreik"
+   ],
+   [
+    "In welchem Jahr begann die DDR mit dem Bau der Berliner Mauer?",
     "1961",
-    "1949",
     "1953",
+    "1958",
     "1968"
    ],
    [
-    "Wer war der erste Bundeskanzler der Bundesrepublik?",
-    "Konrad Adenauer",
-    "Willy Brandt",
-    "Helmut Kohl",
-    "Ludwig Erhard"
+    "Mit welcher Politik suchte Bundeskanzler Willy Brandt ab 1969 die Annäherung an den Ostblock?",
+    "Neue Ostpolitik",
+    "Hallstein-Doktrin",
+    "Politik der Westbindung",
+    "Containment-Politik"
    ],
    [
-    "Wann fiel die Berliner Mauer?",
+    "An welchem Tag wurde die Berliner Mauer geöffnet?",
     "9. November 1989",
+    "7. Oktober 1989",
     "3. Oktober 1990",
-    "17. Juni 1953",
-    "13. August 1961"
+    "18. März 1990"
    ],
    [
-    "An welchem Tag wird der Tag der Deutschen Einheit gefeiert?",
-    "3. Oktober",
-    "9. November",
-    "1. Mai",
-    "17. Juni"
-   ],
-   [
-    "Wie hieß das Hilfsprogramm der USA zum Wiederaufbau Westeuropas?",
-    "Marshallplan",
-    "Morgenthau-Plan",
-    "Schuman-Plan",
-    "Dawes-Plan"
-   ],
-   [
-    "Wie versorgten die Westmächte West-Berlin während der Blockade 1948/49?",
-    "Durch die Luftbrücke",
-    "Durch den Mauerbau",
-    "Durch die Währungsreform",
-    "Durch die Ostpolitik"
-   ],
-   [
-    "Wer war Bundeskanzler zur Zeit der Wiedervereinigung?",
-    "Helmut Kohl",
-    "Helmut Schmidt",
-    "Gerhard Schröder",
-    "Willy Brandt"
+    "Welcher Vertrag regelte 1990 mit den vier Siegermächten die äußeren Bedingungen der Einheit?",
+    "Zwei-plus-Vier-Vertrag",
+    "Grundlagenvertrag",
+    "Moskauer Vertrag",
+    "Warschauer Vertrag"
    ]
   ]
  },
@@ -993,60 +1266,53 @@
   "total_min": 3,
   "questions": [
    [
-    "Wo in der Pflanzenzelle findet die Fotosynthese statt?",
-    "In den Chloroplasten",
-    "In den Mitochondrien",
-    "Im Zellkern",
-    "In der Vakuole"
-   ],
-   [
-    "Welches Gas nehmen Pflanzen für die Fotosynthese auf?",
+    "Welches Gas nehmen Pflanzen für die Fotosynthese aus der Luft auf?",
     "Kohlenstoffdioxid",
     "Sauerstoff",
     "Stickstoff",
-    "Helium"
+    "Wasserstoff"
    ],
    [
-    "Welches Gas entsteht bei der Fotosynthese neben Traubenzucker?",
-    "Sauerstoff",
-    "Kohlenstoffdioxid",
-    "Wasserstoff",
-    "Stickstoff"
+    "In welchen Zellbestandteilen findet die Fotosynthese statt?",
+    "Chloroplasten",
+    "Mitochondrien",
+    "Zellkern",
+    "Vakuole"
    ],
    [
-    "Welche Rolle haben Pflanzen in einer Nahrungskette?",
+    "Welche zwei Stoffe entstehen bei der Fotosynthese?",
+    "Traubenzucker und Sauerstoff",
+    "Wasser und Kohlenstoffdioxid",
+    "Stärke und Stickstoff",
+    "Eiweiß und Wasser"
+   ],
+   [
+    "Welche Energie nutzen Pflanzen für die Fotosynthese?",
+    "Lichtenergie",
+    "Wärme aus dem Boden",
+    "Elektrische Energie",
+    "Energie aus Mineralsalzen"
+   ],
+   [
+    "Wie nennt man Lebewesen, die wie grüne Pflanzen ihre Nährstoffe selbst herstellen?",
     "Produzenten",
     "Konsumenten",
     "Destruenten",
-    "Räuber"
-   ],
-   [
-    "Welche Lebewesen sind typische Destruenten (Zersetzer)?",
-    "Pilze und Bakterien",
-    "Füchse",
-    "Eichen",
-    "Rehe"
-   ],
-   [
-    "Welche Nahrungskette ist richtig?",
-    "Gras → Hase → Fuchs",
-    "Fuchs → Hase → Gras",
-    "Hase → Gras → Fuchs",
-    "Gras → Fuchs → Hase"
-   ],
-   [
-    "Wie heißt der grüne Farbstoff der Pflanzen?",
-    "Chlorophyll",
-    "Hämoglobin",
-    "Melanin",
-    "Keratin"
-   ],
-   [
-    "Wie nennt man Pflanzenfresser auch?",
-    "Herbivoren",
-    "Karnivoren",
-    "Omnivoren",
     "Parasiten"
+   ],
+   [
+    "Welche Rolle hat der Fuchs in der Nahrungskette Gras → Hase → Fuchs?",
+    "Konsument 2. Ordnung",
+    "Produzent",
+    "Destruent",
+    "Konsument 1. Ordnung"
+   ],
+   [
+    "Welche Lebewesen zersetzen abgestorbene Pflanzen und Tiere zu Mineralstoffen?",
+    "Bakterien und Pilze",
+    "Pflanzenfresser",
+    "Raubtiere",
+    "Grüne Pflanzen"
    ]
   ]
  },
@@ -1064,53 +1330,53 @@
     "Dünya"
    ],
    [
-    "Güneş Sistemi'nin en büyük gezegeni hangisidir?",
+    "Güneş sistemindeki en büyük gezegen hangisidir?",
     "Jüpiter",
     "Satürn",
     "Neptün",
     "Uranüs"
    ],
    [
-    "\"Kızıl gezegen\" olarak bilinen gezegen hangisidir?",
-    "Mars",
-    "Venüs",
-    "Jüpiter",
-    "Merkür"
+    "Tam Güneş tutulması Dünya'nın hangi bölgelerinden gözlenebilir?",
+    "Ay'ın tam gölgesinin düştüğü yerlerden",
+    "Dünya'nın gece olan her yerinden",
+    "Dünya'nın her yerinden aynı anda",
+    "Yalnızca kutup bölgelerinden"
    ],
    [
-    "Güneş Sistemi'nde kaç gezegen vardır?",
-    "8",
-    "7",
-    "9",
-    "10"
+    "Ay tutulması Ay'ın hangi evresinde gerçekleşir?",
+    "Dolunay",
+    "Yeni Ay",
+    "İlk Dördün",
+    "Son Dördün"
    ],
    [
-    "Ay tutulması sırasında gök cisimleri hangi sırada dizilir?",
-    "Güneş – Dünya – Ay",
-    "Güneş – Ay – Dünya",
-    "Ay – Güneş – Dünya",
-    "Dünya – Güneş – Ay"
-   ],
-   [
-    "Belirgin halkalarıyla tanınan gezegen hangisidir?",
+    "Belirgin ve geniş halkalarıyla tanınan gezegen hangisidir?",
     "Satürn",
     "Mars",
     "Merkür",
     "Venüs"
    ],
    [
-    "Ay'ın kendi etrafında dönme süresi Dünya etrafında dolanma süresine eşittir. Bunun sonucu nedir?",
-    "Dünya'dan Ay'ın hep aynı yüzü görülür",
-    "Her gece dolunay olur",
-    "Her ay Ay tutulması olur",
-    "Ay kendi ışığını üretir"
+    "Aşağıdakilerden hangisi dış gezegenlerden biridir?",
+    "Uranüs",
+    "Merkür",
+    "Venüs",
+    "Mars"
    ],
    [
-    "Güneş nasıl bir gök cismidir?",
-    "Yıldız",
-    "Gezegen",
-    "Uydu",
-    "Kuyruklu yıldız"
+    "Ay tutulması sırasında gök cisimlerinin sıralanışı nasıldır?",
+    "Güneş – Dünya – Ay",
+    "Güneş – Ay – Dünya",
+    "Ay – Güneş – Dünya",
+    "Dünya – Güneş – Ay"
+   ],
+   [
+    "“Kızıl Gezegen” olarak bilinen gezegen hangisidir?",
+    "Mars",
+    "Venüs",
+    "Jüpiter",
+    "Merkür"
    ]
   ]
  },
@@ -1118,70 +1384,105 @@
   "title": "Üslü İfadeler",
   "language": "tr",
   "level": "orta",
-  "total_min": 4,
+  "total_min": 6,
   "questions": [
    [
-    "2⁵ ifadesinin değeri kaçtır?",
+    "(−2)⁵ ifadesinin değeri kaçtır?",
+    "−32",
     "32",
-    "10",
-    "25",
-    "64"
+    "−10",
+    "10"
    ],
    [
-    "3⁰ ifadesinin değeri kaçtır?",
-    "1",
-    "0",
-    "3",
-    "Tanımsız"
+    "(−3)⁴ ifadesinin değeri kaçtır?",
+    "81",
+    "−81",
+    "−12",
+    "12"
    ],
    [
-    "2⁻³ ifadesinin değeri kaçtır?",
-    "1/8",
-    "−8",
-    "−6",
-    "1/6"
+    "10⁻³ ifadesinin ondalık gösterimi hangisidir?",
+    "0,001",
+    "0,01",
+    "0,0001",
+    "−1000"
    ],
    [
-    "5² · 5³ işleminin sonucu hangisidir?",
-    "5⁵",
-    "5⁶",
-    "25⁵",
-    "10⁵"
+    "5⁻² ifadesinin değeri kaçtır?",
+    "1/25",
+    "−25",
+    "−10",
+    "1/10"
    ],
    [
-    "(2³)² ifadesi hangisine eşittir?",
-    "2⁶",
-    "2⁵",
-    "2⁹",
-    "2⁸"
+    "3⁴ · 3⁵ işleminin sonucu hangisidir?",
+    "3⁹",
+    "3²⁰",
+    "9⁹",
+    "6⁹"
    ],
    [
-    "7⁸ ÷ 7⁶ işleminin sonucu kaçtır?",
+    "(2³)⁴ ifadesi hangisine eşittir?",
+    "2¹²",
+    "2⁷",
+    "2³⁴",
+    "8¹²"
+   ],
+   [
+    "7⁸ : 7⁵ işleminin sonucu kaçtır?",
+    "343",
     "49",
-    "7",
-    "14",
+    "2401",
     "1"
    ],
    [
-    "(−2)⁴ ifadesinin değeri kaçtır?",
-    "16",
-    "−16",
+    "(−5)⁰ + (−1)⁷ işleminin sonucu kaçtır?",
+    "0",
+    "−6",
+    "2",
+    "−1"
+   ],
+   [
+    "2ˣ = 64 ise x kaçtır?",
+    "6",
+    "5",
+    "8",
+    "32"
+   ],
+   [
+    "8² ifadesi 2'nin kaçıncı kuvvetine eşittir?",
+    "2⁶",
+    "2⁵",
+    "2⁴",
+    "2⁸"
+   ],
+   [
+    "0,00052 sayısının bilimsel gösterimi hangisidir?",
+    "5,2 · 10⁻⁴",
+    "5,2 · 10⁻³",
+    "5,2 · 10⁻⁵",
+    "5,2 · 10⁴"
+   ],
+   [
+    "3,7 · 10⁵ sayısı hangisine eşittir?",
+    "370 000",
+    "37 000",
+    "3 700 000",
+    "3 700"
+   ],
+   [
+    "2¹⁰ + 2¹⁰ toplamı hangisine eşittir?",
+    "2¹¹",
+    "2²⁰",
+    "4²⁰",
+    "4¹¹"
+   ],
+   [
+    "(1/2)⁻³ ifadesinin değeri kaçtır?",
+    "8",
     "−8",
-    "8"
-   ],
-   [
-    "4,5 × 10³ sayısı hangisine eşittir?",
-    "4500",
-    "450",
-    "45000",
-    "0,0045"
-   ],
-   [
-    "0,00032 sayısının bilimsel gösterimi hangisidir?",
-    "3,2 × 10⁻⁴",
-    "3,2 × 10⁻³",
-    "3,2 × 10⁴",
-    "3,2 × 10⁻⁵"
+    "1/8",
+    "−1/8"
    ]
   ]
  },
@@ -1192,67 +1493,67 @@
   "total_min": 4,
   "questions": [
    [
-    "Mustafa Kemal hangi tarihte Samsun'a çıktı?",
+    "Mustafa Kemal hangi tarihte Samsun'a çıkarak Millî Mücadele'yi başlatmıştır?",
     "19 Mayıs 1919",
     "23 Nisan 1920",
-    "30 Ağustos 1922",
-    "29 Ekim 1923"
+    "22 Haziran 1919",
+    "4 Eylül 1919"
    ],
    [
-    "TBMM hangi tarihte açıldı?",
-    "23 Nisan 1920",
-    "19 Mayıs 1919",
-    "4 Eylül 1919",
-    "24 Temmuz 1923"
+    "“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ifadesi ilk kez hangi belgede yer almıştır?",
+    "Amasya Genelgesi",
+    "Havza Genelgesi",
+    "Misak-ı Millî",
+    "Sivas Kongresi kararları"
    ],
    [
-    "Cumhuriyet hangi tarihte ilan edildi?",
-    "29 Ekim 1923",
-    "1 Kasım 1922",
-    "3 Mart 1924",
-    "24 Temmuz 1923"
-   ],
-   [
-    "Türkiye'nin bağımsızlığını uluslararası alanda tanıtan barış antlaşması hangisidir?",
-    "Lozan Barış Antlaşması",
-    "Sevr Antlaşması",
-    "Mondros Ateşkes Antlaşması",
-    "Mudanya Ateşkes Antlaşması"
-   ],
-   [
-    "Sakarya Meydan Muharebesi'nden sonra TBMM Mustafa Kemal'e ne verdi?",
-    "Gazi unvanı ve mareşallik rütbesi",
-    "Başkomutanlık yetkisi",
-    "Atatürk soyadı",
-    "Cumhurbaşkanlığı"
-   ],
-   [
-    "Büyük Taarruz hangi tarihte başladı?",
-    "26 Ağustos 1922",
-    "30 Ağustos 1921",
-    "9 Eylül 1923",
-    "10 Ocak 1921"
-   ],
-   [
-    "Ulusal nitelikteki ilk kongre hangisidir?",
+    "Bütün ulusal cemiyetlerin “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” adı altında birleştirildiği kongre hangisidir?",
     "Sivas Kongresi",
     "Erzurum Kongresi",
     "Balıkesir Kongresi",
     "Alaşehir Kongresi"
    ],
    [
-    "Misak-ı Millî hangi meclis tarafından kabul edildi?",
-    "Son Osmanlı Mebusan Meclisi",
-    "TBMM",
-    "Heyet-i Temsiliye",
-    "Kurucu Meclis"
+    "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+    "23 Nisan 1920",
+    "29 Ekim 1923",
+    "30 Ağustos 1922",
+    "1 Kasım 1922"
    ],
    [
-    "Saltanat hangi tarihte kaldırıldı?",
-    "1 Kasım 1922",
-    "3 Mart 1924",
-    "29 Ekim 1923",
-    "23 Nisan 1920"
+    "Misak-ı Millî kararları hangi meclis tarafından kabul edilmiştir?",
+    "Son Osmanlı Mebusan Meclisi",
+    "Türkiye Büyük Millet Meclisi",
+    "Âyan Meclisi",
+    "Temsil Heyeti"
+   ],
+   [
+    "Doğu Cephesi'nde Ermenilerle imzalanan ve TBMM'nin ilk siyasi başarısı sayılan antlaşma hangisidir?",
+    "Gümrü Antlaşması",
+    "Mudanya Ateşkes Antlaşması",
+    "Ankara Antlaşması",
+    "Moskova Antlaşması"
+   ],
+   [
+    "Sakarya Meydan Muharebesi'nden sonra TBMM, Mustafa Kemal'e ne vermiştir?",
+    "Gazi unvanı ve mareşal rütbesi",
+    "Başkomutanlık yetkisi",
+    "Atatürk soyadı",
+    "Cumhurbaşkanlığı görevi"
+   ],
+   [
+    "Büyük Taarruz'un son aşaması olan ve 30 Ağustos 1922'de kazanılan savaş hangisidir?",
+    "Başkomutanlık Meydan Muharebesi",
+    "Sakarya Meydan Muharebesi",
+    "II. İnönü Muharebesi",
+    "Kütahya-Eskişehir Muharebeleri"
+   ],
+   [
+    "Güney Cephesi'nde gösterdiği direniş nedeniyle “Gazi” unvanı verilen şehir hangisidir?",
+    "Antep",
+    "Edirne",
+    "Trabzon",
+    "Bursa"
    ]
   ]
  }

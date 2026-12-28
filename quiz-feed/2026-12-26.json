@@ -3,70 +3,98 @@
   "title": "Xətti tənliklər və məsələlər",
   "language": "az",
   "level": "asan",
-  "total_min": 4,
+  "total_min": 5,
   "questions": [
    [
-    "3x + 5 = 20 tənliyinin kökü neçədir?",
-    "5",
-    "3",
-    "15",
-    "25/3"
+    "3x + 5 = 20 tənliyini həll edin.",
+    "x = 5",
+    "x = 15",
+    "x = 25/3",
+    "x = 4"
    ],
    [
-    "2(x − 3) = 10 tənliyini həll edin.",
-    "8",
-    "2",
-    "5",
-    "13"
-   ],
-   [
-    "x : 4 = 7 olarsa, x neçədir?",
-    "28",
-    "11",
-    "3",
-    "1,75"
-   ],
-   [
-    "5x − 7 = 3x + 9 tənliyinin kökü hansıdır?",
+    "2x − 7 = 9 tənliyinin kökü hansıdır?",
     "8",
     "1",
-    "4",
-    "16"
-   ],
-   [
-    "Ata oğlundan 3 dəfə böyükdür, yaşlarının cəmi 48-dir. Oğul neçə yaşındadır?",
-    "12",
     "16",
-    "36",
-    "24"
+    "2"
    ],
    [
-    "Düzbucaqlının uzunluğu enindən 3 sm çoxdur, perimetri 26 sm-dir. Eni neçə sm-dir?",
+    "5(x − 2) = 25 tənliyinin kökü hansıdır?",
+    "7",
+    "3",
     "5",
-    "8",
-    "6,5",
-    "10"
+    "27/5"
    ],
    [
-    "0,5x + 2 = 6 tənliyinin kökü neçədir?",
-    "8",
-    "2",
-    "4",
+    "x/4 = 6 tənliyinin kökü hansıdır?",
+    "24",
+    "1,5",
+    "10",
+    "2"
+   ],
+   [
+    "7x = 3x + 36 tənliyinin kökü hansıdır?",
+    "9",
+    "4,5",
+    "3,6",
     "6"
    ],
    [
-    "Ardıcıl üç natural ədədin cəmi 45-dir. Ən böyüyü hansıdır?",
-    "16",
-    "15",
-    "14",
-    "17"
+    "Hansı tənliyin kökü 3-dür?",
+    "2x + 1 = 7",
+    "3x − 1 = 9",
+    "x + 5 = 2",
+    "4x = 10"
    ],
    [
-    "7 − 2x = x − 8 tənliyini həll edin.",
+    "Ədədi 3-ə vurub hasildən 4 çıxdıqda 17 alındı. Bu ədəd hansıdır?",
+    "7",
     "5",
-    "−5",
-    "1/3",
-    "15"
+    "6",
+    "21"
+   ],
+   [
+    "Ana 36, qızı 12 yaşındadır. Neçə ildən sonra ana qızından 2 dəfə böyük olar?",
+    "12",
+    "6",
+    "10",
+    "24"
+   ],
+   [
+    "Düzbucaqlının perimetri 30 sm, uzunluğu enindən 3 sm çoxdur. Eni nə qədərdir?",
+    "6 sm",
+    "9 sm",
+    "7,5 sm",
+    "12 sm"
+   ],
+   [
+    "0,5x + 2 = 6 tənliyinin kökü hansıdır?",
+    "8",
+    "4",
+    "16",
+    "2"
+   ],
+   [
+    "−2x = 14 tənliyinin kökü hansıdır?",
+    "−7",
+    "7",
+    "−28",
+    "12"
+   ],
+   [
+    "Ardıcıl iki natural ədədin cəmi 37-dir. Kiçik ədəd hansıdır?",
+    "18",
+    "17",
+    "19",
+    "36"
+   ],
+   [
+    "Hansı tənliyin kökü yoxdur?",
+    "2x + 3 = 2x + 5",
+    "2x + 3 = 5",
+    "2x = 0",
+    "x + 3 = 3 + x"
    ]
   ]
  },
@@ -74,77 +102,112 @@
   "title": "Səfəvilər dövləti",
   "language": "az",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 7,
   "questions": [
    [
-    "Səfəvilər dövləti hansı ildə yaradılıb?",
-    "1501",
-    "1468",
-    "1514",
-    "1555"
-   ],
-   [
-    "Səfəvilər dövlətinin banisi kimdir?",
-    "I Şah İsmayıl",
-    "Şah Abbas",
-    "Şah Təhmasib",
+    "Səfəvi dövlətinin banisi kimdir?",
+    "Şah İsmayıl I",
+    "Şah Abbas I",
+    "Şah Təhmasib I",
     "Uzun Həsən"
    ],
    [
-    "Səfəvilər dövlətinin ilk paytaxtı hansı şəhər idi?",
+    "Səfəvi dövləti neçənci ildə yaranmışdır?",
+    "1501",
+    "1514",
+    "1555",
+    "1736"
+   ],
+   [
+    "Səfəvi dövlətinin ilk paytaxtı hansı şəhər olmuşdur?",
     "Təbriz",
-    "İsfahan",
     "Qəzvin",
+    "İsfahan",
     "Ərdəbil"
    ],
    [
-    "I Şah İsmayıl şeirlərini hansı təxəllüslə yazırdı?",
-    "Xətai",
-    "Füzuli",
-    "Nəsimi",
-    "Vaqif"
-   ],
-   [
-    "1514-cü il Çaldıran döyüşü Səfəvilərlə hansı dövlət arasında olub?",
-    "Osmanlı imperiyası",
-    "Böyük Moğol imperiyası",
+    "1514-cü il Çaldıran döyüşündə Səfəvilər kimə qarşı vuruşmuşdur?",
+    "Osmanlı dövləti",
     "Şeybanilər",
-    "Rusiya çarlığı"
+    "Böyük Moğollar",
+    "Ağqoyunlular"
    ],
    [
-    "Paytaxtı İsfahana köçürən Səfəvi hökmdarı kimdir?",
-    "I Şah Abbas",
-    "Şah Təhmasib",
-    "Şah İsmayıl",
+    "1500-cü ildə Şirvanşah Fərrux Yasar hansı döyüşdə məğlub oldu?",
+    "Cabanı döyüşü",
+    "Şərur döyüşü",
+    "Çaldıran döyüşü",
+    "Mərv döyüşü"
+   ],
+   [
+    "1501-ci il Şərur döyüşündə kim məğlub edildi?",
+    "Əlvənd Mirzə",
+    "Fərrux Yasar",
+    "Sultan Səlim",
+    "Məhəmməd Şeybani"
+   ],
+   [
+    "Paytaxtı Təbrizdən Qəzvinə köçürən Səfəvi hökmdarı kimdir?",
+    "Şah Təhmasib I",
+    "Şah İsmayıl I",
+    "Şah Abbas I",
     "Sultan Hüseyn"
    ],
    [
-    "1555-ci ildə Səfəvilərlə Osmanlılar arasında hansı sülh bağlandı?",
-    "Amasya sülhü",
-    "Zöhab sülhü",
-    "İstanbul sülhü",
-    "Qəsri-Şirin sülhü"
+    "Paytaxtı İsfahana köçürən Səfəvi hökmdarı kimdir?",
+    "Şah Abbas I",
+    "Şah Təhmasib I",
+    "Şah İsmayıl I",
+    "Şah Səfi"
    ],
    [
-    "Səfəvilərə dayaq olan və başlarına qırmızı papaq qoyan tayfalar necə adlanırdı?",
+    "Səfəvi sarayında və orduda əsasən hansı dil işlənirdi?",
+    "Azərbaycan türkcəsi",
+    "Ərəb dili",
+    "Gürcü dili",
+    "Urdu dili"
+   ],
+   [
+    "Səfəvi qoşununun əsasını təşkil edən türk tayfaları necə adlanırdı?",
     "Qızılbaşlar",
     "Yeniçərilər",
-    "Mamlüklər",
-    "Qaraqoyunlular"
+    "Məmlüklər",
+    "Kazaklar"
    ],
    [
-    "Səfəvilərin adı verilən təriqətin (ordenin) əsasını kim qoyub?",
-    "Şeyx Səfiəddin Ərdəbili",
+    "Şah İsmayıl I şeirlərini hansı təxəllüslə yazmışdır?",
+    "Xətai",
+    "Füzuli",
+    "Nəsimi",
+    "Vahid"
+   ],
+   [
+    "Şah Abbas I qızılbaş əmirlərinin təsirini zəiflətmək üçün nə yaratdı?",
+    "Daimi nizami ordu",
+    "Yeniçəri korpusu",
+    "Parlament",
+    "Divani-Hümayun"
+   ],
+   [
+    "Səfəvilərin hakimiyyətinə son qoyan Muğan qurultayı neçənci ildə keçirildi?",
+    "1736",
+    "1722",
+    "1747",
+    "1501"
+   ],
+   [
+    "1722-ci ildə İsfahanı tutaraq Şah Sultan Hüseyni taxtdan salanlar kim idi?",
+    "Əfqanlar",
+    "Osmanlılar",
+    "Ruslar",
+    "Özbəklər"
+   ],
+   [
+    "Səfəvi sülaləsi öz adını kimin adından almışdır?",
+    "Şeyx Səfiəddin",
     "Şeyx Cüneyd",
     "Şeyx Heydər",
-    "Şah İsmayıl"
-   ],
-   [
-    "Şah Təhmasib dövründə paytaxt Təbrizdən hansı şəhərə köçürüldü?",
-    "Qəzvin",
-    "Şamaxı",
-    "İsfahan",
-    "Gəncə"
+    "Şeyx Zahid"
    ]
   ]
  },
@@ -152,7 +215,7 @@
   "title": "Kimyəvi reaksiyaların növləri",
   "language": "az",
   "level": "çətin",
-  "total_min": 7,
+  "total_min": 6,
   "questions": [
    [
     "CaCO₃ → CaO + CO₂ reaksiyası hansı növə aiddir?",
@@ -162,67 +225,53 @@
     "Mübadilə"
    ],
    [
-    "Zn + 2HCl → ZnCl₂ + H₂ reaksiyası hansı növdür?",
+    "Zn + 2HCl → ZnCl₂ + H₂ reaksiyası hansı növə aiddir?",
     "Əvəzetmə",
     "Mübadilə",
     "Birləşmə",
     "Parçalanma"
    ],
    [
-    "NaOH + HCl → NaCl + H₂O reaksiyası necə adlanır?",
-    "Neytrallaşma (mübadilə)",
-    "Əvəzetmə",
-    "Birləşmə",
-    "Parçalanma"
+    "Turşu ilə əsas arasında gedən mübadilə reaksiyası necə adlanır?",
+    "Neytrallaşma",
+    "Hidroliz",
+    "Oksidləşmə",
+    "Polimerləşmə"
    ],
    [
-    "4Al + 3O₂ → 2Al₂O₃ tənliyində əmsalların cəmi neçədir?",
+    "Al + O₂ → Al₂O₃ tənliyi əmsallarla bərabərləşdirildikdə əmsalların cəmi nə olar?",
     "9",
-    "7",
-    "8",
-    "10"
-   ],
-   [
-    "CH₄ + 2O₂ → CO₂ + 2H₂O tənliyində əmsalların cəmi neçədir?",
-    "6",
-    "4",
     "5",
-    "7"
+    "7",
+    "12"
    ],
    [
-    "Reaksiyanı sürətləndirən, amma özü reaksiyada sərf olunmayan maddə necə adlanır?",
+    "Hansı reaksiya ekzotermikdir (istilik ayrılır)?",
+    "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "CaCO₃ → CaO + CO₂",
+    "2H₂O → 2H₂ + O₂",
+    "N₂ + O₂ → 2NO"
+   ],
+   [
+    "Hansı maddələrin məhlulları arasında mübadilə reaksiyası sona qədər gedir?",
+    "BaCl₂ + Na₂SO₄",
+    "NaCl + KNO₃",
+    "KCl + NaNO₃",
+    "Na₂SO₄ + KCl"
+   ],
+   [
+    "Hansı reaksiya oksidləşmə-reduksiya reaksiyası deyil?",
+    "NaOH + HCl → NaCl + H₂O",
+    "Zn + 2HCl → ZnCl₂ + H₂",
+    "2H₂ + O₂ → 2H₂O",
+    "Fe + CuSO₄ → FeSO₄ + Cu"
+   ],
+   [
+    "H₂O₂-nin MnO₂ iştirakı ilə parçalanmasında MnO₂ hansı rolu oynayır?",
     "Katalizator",
-    "İnhibitor",
-    "Reagent",
-    "Oksidləşdirici"
-   ],
-   [
-    "İstilik ayrılması ilə gedən reaksiya necə adlanır?",
-    "Ekzotermik",
-    "Endotermik",
-    "Dönər",
-    "Katalitik"
-   ],
-   [
-    "Fe + CuSO₄ → FeSO₄ + Cu reaksiyası nəyi göstərir?",
-    "Dəmir misdən daha fəaldır",
-    "Mis dəmirdən daha fəaldır",
-    "Reaksiya parçalanmadır",
-    "Mis oksidləşir"
-   ],
-   [
-    "Kütlənin saxlanması qanununa görə 12 q karbon 32 q oksigenlə tam reaksiyaya girərsə, neçə q CO₂ alınar?",
-    "44 q",
-    "20 q",
-    "32 q",
-    "12 q"
-   ],
-   [
-    "2H₂ + O₂ → 2H₂O reaksiyası hansı növə aiddir?",
-    "Birləşmə",
-    "Parçalanma",
-    "Əvəzetmə",
-    "Mübadilə"
+    "Reagent (sərf olunur)",
+    "Reaksiya məhsulu",
+    "İnhibitor"
    ]
   ]
  },
@@ -233,74 +282,109 @@
   "total_min": 5,
   "questions": [
    [
-    "Which of these energy resources is renewable?",
+    "What does the law of conservation of energy say?",
+    "Energy cannot be created or destroyed",
+    "Energy is always lost as heat",
+    "Energy can be made from nothing",
+    "Energy only comes from the Sun"
+   ],
+   [
+    "Which of these is a renewable energy resource?",
     "Wind",
     "Coal",
+    "Oil",
+    "Natural gas"
+   ],
+   [
+    "Which of these is a fossil fuel?",
     "Natural gas",
-    "Oil"
+    "Solar power",
+    "Wind power",
+    "Geothermal power"
    ],
    [
-    "What is the unit of energy?",
-    "Joule",
-    "Watt",
-    "Newton",
-    "Volt"
-   ],
-   [
-    "A stretched spring stores which type of energy?",
-    "Elastic potential",
-    "Kinetic",
-    "Thermal",
-    "Nuclear"
-   ],
-   [
-    "As a ball falls, its gravitational potential energy is mainly converted into:",
+    "What type of energy is stored in a stretched spring?",
+    "Elastic potential energy",
     "Kinetic energy",
-    "Chemical energy",
-    "Elastic energy",
-    "Sound energy"
-   ],
-   [
-    "Solar panels convert light energy into:",
-    "Electrical energy",
-    "Chemical energy",
-    "Kinetic energy",
+    "Sound energy",
     "Nuclear energy"
    ],
    [
-    "Burning fossil fuels releases which gas that is linked to climate change?",
+    "What type of energy does a moving object have?",
+    "Kinetic energy",
+    "Chemical energy",
+    "Elastic energy",
+    "Nuclear energy"
+   ],
+   [
+    "What is the SI unit of energy?",
+    "Joule",
+    "Newton",
+    "Watt",
+    "Volt"
+   ],
+   [
+    "A solar panel changes light energy into which type of energy?",
+    "Electrical energy",
+    "Chemical energy",
+    "Sound energy",
+    "Kinetic energy"
+   ],
+   [
+    "What does a hydroelectric power station use to make electricity?",
+    "Falling water",
+    "Burning coal",
+    "Hot rocks",
+    "Ocean waves"
+   ],
+   [
+    "Which gas released by burning fossil fuels is the main cause of global warming?",
     "Carbon dioxide",
     "Oxygen",
     "Nitrogen",
     "Helium"
    ],
    [
-    "What does the law of conservation of energy say?",
-    "Energy cannot be created or destroyed, only transferred",
-    "Energy is used up when we use it",
-    "Energy always becomes light",
-    "Energy can be created by machines"
+    "What type of energy is stored in food and fuels?",
+    "Chemical energy",
+    "Thermal energy",
+    "Kinetic energy",
+    "Light energy"
    ],
    [
-    "Which of these reduces heat loss from a house?",
-    "Loft insulation",
-    "Opening windows",
-    "Thin curtains",
-    "Single glazing"
+    "A ball is held still high above the ground. What energy store does it have?",
+    "Gravitational potential energy",
+    "Kinetic energy",
+    "Elastic potential energy",
+    "Sound energy"
    ],
    [
-    "Hydroelectric power stations use the energy of:",
-    "Falling water",
-    "Wind",
-    "Sunlight",
-    "Burning wood"
+    "Where does geothermal energy come from?",
+    "Heat inside the Earth",
+    "Wind over the sea",
+    "Tides of the ocean",
+    "Light from the Sun"
    ],
    [
-    "Which resource can produce electricity day and night in any weather?",
-    "Geothermal",
-    "Solar panels",
-    "Wind turbines",
-    "Wave power"
+    "A lamp uses 100 J of electrical energy and gives out 20 J of light. How much is wasted as heat?",
+    "80 J",
+    "20 J",
+    "100 J",
+    "120 J"
+   ],
+   [
+    "Which action best reduces the energy needed to heat a home?",
+    "Insulating the loft",
+    "Opening windows in winter",
+    "Using more light bulbs",
+    "Leaving the TV on standby"
+   ],
+   [
+    "Why are fossil fuels called non-renewable?",
+    "They take millions of years to form",
+    "They are found only underground",
+    "They release no pollution",
+    "They come from the Sun"
    ]
   ]
  },
@@ -308,38 +392,31 @@
   "title": "Shakespeare's Plays",
   "language": "en",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 3,
   "questions": [
    [
-    "In which city is Romeo and Juliet set?",
-    "Verona",
-    "Venice",
-    "Rome",
-    "Florence"
-   ],
-   [
-    "The line 'To be, or not to be' comes from which play?",
+    "In which play does a prince say \"To be, or not to be\"?",
     "Hamlet",
     "Macbeth",
     "King Lear",
     "Othello"
    ],
    [
-    "Which play opens with three witches?",
-    "Macbeth",
-    "The Tempest",
-    "Twelfth Night",
-    "Julius Caesar"
+    "In which Italian city is Romeo and Juliet set?",
+    "Verona",
+    "Venice",
+    "Rome",
+    "Florence"
    ],
    [
-    "What is Romeo's family name?",
-    "Montague",
-    "Capulet",
-    "Prospero",
-    "Tybalt"
+    "Who persuades Macbeth to murder King Duncan?",
+    "Lady Macbeth",
+    "Banquo",
+    "The three witches",
+    "Macduff"
    ],
    [
-    "In Othello, who tricks Othello into believing his wife is unfaithful?",
+    "In Othello, which character tricks Othello into doubting Desdemona?",
     "Iago",
     "Cassio",
     "Roderigo",
@@ -348,37 +425,9 @@
    [
     "What was the name of the London theatre linked with Shakespeare's company?",
     "The Globe",
-    "The Rose Garden",
-    "The Swan Lake",
-    "The Royal Albert"
-   ],
-   [
-    "In which town was Shakespeare born?",
-    "Stratford-upon-Avon",
-    "London",
-    "Oxford",
-    "Canterbury"
-   ],
-   [
-    "How many lines does a Shakespearean sonnet have?",
-    "14",
-    "10",
-    "12",
-    "16"
-   ],
-   [
-    "In her sleepwalking scene, what does Lady Macbeth try to wash from her hands?",
-    "Blood",
-    "Ink",
-    "Mud",
-    "Poison"
-   ],
-   [
-    "Who is the magician who rules the island in The Tempest?",
-    "Prospero",
-    "Ariel",
-    "Caliban",
-    "Oberon"
+    "The Rose",
+    "The Old Vic",
+    "The Swan"
    ]
   ]
  },
@@ -386,77 +435,70 @@
   "title": "Circle Theorems",
   "language": "en",
   "level": "çətin",
-  "total_min": 8,
+  "total_min": 6,
   "questions": [
    [
-    "An angle at the circumference is 35°. What is the angle at the centre subtended by the same arc?",
-    "70°",
-    "35°",
-    "145°",
-    "17.5°"
+    "An arc subtends 3x at the centre and x + 15° at the circumference. Find x.",
+    "30°",
+    "15°",
+    "45°",
+    "10°"
    ],
    [
-    "Triangle ABC is drawn in a circle with AB as a diameter. If angle A = 28°, what is angle B?",
-    "62°",
-    "28°",
-    "90°",
-    "152°"
+    "AB is a diameter and C is on the circle. If ∠CAB = 34°, what is ∠ABC?",
+    "56°",
+    "34°",
+    "66°",
+    "146°"
    ],
    [
-    "In a cyclic quadrilateral, one angle is 110°. What is the opposite angle?",
-    "70°",
-    "110°",
-    "250°",
-    "90°"
+    "In cyclic quadrilateral ABCD, ∠A = 2x and ∠C = x + 30°. What is ∠A?",
+    "100°",
+    "50°",
+    "80°",
+    "130°"
    ],
    [
-    "A tangent from P touches a circle with centre O at T. The radius is 5 cm and OP = 13 cm. Find PT.",
+    "PT is a tangent at T to a circle with centre O and radius 5 cm. If OP = 13 cm, find PT.",
     "12 cm",
     "8 cm",
     "18 cm",
     "√194 cm"
    ],
    [
-    "Tangents PA and PB touch a circle with centre O. If angle APB = 50°, what is angle AOB?",
+    "Tangents from P touch a circle (centre O) at A and B. If ∠APB = 50°, find ∠AOB.",
     "130°",
     "50°",
     "100°",
+    "140°"
+   ],
+   [
+    "∠AOB = 140° at the centre O. D is a point on the minor arc AB. Find ∠ADB.",
+    "110°",
+    "70°",
+    "140°",
     "40°"
    ],
    [
-    "The angle between a tangent and chord AB is 64°. What is the angle subtended by AB in the alternate segment?",
-    "64°",
-    "26°",
+    "A tangent at A makes an angle of 58° with chord AB. What is the angle ACB in the alternate segment?",
+    "58°",
+    "32°",
     "116°",
-    "32°"
+    "122°"
    ],
    [
-    "The reflex angle AOB at the centre is 240°. Point C lies on the minor arc AB. Find angle ACB.",
-    "120°",
-    "60°",
-    "240°",
-    "80°"
-   ],
-   [
-    "A chord of length 16 cm is 6 cm from the centre of the circle. What is the radius?",
+    "A chord of length 16 cm is 6 cm from the centre of a circle. What is the radius?",
     "10 cm",
     "8 cm",
-    "22 cm",
-    "√28 cm"
+    "11 cm",
+    "√292 cm"
    ],
    [
-    "Points C and D lie on the same arc, on the same side of chord AB. If angle ACB = 42°, what is angle ADB?",
-    "42°",
-    "84°",
-    "138°",
-    "21°"
-   ],
-   [
-    "In cyclic quadrilateral ABCD, angle A = (2x + 10)° and angle C = (3x − 5)°. Find angle A.",
-    "80°",
-    "35°",
-    "100°",
-    "70°"
+    "O is the centre and ∠OAB = 25°. C lies on the major arc AB. Find ∠ACB.",
+    "65°",
+    "25°",
+    "50°",
+    "130°"
    ]
   ]
  },
@@ -464,12 +506,19 @@
   "title": "Fleuves et reliefs de France",
   "language": "fr",
   "level": "asan",
-  "total_min": 5,
+  "total_min": 4,
   "questions": [
    [
-    "Quel est le plus long fleuve qui coule entièrement en France ?",
+    "Quel est le plus long fleuve entièrement situé en France ?",
     "La Loire",
     "La Seine",
+    "La Garonne",
+    "Le Rhône"
+   ],
+   [
+    "Quel fleuve traverse Paris ?",
+    "La Seine",
+    "La Loire",
     "Le Rhône",
     "La Garonne"
    ],
@@ -478,14 +527,14 @@
     "Le mont Blanc",
     "Le puy de Dôme",
     "Le Vignemale",
-    "Le Ballon d'Alsace"
+    "Le mont Ventoux"
    ],
    [
-    "Quel fleuve traverse Paris ?",
-    "La Seine",
-    "La Loire",
-    "La Meuse",
-    "Le Rhin"
+    "Dans quelle chaîne de montagnes se trouve le mont Blanc ?",
+    "Les Alpes",
+    "Les Pyrénées",
+    "Les Vosges",
+    "Le Jura"
    ],
    [
     "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
@@ -497,44 +546,51 @@
    [
     "Dans quelle mer se jette le Rhône ?",
     "La mer Méditerranée",
-    "La mer du Nord",
     "La Manche",
-    "L'océan Atlantique"
-   ],
-   [
-    "Quelle ville se trouve au confluent du Rhône et de la Saône ?",
-    "Lyon",
-    "Marseille",
-    "Dijon",
-    "Grenoble"
-   ],
-   [
-    "Quelle grande ville est traversée par la Garonne ?",
-    "Bordeaux",
-    "Nantes",
-    "Lille",
-    "Strasbourg"
-   ],
-   [
-    "Quel fleuve marque une partie de la frontière entre la France et l'Allemagne ?",
-    "Le Rhin",
-    "La Seine",
-    "La Dordogne",
-    "Le Rhône"
-   ],
-   [
-    "Dans quelle mer se trouve la Corse ?",
-    "La mer Méditerranée",
     "La mer du Nord",
-    "La Manche",
     "La mer Baltique"
    ],
    [
-    "Quel massif ancien, au centre du pays, possède d'anciens volcans comme la chaîne des Puys ?",
-    "Le Massif central",
-    "Les Alpes",
-    "Les Pyrénées",
-    "Le Jura"
+    "Quel fleuve passe par Bordeaux ?",
+    "La Garonne",
+    "La Loire",
+    "La Seine",
+    "Le Rhône"
+   ],
+   [
+    "Qu'est-ce que le Massif central ?",
+    "Un massif ancien aux volcans éteints",
+    "Une chaîne jeune aux sommets très hauts",
+    "Une grande plaine du nord de la France",
+    "Un ensemble d'îles de l'Atlantique"
+   ],
+   [
+    "Comment appelle-t-on un cours d'eau qui se jette dans la mer ou l'océan ?",
+    "Un fleuve",
+    "Une rivière",
+    "Un affluent",
+    "Un canal"
+   ],
+   [
+    "Dans quel océan se jette la Loire ?",
+    "L'océan Atlantique",
+    "L'océan Indien",
+    "L'océan Pacifique",
+    "L'océan Arctique"
+   ],
+   [
+    "Où se jette la Seine ?",
+    "Dans la Manche",
+    "Dans l'océan Atlantique",
+    "Dans la Méditerranée",
+    "Dans la mer du Nord"
+   ],
+   [
+    "Quelle grande région de plaines et de plateaux entoure Paris ?",
+    "Le Bassin parisien",
+    "Le Bassin aquitain",
+    "La plaine d'Alsace",
+    "Le Massif armoricain"
    ]
   ]
  },
@@ -542,77 +598,49 @@
   "title": "Les temps de l'indicatif",
   "language": "fr",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 3,
   "questions": [
    [
-    "« Nous finissions » est conjugué à quel temps ?",
-    "Imparfait",
-    "Passé simple",
-    "Présent",
-    "Futur simple"
+    "« Hier, nous sommes allés au cinéma. » À quel temps est le verbe ?",
+    "Au passé composé",
+    "Au plus-que-parfait",
+    "Au passé simple",
+    "À l'imparfait"
    ],
    [
-    "« Il alla » est conjugué à quel temps ?",
-    "Passé simple",
-    "Imparfait",
-    "Passé composé",
-    "Futur antérieur"
+    "Quelle est la forme de « finir » au futur simple, à la 1ʳᵉ personne du pluriel ?",
+    "nous finirons",
+    "nous finissons",
+    "nous finirions",
+    "nous finîmes"
    ],
    [
-    "Quel auxiliaire utilise le verbe « venir » au passé composé ?",
-    "Être",
-    "Avoir",
-    "Aller",
-    "Faire"
+    "« Quand j'étais petit, je jouais au parc. » À quel temps est « jouais » ?",
+    "À l'imparfait",
+    "Au passé simple",
+    "Au présent",
+    "Au plus-que-parfait"
    ],
    [
-    "« J'aurai fini » est conjugué à quel temps ?",
-    "Futur antérieur",
-    "Futur simple",
-    "Plus-que-parfait",
-    "Conditionnel présent"
+    "Quelle est la forme de « être » au passé simple, 3ᵉ personne du singulier ?",
+    "il fut",
+    "il fit",
+    "il était",
+    "il eut"
    ],
    [
-    "« Ils avaient mangé » est conjugué à quel temps ?",
-    "Plus-que-parfait",
-    "Passé composé",
-    "Imparfait",
-    "Passé antérieur"
+    "« Elle avait déjà mangé quand je suis arrivé. » À quel temps est « avait mangé » ?",
+    "Au plus-que-parfait",
+    "Au passé composé",
+    "Au passé antérieur",
+    "Au futur antérieur"
    ],
    [
-    "Complète : « Hier, elle ___ (partir) à huit heures. »",
-    "est partie",
-    "a parti",
-    "partait",
-    "est parti"
-   ],
-   [
-    "Complète : « Chaque été, nous ___ (aller) à la mer. »",
-    "allions",
-    "allâmes",
-    "sommes allés",
-    "irons"
-   ],
-   [
-    "Quelle est la forme du futur simple de « voir » à la 1re personne du singulier ?",
-    "je verrai",
-    "je voirai",
-    "je vois",
-    "je vis"
-   ],
-   [
-    "Quelle est la forme du passé simple de « être » à la 3e personne du pluriel ?",
-    "ils furent",
-    "ils étaient",
-    "ils seront",
-    "ils ont été"
-   ],
-   [
-    "Quelle phrase est correctement accordée ?",
-    "Les filles sont arrivées.",
-    "Les filles sont arrivé.",
-    "Les filles ont arrivées.",
-    "Les filles sont arrivés."
+    "Quelle forme est au présent de l'indicatif ?",
+    "vous faites",
+    "vous ferez",
+    "vous faisiez",
+    "vous fîtes"
    ]
   ]
  },
@@ -620,77 +648,56 @@
   "title": "La Première Guerre mondiale",
   "language": "fr",
   "level": "çətin",
-  "total_min": 6,
+  "total_min": 5,
   "questions": [
    [
-    "Quel événement déclenche la crise qui mène à la guerre en 1914 ?",
-    "L'assassinat de l'archiduc François-Ferdinand à Sarajevo",
-    "L'invasion de la Pologne",
-    "La révolution russe",
-    "Le naufrage du Titanic"
+    "Quel événement déclenche la crise de l'été 1914 ?",
+    "L'assassinat de François-Ferdinand à Sarajevo",
+    "L'invasion de la Pologne par l'Allemagne",
+    "La révolution russe de février",
+    "Le naufrage du paquebot Lusitania"
    ],
    [
-    "Quels pays formaient la Triple-Entente ?",
-    "France, Royaume-Uni, Russie",
-    "Allemagne, Autriche-Hongrie, Italie",
-    "France, Royaume-Uni, États-Unis",
-    "Russie, Serbie, Italie"
-   ],
-   [
-    "Quel pays, membre de la Triple-Alliance, entre en guerre aux côtés de l'Entente en 1915 ?",
-    "L'Italie",
-    "L'Empire ottoman",
-    "La Bulgarie",
-    "L'Espagne"
-   ],
-   [
-    "Quelle bataille de 1916, qui a duré environ dix mois, est devenue le symbole de la résistance française ?",
+    "Quelle bataille de 1916, qui dure environ dix mois, est le symbole de l'enfer des tranchées pour les Français ?",
     "Verdun",
-    "La Marne",
-    "Le Chemin des Dames",
-    "Les Dardanelles"
-   ],
-   [
-    "Quelle bataille de septembre 1914 arrête l'avancée allemande vers Paris ?",
     "La Marne",
     "La Somme",
-    "Verdun",
-    "Tannenberg"
+    "Le Chemin des Dames"
    ],
    [
-    "En quelle année les États-Unis entrent-ils en guerre ?",
+    "Quels pays forment la Triple-Entente en 1914 ?",
+    "France, Royaume-Uni, Russie",
+    "France, Allemagne, Italie",
+    "Allemagne, Autriche-Hongrie, Italie",
+    "Royaume-Uni, États-Unis, Japon"
+   ],
+   [
+    "En quelle année les États-Unis entrent-ils en guerre aux côtés de l'Entente ?",
     "1917",
     "1914",
-    "1915",
+    "1916",
     "1918"
    ],
    [
-    "Par quel traité la Russie bolchevique se retire-t-elle de la guerre en 1918 ?",
-    "Le traité de Brest-Litovsk",
+    "À quelle date l'armistice met-il fin aux combats sur le front occidental ?",
+    "Le 11 novembre 1918",
+    "Le 28 juin 1919",
+    "Le 8 mai 1918",
+    "Le 11 novembre 1917"
+   ],
+   [
+    "Quel traité de 1919 impose de lourdes conditions à l'Allemagne vaincue ?",
     "Le traité de Versailles",
-    "Le traité de Sèvres",
-    "Le traité de Trianon"
+    "Le traité de Brest-Litovsk",
+    "Le traité de Rome",
+    "Le traité de Francfort"
    ],
    [
-    "Quel surnom donnait-on aux soldats français de cette guerre ?",
-    "Les poilus",
-    "Les grognards",
-    "Les sans-culottes",
-    "Les chouans"
-   ],
-   [
-    "Quelle est la date de l'armistice qui met fin aux combats ?",
-    "11 novembre 1918",
-    "8 mai 1918",
-    "28 juin 1919",
-    "14 juillet 1918"
-   ],
-   [
-    "Que prévoit, entre autres, le traité de Versailles pour la France ?",
-    "Le retour de l'Alsace-Moselle à la France",
-    "L'annexion de la Rhénanie par la France",
-    "La cession de la Corse",
-    "La fin de l'empire colonial français"
+    "Quel État est responsable du génocide des Arméniens en 1915-1916 ?",
+    "L'Empire ottoman",
+    "L'Empire russe",
+    "L'Autriche-Hongrie",
+    "L'Empire allemand"
    ]
   ]
  },
@@ -698,70 +705,140 @@
   "title": "Природные зоны России",
   "language": "ru",
   "level": "asan",
-  "total_min": 4,
+  "total_min": 7,
   "questions": [
    [
-    "Какая природная зона занимает наибольшую площадь в России?",
-    "Тайга",
-    "Тундра",
-    "Степь",
-    "Смешанные леса"
+    "Какая природная зона занимает в России наибольшую площадь?",
+    "тайга",
+    "тундра",
+    "степь",
+    "смешанные леса"
    ],
    [
-    "В какой зоне вечная мерзлота, мхи, лишайники и карликовая берёза?",
-    "Тундра",
-    "Лесостепь",
-    "Широколиственные леса",
-    "Полупустыня"
+    "Какая природная зона России самая северная?",
+    "арктические пустыни",
+    "тундра",
+    "лесотундра",
+    "тайга"
    ],
    [
-    "В какой зоне находятся самые плодородные почвы — чернозёмы?",
-    "Степь",
-    "Тайга",
-    "Тундра",
-    "Арктическая пустыня"
+    "Почему в тундре почти не растут деревья?",
+    "короткое холодное лето и мерзлота",
+    "засушливый жаркий климат",
+    "частые лесные пожары",
+    "солёные почвы"
+   ],
+   [
+    "Какое животное типично для тундры?",
+    "северный олень",
+    "сайгак",
+    "бурундук",
+    "суслик"
+   ],
+   [
+    "В какой зоне формируются плодородные чернозёмы?",
+    "в степи",
+    "в тайге",
+    "в тундре",
+    "в смешанных лесах"
    ],
    [
     "Какое хвойное дерево сбрасывает хвою на зиму?",
-    "Лиственница",
-    "Ель",
-    "Сосна",
-    "Пихта"
+    "лиственница",
+    "сосна",
+    "ель",
+    "пихта"
    ],
    [
-    "Какое животное обитает в зоне арктических пустынь?",
-    "Белый медведь",
-    "Сайгак",
-    "Бурундук",
-    "Суслик"
+    "Какое животное характерно для степи?",
+    "суслик",
+    "белый медведь",
+    "лемминг",
+    "соболь"
    ],
    [
-    "Какая зона расположена между тундрой и тайгой?",
-    "Лесотундра",
-    "Лесостепь",
-    "Смешанные леса",
-    "Полупустыня"
+    "Где в России находится зона субтропиков?",
+    "на Черноморском побережье Кавказа",
+    "на Прикаспийской низменности",
+    "на юге Дальнего Востока",
+    "на Южном Урале"
    ],
    [
-    "Где в России находятся влажные субтропики?",
-    "На Черноморском побережье Кавказа",
-    "На Камчатке",
-    "На Урале",
-    "В Прикаспии"
+    "В каком районе России есть полупустыни и пустыни?",
+    "на Прикаспийской низменности",
+    "в Западной Сибири",
+    "на Кольском полуострове",
+    "на Камчатке"
    ],
    [
-    "Какое дерево типично для широколиственных лесов?",
-    "Дуб",
-    "Лиственница",
-    "Карликовая берёза",
-    "Кедровый стланик"
+    "Какие деревья растут в зоне смешанных лесов?",
+    "хвойные и широколиственные",
+    "только хвойные",
+    "только мелколиственные",
+    "карликовые кустарнички"
    ],
    [
-    "Что главным образом определяет смену природных зон на равнинах?",
-    "Соотношение тепла и влаги",
-    "Высота над уровнем моря",
-    "Близость к столице",
-    "Количество рек"
+    "Какое дерево относится к широколиственным?",
+    "дуб",
+    "ель",
+    "лиственница",
+    "кедровая сосна"
+   ],
+   [
+    "Какая зона является переходной между лесами и степями?",
+    "лесостепь",
+    "лесотундра",
+    "полупустыня",
+    "тайга"
+   ],
+   [
+    "Какая зона лежит между тундрой и тайгой?",
+    "лесотундра",
+    "лесостепь",
+    "смешанные леса",
+    "арктическая пустыня"
+   ],
+   [
+    "В какой природной зоне обитает белый медведь?",
+    "в арктических пустынях",
+    "в тайге",
+    "в степи",
+    "в смешанных лесах"
+   ],
+   [
+    "Какие почвы типичны для тайги?",
+    "подзолистые",
+    "чернозёмы",
+    "каштановые",
+    "краснозёмы"
+   ],
+   [
+    "Почему природные зоны сменяются с севера на юг?",
+    "меняется соотношение тепла и влаги",
+    "меняется высота гор",
+    "влияют морские течения",
+    "меняется долгота"
+   ],
+   [
+    "Как называется смена природных зон в горах с высотой?",
+    "высотная поясность",
+    "широтная зональность",
+    "континентальность",
+    "муссонность"
+   ],
+   [
+    "Какое животное — типичный обитатель тайги?",
+    "соболь",
+    "тушканчик",
+    "сайгак",
+    "песец"
+   ],
+   [
+    "Какое растение типично для тундры?",
+    "карликовая берёза",
+    "дуб черешчатый",
+    "ковыль",
+    "саксаул"
    ]
   ]
  },
@@ -769,77 +846,70 @@
   "title": "Причастие и деепричастие",
   "language": "ru",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 4,
   "questions": [
    [
-    "На какой вопрос отвечает деепричастие?",
-    "Что делая? Что сделав?",
-    "Какой?",
-    "Чей?",
-    "Сколько?"
-   ],
-   [
-    "Слово «читающий» — это:",
-    "Действительное причастие настоящего времени",
-    "Страдательное причастие прошедшего времени",
-    "Деепричастие",
-    "Прилагательное"
-   ],
-   [
-    "Слово «прочитанный» — это:",
-    "Страдательное причастие прошедшего времени",
-    "Действительное причастие настоящего времени",
-    "Деепричастие",
-    "Наречие"
+    "Какое слово является причастием?",
+    "читающий",
+    "читая",
+    "чтение",
+    "читатель"
    ],
    [
     "Какое слово является деепричастием?",
-    "Улыбаясь",
-    "Улыбающийся",
-    "Улыбка",
-    "Улыбнулся"
+    "прочитав",
+    "прочитанный",
+    "прочтение",
+    "прочитал"
    ],
    [
-    "Какого вида деепричастие «сделав»?",
-    "Совершенного",
-    "Несовершенного",
-    "Двувидовое",
-    "У деепричастий нет вида"
+    "Что обозначает деепричастие?",
+    "добавочное действие",
+    "признак предмета по действию",
+    "предмет",
+    "признак другого признака"
    ],
    [
-    "Как правильно написать?",
-    "не зная правил",
-    "незная правил",
-    "не-зная правил",
-    "ни зная правил"
+    "Какой суффикс у действительных причастий настоящего времени?",
+    "-ущ-",
+    "-вш-",
+    "-енн-",
+    "-в-"
    ],
    [
-    "В каком словосочетании написание верное?",
-    "прочитанная книга",
-    "прочитаная книга",
-    "прочитанаая книга",
-    "прочитана книга"
+    "Найдите страдательное причастие прошедшего времени.",
+    "построенный",
+    "строящий",
+    "построивший",
+    "строимый"
    ],
    [
-    "В каком предложении есть краткое причастие?",
-    "Письмо написано.",
-    "Он пишет письмо.",
-    "Пишущий человек устал.",
-    "Написав письмо, он ушёл."
+    "В каком сочетании на месте пропуска пишется НН?",
+    "ране..ый в бою солдат",
+    "жаре..ая картошка",
+    "варе..ое яйцо",
+    "кваше..ая капуста"
    ],
    [
-    "В каком предложении знаки препинания расставлены верно?",
-    "Закончив работу, мы пошли домой.",
-    "Закончив работу мы, пошли домой.",
-    "Закончив, работу мы пошли домой.",
-    "Закончив работу мы пошли домой."
+    "В каком предложении нужно выделить причастный оборот запятыми?",
+    "Лист сорванный ветром упал в лужу.",
+    "Сорванный ветром лист упал в лужу.",
+    "На столе лежала прочитанная мной книга.",
+    "Сверкающая на солнце река текла медленно."
    ],
    [
-    "Признаки каких частей речи сочетает деепричастие?",
-    "Глагола и наречия",
-    "Существительного и прилагательного",
-    "Глагола и прилагательного",
-    "Наречия и местоимения"
+    "Какое деепричастие несовершенного вида?",
+    "решая",
+    "прочитав",
+    "улыбнувшись",
+    "написав"
+   ],
+   [
+    "В каком слове НЕ пишется слитно?",
+    "(не)годуя",
+    "(не)зная",
+    "(не)думая",
+    "(не)спеша"
    ]
   ]
  },
@@ -847,77 +917,105 @@
   "title": "Тригонометрия: синус, косинус и тангенс",
   "language": "ru",
   "level": "çətin",
-  "total_min": 8,
+  "total_min": 10,
   "questions": [
    [
-    "Чему равен sin 30°?",
+    "Чему равен sin 150°?",
     "1/2",
+    "−1/2",
     "√3/2",
-    "√2/2",
-    "1"
-   ],
-   [
-    "Чему равен tg 60°?",
-    "√3",
-    "1/√3",
-    "1",
-    "√3/2"
+    "−√3/2"
    ],
    [
     "Чему равен cos 120°?",
     "−1/2",
     "1/2",
-    "√3/2",
-    "−√3/2"
+    "−√3/2",
+    "√3/2"
    ],
    [
-    "Угол α острый и sin α = 3/5. Найдите cos α.",
+    "Чему равен tg 135°?",
+    "−1",
+    "1",
+    "√3",
+    "−√3"
+   ],
+   [
+    "sin α = 3/5, угол α острый. Найдите cos α.",
     "4/5",
+    "3/4",
     "2/5",
-    "3/4",
-    "5/4"
+    "16/25"
    ],
    [
-    "Для того же угла (sin α = 3/5) найдите tg α.",
-    "3/4",
-    "4/3",
+    "cos α = −5/13, угол α тупой. Найдите tg α.",
+    "−12/5",
+    "12/5",
+    "−5/12",
+    "5/12"
+   ],
+   [
+    "Катеты прямоугольного треугольника 6 и 8. Найдите синус угла, противолежащего катету 6.",
     "3/5",
-    "5/3"
+    "4/5",
+    "3/4",
+    "4/3"
    ],
    [
-    "В прямоугольном треугольнике гипотенуза 10, один острый угол 30°. Найдите катет, лежащий против этого угла.",
-    "5",
-    "5√3",
-    "10√3",
-    "20"
+    "Две стороны треугольника 8 и 10, угол между ними 30°. Найдите площадь.",
+    "20",
+    "40",
+    "20√3",
+    "40√3"
    ],
    [
-    "В треугольнике две стороны 6 и 8, угол между ними 30°. Найдите площадь.",
-    "12",
-    "24",
-    "48",
-    "12√3"
-   ],
-   [
-    "В треугольнике a = 5, b = 8, угол между ними 60°. Найдите третью сторону.",
+    "Две стороны треугольника 5 и 8, угол между ними 60°. Найдите третью сторону.",
     "7",
     "√89",
-    "13",
+    "9",
     "√129"
    ],
    [
-    "Упростите выражение 1 − cos²40°.",
-    "sin²40°",
-    "cos²50° − 1",
-    "tg²40°",
-    "0"
+    "В треугольнике сторона a = 10, противолежащий угол A = 30°. Найдите радиус описанной окружности.",
+    "10",
+    "20",
+    "5",
+    "10√3"
    ],
    [
-    "В треугольнике сторона a = 6 лежит против угла 30°. Найдите радиус описанной окружности.",
+    "Найдите значение 2 · sin 45° · cos 45°.",
+    "1",
+    "√2",
+    "1/2",
+    "2"
+   ],
+   [
+    "tg α = 2, угол α острый. Найдите cos α.",
+    "√5/5",
+    "2√5/5",
+    "1/2",
+    "1/3"
+   ],
+   [
+    "Стороны треугольника 3, 5 и 7. Найдите его наибольший угол.",
+    "120°",
+    "90°",
+    "135°",
+    "150°"
+   ],
+   [
+    "Гипотенуза равна 12, острый угол 30°. Найдите катет, прилежащий к этому углу.",
+    "6√3",
     "6",
-    "3",
-    "12",
-    "6√3"
+    "12√3",
+    "4√3"
+   ],
+   [
+    "Какое равенство верно для любого угла α от 0° до 180°?",
+    "sin(180° − α) = sin α",
+    "cos(180° − α) = cos α",
+    "tg(180° − α) = tg α",
+    "sin(180° − α) = −sin α"
    ]
   ]
  },
@@ -925,70 +1023,63 @@
   "title": "Ritter, Burgen und Lehnswesen",
   "language": "de",
   "level": "asan",
-  "total_min": 4,
+  "total_min": 3,
   "questions": [
    [
-    "Was erhielt ein Vasall im Lehnswesen von seinem Lehnsherrn?",
-    "Ein Lehen (meist Land)",
-    "Einen Doktortitel",
-    "Eine Stadtmauer",
-    "Ein Schiff"
-   ],
-   [
-    "Was versprach der Vasall im Gegenzug?",
-    "Treue und Kriegsdienst",
-    "Steuern an die Kirche",
-    "Einen Teil seiner Ernte an die Stadt",
-    "Nichts"
-   ],
-   [
-    "Welche Stufe kam in der Ritterausbildung direkt vor dem Ritterschlag?",
+    "Wie nannte man im Lehnswesen denjenigen, der Land an andere vergab?",
+    "Lehnsherr",
+    "Vasall",
     "Knappe",
-    "Page",
+    "Leibeigener"
+   ],
+   [
+    "Was erhielt ein Vasall von seinem Lehnsherrn?",
+    "Land als Lehen",
+    "Einen Lohn in Gold",
+    "Ein eigenes Schiff",
+    "Einen Platz im Kloster"
+   ],
+   [
+    "Wer stand an der Spitze der Lehnspyramide?",
+    "Der König",
+    "Der Ritter",
+    "Der Abt",
+    "Der Graf"
+   ],
+   [
+    "Welche Stufe folgte in der Ritterausbildung auf die Zeit als Page?",
+    "Knappe",
     "Mönch",
-    "Herold"
+    "Herold",
+    "Vogt"
+   ],
+   [
+    "Wie nannte man die feierliche Aufnahme eines Knappen in den Ritterstand?",
+    "Ritterschlag",
+    "Krönung",
+    "Taufe",
+    "Turnier"
    ],
    [
     "Wie heißt der Hauptturm einer Burg, der als letzte Zuflucht diente?",
     "Bergfried",
-    "Zinne",
     "Palas",
-    "Zugbrücke"
+    "Zwinger",
+    "Burggraben"
    ],
    [
-    "Wie heißt der mit Wasser gefüllte Graben um eine Burg?",
-    "Burggraben",
-    "Kanal",
-    "Brunnen",
-    "Zisterne"
+    "Was war ein Turnier?",
+    "Ein Kampfspiel der Ritter",
+    "Ein Fest zur Ernte",
+    "Eine Steuer der Bauern",
+    "Ein Gebet in der Kirche"
    ],
    [
-    "Welcher Herrscher wurde im Jahr 800 in Rom zum Kaiser gekrönt?",
-    "Karl der Große",
-    "Otto der Große",
-    "Friedrich Barbarossa",
-    "Ludwig XIV."
-   ],
-   [
-    "Wie nannte man die Liebeslieder, die an mittelalterlichen Höfen gesungen wurden?",
-    "Minnesang",
-    "Volkslieder",
-    "Choräle",
-    "Balladen der Bauern"
-   ],
-   [
-    "Wie hießen Kampfspiele, bei denen Ritter ihr Können zeigten?",
-    "Turniere",
-    "Marathons",
-    "Olympiaden",
-    "Duelle zu Fuß"
-   ],
-   [
-    "Wie nannte man Bauern, die von ihrem Grundherrn abhängig waren und den Hof nicht verlassen durften?",
-    "Leibeigene",
-    "Bürger",
-    "Ritter",
-    "Händler"
+    "Was mussten unfreie Bauern ihrem Grundherrn leisten?",
+    "Abgaben und Frondienste",
+    "Nur Steuern an den Papst",
+    "Dienst als Ritter",
+    "Arbeit im Bergwerk des Königs"
    ]
   ]
  },
@@ -996,77 +1087,126 @@
   "title": "Lineare Funktionen",
   "language": "de",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 8,
   "questions": [
    [
-    "Gegeben ist f(x) = 2x + 3. Berechne f(4).",
-    "11",
-    "9",
-    "14",
-    "8"
+    "Welche Steigung hat f(x) = 3x − 2?",
+    "3",
+    "−2",
+    "2",
+    "−3"
    ],
    [
-    "Wie groß ist die Steigung der Geraden y = −3x + 5?",
-    "−3",
+    "Wie lautet der y-Achsenabschnitt von f(x) = −2x + 5?",
     "5",
-    "3",
+    "−2",
+    "2",
     "−5"
    ],
    [
-    "Wo schneidet die Gerade y = 4x − 7 die y-Achse?",
-    "(0 | −7)",
-    "(−7 | 0)",
-    "(0 | 4)",
-    "(7 | 0)"
+    "Welche Steigung hat die Gerade durch A(1|2) und B(3|8)?",
+    "3",
+    "2",
+    "6",
+    "4"
    ],
    [
-    "Eine Gerade geht durch (0 | 1) und (2 | 7). Wie lautet ihre Gleichung?",
-    "y = 3x + 1",
-    "y = 2x + 1",
-    "y = 4x + 1",
-    "y = 3x + 7"
+    "Welcher Punkt liegt auf dem Graphen von f(x) = 2x + 1?",
+    "(3|7)",
+    "(2|4)",
+    "(1|2)",
+    "(0|2)"
    ],
    [
-    "Bestimme die Nullstelle von f(x) = 2x − 8.",
-    "x = 4",
-    "x = −4",
+    "Wo liegt die Nullstelle von f(x) = 4x − 8?",
+    "x = 2",
+    "x = −2",
     "x = 8",
-    "x = 16"
+    "x = 4"
    ],
    [
-    "Welche Gerade ist parallel zu y = 2x + 1?",
-    "y = 2x − 5",
-    "y = −2x + 1",
-    "y = 0,5x + 1",
-    "y = x + 2"
+    "Welche Gerade hat die Steigung −1 und geht durch P(2|3)?",
+    "f(x) = −x + 5",
+    "f(x) = −x + 1",
+    "f(x) = x + 1",
+    "f(x) = −x − 5"
    ],
    [
-    "Welche Funktion ist fallend?",
-    "y = −0,5x + 2",
-    "y = 3x",
-    "y = x − 4",
-    "y = 2x + 7"
+    "Welche Gerade verläuft parallel zu f(x) = 2x − 3?",
+    "g(x) = 2x + 4",
+    "g(x) = −2x − 3",
+    "g(x) = 0,5x − 3",
+    "g(x) = 3x + 2"
    ],
    [
-    "In welchem Punkt schneiden sich y = x + 1 und y = −x + 5?",
-    "(2 | 3)",
-    "(3 | 2)",
-    "(1 | 2)",
-    "(4 | 1)"
+    "Wie verläuft der Graph von f(x) = −0,5x + 2?",
+    "fallend",
+    "steigend",
+    "parallel zur x-Achse",
+    "parallel zur y-Achse"
    ],
    [
-    "Der Punkt (3 | 5) liegt auf y = 2x + b. Wie groß ist b?",
-    "−1",
+    "Welche Steigung hat eine Gerade, die parallel zur x-Achse verläuft?",
+    "0",
     "1",
-    "11",
-    "2"
+    "−1",
+    "nicht definiert"
    ],
    [
-    "Eine Taxifahrt kostet 4 € Grundgebühr und 2 € pro Kilometer. Was kosten 7 km?",
-    "18 €",
-    "14 €",
-    "22 €",
-    "13 €"
+    "In welchem Punkt schneiden sich f(x) = x + 1 und g(x) = −x + 5?",
+    "(2|3)",
+    "(3|4)",
+    "(1|2)",
+    "(2|5)"
+   ],
+   [
+    "Ein Handytarif kostet 5 € Grundgebühr und 0,10 € pro Minute. Welche Funktion beschreibt die Kosten für x Minuten?",
+    "f(x) = 0,1x + 5",
+    "f(x) = 5x + 0,1",
+    "f(x) = 5,1x",
+    "f(x) = 0,1x − 5"
+   ],
+   [
+    "Ein Taxi kostet 3,50 € Grundpreis und 2 € pro km. Was kostet eine Fahrt von 12 km?",
+    "27,50 €",
+    "24,00 €",
+    "42,00 €",
+    "26,00 €"
+   ],
+   [
+    "Geht man beim Graphen von f(x) = −3x + 1 um 1 nach rechts, wie ändert sich der y-Wert?",
+    "3 nach unten",
+    "3 nach oben",
+    "1 nach unten",
+    "1 nach oben"
+   ],
+   [
+    "Welche Funktion beschreibt eine proportionale Zuordnung?",
+    "f(x) = 1,5x",
+    "f(x) = x + 1,5",
+    "f(x) = 1,5x − 1",
+    "f(x) = 1,5"
+   ],
+   [
+    "Für welches x gilt bei f(x) = 3x − 4, dass f(x) = 11 ist?",
+    "x = 5",
+    "x = 29",
+    "x = 7",
+    "x = 3"
+   ],
+   [
+    "Eine Kerze ist 20 cm lang und brennt pro Stunde 2 cm ab. Nach wie vielen Stunden ist sie abgebrannt?",
+    "10 h",
+    "8 h",
+    "20 h",
+    "40 h"
+   ],
+   [
+    "Was gibt die Steigung m bei f(x) = mx + b an?",
+    "Die Änderung von y, wenn x um 1 wächst",
+    "Den Schnittpunkt mit der y-Achse",
+    "Die Nullstelle der Funktion",
+    "Den größten Funktionswert"
    ]
   ]
  },
@@ -1074,77 +1214,42 @@
   "title": "Chemische Bindungen",
   "language": "de",
   "level": "çətin",
-  "total_min": 7,
+  "total_min": 4,
   "questions": [
    [
-    "Welche Bindungsart liegt in Natriumchlorid (NaCl) vor?",
-    "Ionenbindung",
-    "Metallbindung",
-    "Unpolare Elektronenpaarbindung",
-    "Wasserstoffbrückenbindung"
+    "Welcher dieser Stoffe ist aus Ionen aufgebaut?",
+    "Magnesiumoxid",
+    "Methan",
+    "Ammoniak",
+    "Kohlenstoffdioxid"
    ],
    [
-    "Welche Bindung verbindet die Atome im Wassermolekül?",
-    "Polare Elektronenpaarbindung",
-    "Ionenbindung",
-    "Metallbindung",
-    "Unpolare Elektronenpaarbindung"
+    "Welche Bindung ist am stärksten polar?",
+    "H–F",
+    "C–H",
+    "N–H",
+    "O–H"
    ],
    [
-    "Warum leiten Metalle den elektrischen Strom?",
-    "Wegen frei beweglicher Elektronen",
-    "Weil sie Ionen in Lösung bilden",
-    "Weil ihre Atome Moleküle bilden",
-    "Weil sie Protonen abgeben"
+    "Welche Kombination erklärt, warum ein Wassermolekül ein Dipol ist?",
+    "Polare Bindungen, gewinkelter Bau",
+    "Polare Bindungen, linearer Bau",
+    "Unpolare Bindungen, gewinkelter Bau",
+    "Ionenbindungen, linearer Bau"
    ],
    [
-    "Wie viele bindende Elektronenpaare hat das Stickstoffmolekül N₂?",
-    "3",
-    "1",
+    "Wie viele bindende Elektronenpaare enthält ein CO₂-Molekül insgesamt?",
+    "4",
     "2",
-    "4"
+    "6",
+    "8"
    ],
    [
-    "Welches Ion bildet Magnesium bevorzugt?",
-    "Mg²⁺",
-    "Mg⁺",
-    "Mg²⁻",
-    "Mg⁻"
-   ],
-   [
-    "Welche Formel hat Aluminiumoxid?",
-    "Al₂O₃",
-    "AlO",
-    "Al₃O₂",
-    "AlO₂"
-   ],
-   [
-    "Welches Element hat die höchste Elektronegativität?",
-    "Fluor",
-    "Sauerstoff",
-    "Chlor",
-    "Stickstoff"
-   ],
-   [
-    "Warum haben Ionenverbindungen meist hohe Schmelztemperaturen?",
-    "Wegen starker Anziehung im Ionengitter",
-    "Weil sie leicht sind",
-    "Weil sie Metalle enthalten",
-    "Weil ihre Moleküle groß sind"
-   ],
-   [
-    "Warum ist CO₂ ein unpolares Molekül, obwohl die C=O-Bindungen polar sind?",
-    "Das Molekül ist linear, die Dipole heben sich auf",
-    "Kohlenstoff hat keine Elektronen",
-    "CO₂ ist eine Ionenverbindung",
-    "Sauerstoff ist unpolar"
-   ],
-   [
-    "Wann leitet ein Salz wie NaCl den elektrischen Strom?",
-    "Geschmolzen oder in Wasser gelöst",
-    "Als fester Kristall",
-    "Nur bei sehr tiefer Temperatur",
-    "Niemals"
+    "Wodurch wird der Zusammenhalt in einem Metall erklärt?",
+    "Atomrümpfe in einem Elektronengas",
+    "Anziehung zwischen Anionen und Kationen",
+    "Anziehung zwischen Dipolmolekülen",
+    "Gemeinsame Elektronenpaare zwischen Atomen"
    ]
   ]
  },
@@ -1152,42 +1257,42 @@
   "title": "Isı ve Sıcaklık",
   "language": "tr",
   "level": "asan",
-  "total_min": 3,
+  "total_min": 6,
   "questions": [
    [
-    "Sıcaklığı ölçmek için hangi araç kullanılır?",
+    "Sıcaklık hangi araçla ölçülür?",
     "Termometre",
-    "Barometre",
     "Dinamometre",
-    "Ampermetre"
+    "Barometre",
+    "Kalorimetre kabı"
    ],
    [
-    "Isının birimi aşağıdakilerden hangisidir?",
+    "Aşağıdakilerden hangisi ısının birimidir?",
     "Joule",
-    "Derece Celsius",
-    "Metre",
-    "Newton"
+    "Santigrat derece",
+    "Newton",
+    "Metre"
    ],
    [
-    "Isı hangi yönde akar?",
-    "Sıcaktan soğuğa",
-    "Soğuktan sıcağa",
-    "Her iki yönde eşit",
-    "Hiç akmaz"
+    "Sıcaklık neyin ölçüsüdür?",
+    "Taneciklerin ortalama hareket enerjisinin",
+    "Maddenin kütlesinin",
+    "Maddenin kapladığı hacmin",
+    "Maddenin yaydığı ışık miktarının"
    ],
    [
-    "Sıcak çaya konan metal kaşığın sapının ısınması hangi yolla olur?",
-    "İletim",
-    "Işıma",
-    "Konveksiyon",
-    "Buharlaşma"
+    "Sıcak çaya soğuk bir metal kaşık konulduğunda ısı nasıl aktarılır?",
+    "Çaydan kaşığa",
+    "Kaşıktan çaya",
+    "İki yönde eşit miktarda",
+    "Hiç aktarılmaz"
    ],
    [
-    "Güneş'in ısısı Dünya'ya hangi yolla ulaşır?",
-    "Işıma",
-    "İletim",
-    "Konveksiyon",
-    "Yoğuşma"
+    "Bir maddeye ısı verildiğinde taneciklerinin hareketi nasıl değişir?",
+    "Hızlanır",
+    "Yavaşlar",
+    "Değişmez",
+    "Tamamen durur"
    ],
    [
     "Aşağıdakilerden hangisi ısıyı en iyi iletir?",
@@ -1197,25 +1302,88 @@
     "Yün"
    ],
    [
-    "Kaynamakta olan suyun sıcaklığı kaynama boyunca nasıl değişir?",
-    "Sabit kalır",
-    "Sürekli artar",
-    "Sürekli azalır",
-    "Önce düşer sonra artar"
+    "Binalarda ısı yalıtımı için aşağıdakilerden hangisi kullanılır?",
+    "Strafor (köpük levha)",
+    "Bakır levha",
+    "Alüminyum levha",
+    "Demir levha"
    ],
    [
-    "Odada kaloriferle ısınan havanın yukarı çıkması hangi ısı aktarım yoludur?",
-    "Konveksiyon (taşınma)",
-    "İletim",
-    "Işıma",
-    "Yalıtım"
+    "Farklı sıcaklıktaki iki madde temas ettiğinde ısı alışverişi ne zaman durur?",
+    "Sıcaklıkları eşitlendiğinde",
+    "Kütleleri eşitlendiğinde",
+    "Hacimleri eşitlendiğinde",
+    "Soğuk olan donduğunda"
    ],
    [
-    "Saf su deniz seviyesinde kaç °C'de donar?",
+    "Aşağıdakilerden hangisi gaz yakıttır?",
+    "Doğal gaz",
+    "Kömür",
+    "Odun",
+    "Benzin"
+   ],
+   [
+    "Sobaların yanlış kullanılması sonucu oluşan ve zehirlenmeye yol açan renksiz, kokusuz gaz hangisidir?",
+    "Karbon monoksit",
+    "Oksijen",
+    "Azot",
+    "Su buharı"
+   ],
+   [
+    "Isı alan maddelerin hacminin artmasına ne ad verilir?",
+    "Genleşme",
+    "Büzülme",
+    "Yoğuşma",
+    "Donma"
+   ],
+   [
+    "Demir yolu rayları döşenirken aralarına boşluk bırakılmasının nedeni nedir?",
+    "Yazın genleşen rayların eğilmesini önlemek",
+    "Trenin daha hızlı gitmesini sağlamak",
+    "Rayların daha hafif olmasını sağlamak",
+    "Yağmur sularının akmasını sağlamak"
+   ],
+   [
+    "Katı bir maddenin ısı alarak sıvı hâle geçmesine ne ad verilir?",
+    "Erime",
+    "Donma",
+    "Buharlaşma",
+    "Yoğuşma"
+   ],
+   [
+    "Saf su deniz seviyesinde kaç °C'de kaynar?",
+    "100 °C",
     "0 °C",
-    "4 °C",
-    "−10 °C",
-    "100 °C"
+    "90 °C",
+    "120 °C"
+   ],
+   [
+    "Kışın yün kazak giymemizin nedeni nedir?",
+    "Yünün ısıyı az iletip vücut ısısını koruması",
+    "Yünün kendi kendine ısı üretmesi",
+    "Yünün soğuğu dışarı itmesi",
+    "Yünün ısıyı çok iyi iletmesi"
+   ],
+   [
+    "Çift camlı pencereler ısı kaybını neden azaltır?",
+    "İki cam arasındaki hava ısıyı iyi iletmez",
+    "Camlar çok kalın olduğu için",
+    "Camlar güneş ışığını yansıttığı için",
+    "Camlar renkli olduğu için"
+   ],
+   [
+    "Aynı sıcaklıktaki bir bardak su ile bir kova su için hangisi doğrudur?",
+    "Kovadaki suyun ısı enerjisi daha fazladır",
+    "Bardaktaki suyun sıcaklığı daha yüksektir",
+    "Kovadaki suyun sıcaklığı daha yüksektir",
+    "İkisinin ısı enerjisi eşittir"
+   ],
+   [
+    "Güneş'in ısısı Dünya'ya hangi yolla ulaşır?",
+    "Işıma",
+    "İletim",
+    "Konveksiyon",
+    "Genleşme"
    ]
   ]
  },
@@ -1223,77 +1391,42 @@
   "title": "EBOB ve EKOK Problemleri",
   "language": "tr",
   "level": "orta",
-  "total_min": 5,
+  "total_min": 3,
   "questions": [
    [
-    "EBOB(12, 18) kaçtır?",
+    "24 cm × 36 cm boyutlarındaki bir kartondan hiç artmayacak şekilde en büyük eş kareler kesilecektir. Bir karenin kenarı kaç cm olur?",
+    "12",
     "6",
-    "3",
-    "36",
-    "2"
+    "4",
+    "72"
    ],
    [
-    "EKOK(4, 6) kaçtır?",
-    "12",
-    "24",
-    "2",
+    "72 m ve 90 m uzunluğundaki iki ip, artmayacak şekilde eşit uzunlukta en uzun parçalara bölünecektir. Toplam kaç parça elde edilir?",
+    "9",
+    "18",
+    "6",
     "10"
    ],
    [
-    "EBOB(24, 36) kaçtır?",
-    "12",
-    "6",
-    "72",
-    "4"
+    "Bir otobüs duraktan 12 dakikada bir, diğeri 18 dakikada bir kalkıyor. İkisi 08.00'de birlikte kalktıysa ilk kez saat kaçta yine birlikte kalkarlar?",
+    "08.36",
+    "08.30",
+    "08.18",
+    "09.12"
    ],
    [
-    "EKOK(8, 12) kaçtır?",
+    "Bir sınıftaki öğrenciler 4'erli, 6'şarlı ve 9'arlı gruplara ayrıldığında her seferinde 1 öğrenci artıyor. Sınıf mevcudu 50'den az ise kaçtır?",
+    "37",
+    "36",
+    "38",
+    "49"
+   ],
+   [
+    "İki doğal sayının EBOB'u 6, EKOK'u 72'dir. Sayılardan biri 18 ise diğeri kaçtır?",
     "24",
-    "4",
-    "96",
+    "12",
+    "36",
     "48"
-   ],
-   [
-    "İki otobüs 15 ve 20 dakikada bir kalkıyor. Saat 08:00'de birlikte kalktılarsa ilk kez ne zaman yine birlikte kalkarlar?",
-    "09:00",
-    "08:35",
-    "08:30",
-    "09:20"
-   ],
-   [
-    "48 elma ve 60 armut, her sepette aynı sayıda elma ve aynı sayıda armut olacak şekilde en çok kaç sepete paylaştırılır?",
-    "12",
-    "6",
-    "24",
-    "4"
-   ],
-   [
-    "EBOB(a, b) = 4 ve a·b = 240 ise EKOK(a, b) kaçtır?",
-    "60",
-    "960",
-    "236",
-    "40"
-   ],
-   [
-    "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
-    "8 ve 15",
-    "12 ve 18",
-    "9 ve 15",
-    "14 ve 21"
-   ],
-   [
-    "3, 4 ve 5'e bölündüğünde her seferinde 2 kalanını veren 2'den büyük en küçük sayı kaçtır?",
-    "62",
-    "60",
-    "58",
-    "122"
-   ],
-   [
-    "18 cm × 24 cm'lik bir dikdörtgen, boşluk kalmadan en büyük eş karelere bölünüyor. Kaç kare elde edilir?",
-    "12",
-    "6",
-    "24",
-    "9"
    ]
   ]
  },
@@ -1301,77 +1434,119 @@
   "title": "Divan Edebiyatının Şairleri ve Nazım Biçimleri",
   "language": "tr",
   "level": "çətin",
-  "total_min": 6,
+  "total_min": 11,
   "questions": [
    [
-    "Türk edebiyatının en ünlü \"Leylâ vü Mecnûn\" mesnevisini kim yazmıştır?",
-    "Fuzûlî",
-    "Bâkî",
-    "Nedîm",
-    "Nef'î"
+    "Gazelde şairin mahlasının geçtiği son beyte ne ad verilir?",
+    "Makta",
+    "Matla",
+    "Beytü'l-gazel",
+    "Hüsn-i matla"
    ],
    [
-    "\"Sultânü'ş-şuarâ\" (şairlerin sultanı) unvanıyla anılan şair kimdir?",
-    "Bâkî",
-    "Şeyh Gâlib",
+    "Kasidede şairin kendini övdüğü bölüm hangisidir?",
+    "Fahriye",
+    "Methiye",
+    "Nesib",
+    "Girizgâh"
+   ],
+   [
+    "Her beyti kendi içinde kafiyeli olan ve uzun hikâyelerin anlatıldığı nazım biçimi hangisidir?",
+    "Mesnevi",
+    "Gazel",
+    "Kaside",
+    "Rubai"
+   ],
+   [
+    "Aruzun kendine özgü 24 kalıbıyla yazılan ve kafiye düzeni aaxa olan dört dizelik nazım biçimi hangisidir?",
+    "Rubai",
+    "Kıta",
+    "Murabba",
+    "Şarkı"
+   ],
+   [
+    "Türklerin divan edebiyatına kazandırdığı tuyuğun en başarılı şairi kabul edilen isim kimdir?",
+    "Kadı Burhaneddin",
+    "Nedim",
     "Fuzûlî",
+    "Bâkî"
+   ],
+   [
+    "Divan edebiyatında şarkı türünün en önemli temsilcisi kabul edilen Lale Devri şairi kimdir?",
+    "Nedim",
+    "Nef'î",
+    "Şeyh Galip",
     "Nâbî"
    ],
    [
-    "Lâle Devri'nin şairi olup şiirinde mahallîleşmeyi (yerlileşmeyi) öne çıkaran kimdir?",
-    "Nedîm",
+    "Kaside türünün en büyük ustası sayılan ve “Sihâm-ı Kazâ” adlı hiciv eserini yazan şair kimdir?",
     "Nef'î",
+    "Bâkî",
+    "Nedim",
+    "Fuzûlî"
+   ],
+   [
+    "“Su Kasidesi” ve “Leylâ vü Mecnûn” mesnevisinin şairi kimdir?",
     "Fuzûlî",
-    "Bâkî"
+    "Şeyh Galip",
+    "Ahmedî",
+    "Nâbî"
    ],
    [
-    "Divan şiirinde kullanılan ölçü hangisidir?",
-    "Aruz ölçüsü",
-    "Hece ölçüsü",
-    "Serbest ölçü",
-    "Vezinsiz"
+    "Sebk-i Hindî akımının en önemli temsilcisi olan ve “Hüsn ü Aşk” mesnevisini yazan şair kimdir?",
+    "Şeyh Galip",
+    "Fuzûlî",
+    "Bâkî",
+    "Necâtî"
    ],
    [
-    "\"Hüsn ü Aşk\" mesnevisinin yazarı kimdir?",
-    "Şeyh Gâlib",
+    "“Sultânü'ş-şuarâ” unvanıyla anılan ve Kanuni için ünlü bir mersiye yazan şair kimdir?",
+    "Bâkî",
+    "Nef'î",
+    "Nedim",
+    "Ahmed Paşa"
+   ],
+   [
+    "Hikemî tarzın önemli temsilcisi olan ve oğluna öğütler verdiği “Hayriyye”yi yazan şair kimdir?",
     "Nâbî",
-    "Nedîm",
+    "Nedim",
+    "Şeyh Galip",
     "Bâkî"
    ],
    [
-    "Her beyti kendi içinde kafiyelenen ve uzun hikâyelerin anlatıldığı nazım biçimi hangisidir?",
-    "Mesnevi",
-    "Gazel",
-    "Rubai",
-    "Kaside"
+    "Mevlid olarak bilinen “Vesîletü'n-Necât” adlı eserin şairi kimdir?",
+    "Süleyman Çelebi",
+    "Ahmedî",
+    "Şeyhî",
+    "Yazıcıoğlu Mehmed"
    ],
    [
-    "Divan şiirinde temel nazım birimi nedir?",
-    "Beyit",
-    "Dörtlük",
-    "Bent",
-    "Kıta"
+    "Bentleri bağlayan vasıta beytinin her bentte aynen tekrarlandığı nazım biçimi hangisidir?",
+    "Terci-i bent",
+    "Terkib-i bent",
+    "Müseddes",
+    "Muhammes"
    ],
    [
-    "\"Sihâm-ı Kazâ\" adlı hicivleriyle tanınan şair kimdir?",
-    "Nef'î",
+    "Bentleri beşer dizeden oluşan nazım biçimi hangisidir?",
+    "Muhammes",
+    "Müseddes",
+    "Murabba",
+    "Müstezat"
+   ],
+   [
+    "Uzun dizelerin ardından “ziyade” adı verilen kısa dizelerin geldiği nazım biçimi hangisidir?",
+    "Müstezat",
+    "Kıta",
+    "Şarkı",
+    "Tuyuğ"
+   ],
+   [
+    "Bir eşeğin başından geçenleri fabl tarzında anlatarak toplumu eleştiren “Harnâme”nin şairi kimdir?",
+    "Şeyhî",
+    "Ahmedî",
     "Fuzûlî",
-    "Şeyh Gâlib",
-    "Nedîm"
-   ],
-   [
-    "Kasidede şairin padişahı veya devlet büyüğünü övdüğü bölüme ne ad verilir?",
-    "Methiye",
-    "Nesib",
-    "Tegazzül",
-    "Dua"
-   ],
-   [
-    "Gazelin ilk beytine ne ad verilir?",
-    "Matla",
-    "Makta",
-    "Şah beyit",
-    "Redif"
+    "Nâbî"
    ]
   ]
  }
